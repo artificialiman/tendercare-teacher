@@ -1,0 +1,5 @@
+{"academic_year":"2026/2027","source":"First-term CA record sheets, 2026/2027 (photos of 1 Dec 2026): TCH-2026-020 appears as Adeboye/Adegboye Victoria (Adeola) on every sheet; Hassan Mariam (JSS3A) and Ilo David (JSS3B) appear on every sheet for their class but were missing from the roster.",
+"changes":[
+ {"action":"rename","id":"TCH-2026-020","full_name":"Adeboye Victoria"},
+ {"action":"add","full_name":"Hassan Mariam","class_id":"JSS3A","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Ilo David","class_id":"JSS3B","admission_type":"transfer_in"}]}

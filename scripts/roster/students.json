@@ -1,6 +1,6 @@
 {
  "_about": "CANONICAL roster. Edit only via scripts/roster/apply_changes.py; regenerate every hardcoded copy with scripts/roster/publish.py. status: active | graduated | left. Legacy students (before the 2026/27 session) have null admission fields on purpose -- never inferred.",
- "as_of": "2026-11-27",
+ "as_of": "2026-12-01",
  "session": "2026/2027",
  "students": [
   {
@@ -3299,11 +3299,17 @@
   },
   {
    "id": "TCH-2026-020",
-   "full_name": "Adeboye Waliat",
+   "full_name": "Adeboye Victoria",
    "class_id": "JSS1A",
    "status": "active",
    "admitted_academic_year": "2026/2027",
-   "admission_type": "intake"
+   "admission_type": "intake",
+   "former_names": [
+    {
+     "name": "Adeboye Waliat",
+     "until": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "TCH-2026-021",
@@ -4025,6 +4031,22 @@
    "id": "TCH-2026-109",
    "full_name": "Ogunleye Joshua",
    "class_id": "JSS2A",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-110",
+   "full_name": "Hassan Mariam",
+   "class_id": "JSS3A",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-111",
+   "full_name": "Ilo David",
+   "class_id": "JSS3B",
    "status": "active",
    "admitted_academic_year": "2026/2027",
    "admission_type": "transfer_in"
