@@ -105,6 +105,11 @@
               "exam": null
             },
             {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
               "name": "Business Studies",
               "ca": 30,
               "exam": null

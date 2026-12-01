@@ -105,8 +105,23 @@
               "exam": null
             },
             {
+              "name": "National Values Education",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": null
+            },
+            {
               "name": "Horticulture",
               "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 21,
               "exam": null
             }
           ],

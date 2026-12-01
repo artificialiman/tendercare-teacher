@@ -100,13 +100,48 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
               "name": "Business Studies",
               "ca": 34,
               "exam": null
             },
             {
+              "name": "National Values Education",
+              "ca": 27,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 22,
+              "exam": null
+            },
+            {
               "name": "Horticulture",
               "ca": 28,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 24,
               "exam": null
             },
             {
