@@ -1,0 +1,186 @@
+{
+  "student_id": "TCH-2025-288",
+  "full_name": "Nelson Victor",
+  "class_arm": "SS3 Science",
+  "entry_year": "2021/2022",
+  "years": [
+    {
+      "academic_year": "2021/2022",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2022/2023",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2023/2024",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS2 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 22,
+              "exam": 39
+            },
+            {
+              "name": "Mathematics",
+              "ca": 25,
+              "exam": 32
+            },
+            {
+              "name": "Physics",
+              "ca": 22,
+              "exam": 54
+            },
+            {
+              "name": "Chemistry",
+              "ca": 24,
+              "exam": 45
+            },
+            {
+              "name": "Biology",
+              "ca": 28,
+              "exam": 50
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 58
+            },
+            {
+              "name": "Agriculture",
+              "ca": 25,
+              "exam": 58
+            },
+            {
+              "name": "Livestock",
+              "ca": 25,
+              "exam": 57
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 41
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Agriculture",
+              "ca": 26,
+              "exam": 60
+            },
+            {
+              "name": "Livestock",
+              "ca": 22,
+              "exam": 61
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 24,
+              "exam": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS3 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "student_id": "TCH-2025-093",
+  "full_name": "Adeniran Isaac",
+  "class_arm": "JSS3B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 22,
+              "exam": 33
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": 15
+            },
+            {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": 40
+            },
+            {
+              "name": "Basic Science",
+              "ca": 26,
+              "exam": 47
+            },
+            {
+              "name": "Pre-Vocational Studies",
+              "ca": 27,
+              "exam": 49
+            },
+            {
+              "name": "CRS",
+              "ca": 15,
+              "exam": 20
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 20
+            },
+            {
+              "name": "Yoruba",
+              "ca": 15,
+              "exam": 44
+            },
+            {
+              "name": "CCA",
+              "ca": 15,
+              "exam": 22
+            },
+            {
+              "name": "History",
+              "ca": 24,
+              "exam": 11
+            },
+            {
+              "name": "BST",
+              "ca": 21,
+              "exam": 28
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 19,
+              "exam": 41
+            },
+            {
+              "name": "PHE",
+              "ca": 16,
+              "exam": 23
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Digital Technology",
+              "ca": 12,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 17,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

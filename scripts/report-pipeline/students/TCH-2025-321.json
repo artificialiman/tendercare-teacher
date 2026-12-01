@@ -1,0 +1,112 @@
+{
+  "student_id": "TCH-2025-321",
+  "full_name": "Mathew Glory",
+  "class_arm": "SS3 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 8,
+              "exam": 26
+            },
+            {
+              "name": "English",
+              "ca": 21,
+              "exam": 50
+            },
+            {
+              "name": "Civic Education",
+              "ca": 15,
+              "exam": 59
+            },
+            {
+              "name": "Data Processing",
+              "ca": 15,
+              "exam": 25
+            },
+            {
+              "name": "Livestock",
+              "ca": 18,
+              "exam": 53
+            },
+            {
+              "name": "Government",
+              "ca": 13,
+              "exam": 55
+            },
+            {
+              "name": "Literature",
+              "ca": 29,
+              "exam": 37
+            },
+            {
+              "name": "Yoruba",
+              "ca": 22,
+              "exam": 44
+            },
+            {
+              "name": "CRS",
+              "ca": 27,
+              "exam": 56
+            },
+            {
+              "name": "History",
+              "ca": 15,
+              "exam": 28
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS3 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

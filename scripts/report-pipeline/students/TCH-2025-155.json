@@ -1,0 +1,65 @@
+{
+  "student_id": "TCH-2025-155",
+  "full_name": "Adebisi Ayomide",
+  "class_arm": "SS1 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS1 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 8,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 18,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 15,
+              "exam": 40
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

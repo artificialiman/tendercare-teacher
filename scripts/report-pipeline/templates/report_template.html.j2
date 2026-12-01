@@ -173,8 +173,9 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
             </button>
             <div class="year-body" id="year_{{ year.academic_year }}" hidden>
                 <div class="term-pills">
+                    {% set yi = loop.index0 %}
                     {% for term in year.terms %}
-                    <button type="button" class="term-pill{{ ' is-placeholder' if not term.digitized else '' }}" data-term-target="y{{ loop.index0 }}t{{ loop.index }}_{{ year.academic_year|replace('/', '-') }}">{{ term.term_name }}</button>
+                    <button type="button" class="term-pill{{ ' is-placeholder' if not term.digitized else '' }}" data-term-target="y{{ yi }}t{{ loop.index }}_{{ year.academic_year|replace('/', '-') }}">{{ term.term_name }}</button>
                     {% endfor %}
                 </div>
             </div>
@@ -184,8 +185,9 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 
     <div class="panel-viewport" id="panel-viewport">
         {% for year in years %}
+        {% set yi = loop.index0 %}
         {% for term in year.terms %}
-        {% set term_id = 'y' ~ loop.index0 ~ 't' ~ loop.index ~ '_' ~ year.academic_year|replace('/', '-') %}
+        {% set term_id = 'y' ~ yi ~ 't' ~ loop.index ~ '_' ~ year.academic_year|replace('/', '-') %}
         <div class="term-panel{{ ' is-placeholder' if not term.digitized else '' }}" id="panel_{{ term_id }}" data-term-id="{{ term_id }}" hidden>
             <div class="card-inner">
                 <svg class="watermark-crest"><use href="#crest-symbol"/></svg>

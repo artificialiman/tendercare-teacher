@@ -1,0 +1,137 @@
+{
+  "student_id": "TCH-2025-011",
+  "full_name": "Ehigie Jeffrey",
+  "class_arm": "JSS2A",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 30,
+              "exam": 45
+            },
+            {
+              "name": "Mathematics",
+              "ca": 28,
+              "exam": 28
+            },
+            {
+              "name": "Social Studies / Civic Education",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": 27
+            },
+            {
+              "name": "History",
+              "ca": 39,
+              "exam": 23
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 22,
+              "exam": 23
+            },
+            {
+              "name": "Yoruba",
+              "ca": 38,
+              "exam": 36
+            },
+            {
+              "name": "Business Studies",
+              "ca": 35,
+              "exam": 44
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 27,
+              "exam": 41
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 30
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 28,
+              "exam": 23
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 39,
+              "exam": 36
+            },
+            {
+              "name": "Horticulture",
+              "ca": 23,
+              "exam": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Business Studies",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 28,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 27,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 22,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

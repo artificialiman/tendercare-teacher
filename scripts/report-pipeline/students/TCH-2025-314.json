@@ -1,0 +1,117 @@
+{
+  "student_id": "TCH-2025-314",
+  "full_name": "Eduniyi Gideon",
+  "class_arm": "SS3 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 23,
+              "exam": 17
+            },
+            {
+              "name": "English",
+              "ca": 8,
+              "exam": 20
+            },
+            {
+              "name": "Civic Education",
+              "ca": 13,
+              "exam": 36
+            },
+            {
+              "name": "Data Processing",
+              "ca": 14,
+              "exam": 28
+            },
+            {
+              "name": "Livestock",
+              "ca": 10,
+              "exam": 39
+            },
+            {
+              "name": "Government",
+              "ca": 17,
+              "exam": 37
+            },
+            {
+              "name": "Literature",
+              "ca": 29,
+              "exam": 36
+            },
+            {
+              "name": "Yoruba",
+              "ca": 28,
+              "exam": 34
+            },
+            {
+              "name": "CRS",
+              "ca": 26,
+              "exam": 45
+            },
+            {
+              "name": "History",
+              "ca": 13,
+              "exam": 14
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS3 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 8,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 11,
+              "exam": 33
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

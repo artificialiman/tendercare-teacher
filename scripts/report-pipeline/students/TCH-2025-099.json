@@ -1,0 +1,152 @@
+{
+  "student_id": "TCH-2025-099",
+  "full_name": "Fagbola Oladerin Emmanualla",
+  "class_arm": "JSS3A",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 28,
+              "exam": 48
+            },
+            {
+              "name": "Pre-Vocational Studies",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 34,
+              "exam": 49
+            },
+            {
+              "name": "French",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 60,
+              "exam": 97
+            },
+            {
+              "name": "CCA",
+              "ca": 48,
+              "exam": 82
+            },
+            {
+              "name": "History",
+              "ca": 25,
+              "exam": 65
+            },
+            {
+              "name": "BST",
+              "ca": 55,
+              "exam": 93
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "PHE",
+              "ca": 44,
+              "exam": 84
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 35,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 24,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

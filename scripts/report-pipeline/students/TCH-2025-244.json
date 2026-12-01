@@ -1,0 +1,93 @@
+{
+  "student_id": "TCH-2025-244",
+  "full_name": "Kolawole rereoluwa",
+  "class_arm": "SS2 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Actuarial Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Maths",
+              "ca": 12,
+              "exam": 32
+            },
+            {
+              "name": "English",
+              "ca": 16,
+              "exam": 46
+            },
+            {
+              "name": "Civic",
+              "ca": 22,
+              "exam": 25
+            },
+            {
+              "name": "Livestock",
+              "ca": 10,
+              "exam": 39
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 20,
+              "exam": 35
+            },
+            {
+              "name": "Yoruba",
+              "ca": 30,
+              "exam": 27
+            },
+            {
+              "name": "Literature",
+              "ca": 28,
+              "exam": 23
+            },
+            {
+              "name": "History",
+              "ca": 15,
+              "exam": 28
+            },
+            {
+              "name": "Government",
+              "ca": 6,
+              "exam": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

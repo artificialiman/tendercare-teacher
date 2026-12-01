@@ -1,0 +1,97 @@
+{
+  "student_id": "TCH-2025-184",
+  "full_name": "Abdullateef Abdulsalam",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 22,
+              "exam": 48
+            },
+            {
+              "name": "English",
+              "ca": 19,
+              "exam": 52
+            },
+            {
+              "name": "Livestock",
+              "ca": 18,
+              "exam": 54
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 62
+            },
+            {
+              "name": "Biology",
+              "ca": 18,
+              "exam": 53
+            },
+            {
+              "name": "Chemistry",
+              "ca": 29,
+              "exam": 24
+            },
+            {
+              "name": "Physics",
+              "ca": 27,
+              "exam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 24,
+              "exam": 53
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

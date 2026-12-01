@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-224",
+  "full_name": "Oluwatoyin Eniola",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 56
+            },
+            {
+              "name": "English",
+              "ca": 20,
+              "exam": 52
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 54
+            },
+            {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 51
+            },
+            {
+              "name": "Biology",
+              "ca": 17,
+              "exam": 47
+            },
+            {
+              "name": "Chemistry",
+              "ca": 17,
+              "exam": 28
+            },
+            {
+              "name": "Physics",
+              "ca": 27,
+              "exam": 61
+            },
+            {
+              "name": "Agriculture",
+              "ca": 24,
+              "exam": 52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 24,
+              "exam": 52
+            },
+            {
+              "name": "Livestock",
+              "ca": 21,
+              "exam": 52
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

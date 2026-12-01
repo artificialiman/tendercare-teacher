@@ -1,0 +1,98 @@
+{
+  "student_id": "TCH-2025-108",
+  "full_name": "Olatunbosun Daniel",
+  "class_arm": "JSS3B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 22,
+              "exam": 24
+            },
+            {
+              "name": "Pre-Vocational Studies",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 8,
+              "exam": 40
+            },
+            {
+              "name": "French",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 45,
+              "exam": 75
+            },
+            {
+              "name": "CCA",
+              "ca": 31,
+              "exam": 51
+            },
+            {
+              "name": "History",
+              "ca": 7,
+              "exam": 45
+            },
+            {
+              "name": "BST",
+              "ca": 48,
+              "exam": 76
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "PHE",
+              "ca": 14,
+              "exam": 35
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

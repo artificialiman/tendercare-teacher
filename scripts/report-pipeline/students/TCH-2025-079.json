@@ -1,0 +1,114 @@
+{
+  "student_id": "TCH-2025-079",
+  "full_name": "Olowu Jamal",
+  "class_arm": "JSS3A",
+  "entry_year": "2024/2025",
+  "years": [
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 37,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 19,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "student_id": "TCH-2025-001",
+  "full_name": "Abraham Comfort Princess",
+  "class_arm": "JSS2A",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 40,
+              "exam": 55
+            },
+            {
+              "name": "Mathematics",
+              "ca": 32,
+              "exam": 41
+            },
+            {
+              "name": "Social Studies / Civic Education",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 31,
+              "exam": 53
+            },
+            {
+              "name": "History",
+              "ca": 39,
+              "exam": 32
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 40,
+              "exam": 39
+            },
+            {
+              "name": "Yoruba",
+              "ca": 30,
+              "exam": 42
+            },
+            {
+              "name": "Business Studies",
+              "ca": 39,
+              "exam": 50
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 40,
+              "exam": 59
+            },
+            {
+              "name": "French",
+              "ca": 37,
+              "exam": 51
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 36,
+              "exam": 48
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 36,
+              "exam": 57
+            },
+            {
+              "name": "Horticulture",
+              "ca": 21,
+              "exam": 41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Business Studies",
+              "ca": 38,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 35,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 39,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

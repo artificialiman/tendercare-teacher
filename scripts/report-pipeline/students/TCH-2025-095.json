@@ -1,0 +1,117 @@
+{
+  "student_id": "TCH-2025-095",
+  "full_name": "Akinade Darasimi",
+  "class_arm": "JSS3B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 34,
+              "exam": 53
+            },
+            {
+              "name": "Pre-Vocational Studies",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 47,
+              "exam": 62
+            },
+            {
+              "name": "French",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 60,
+              "exam": 100
+            },
+            {
+              "name": "CCA",
+              "ca": 50,
+              "exam": 87
+            },
+            {
+              "name": "History",
+              "ca": 33,
+              "exam": 73
+            },
+            {
+              "name": "BST",
+              "ca": 58,
+              "exam": 98
+            },
+            {
+              "name": "PHE",
+              "ca": 84.5,
+              "exam": null
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Digital Technology",
+              "ca": 21,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 17,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "student_id": "TCH-2025-062",
+  "full_name": "Alaka Faridat",
+  "class_arm": "JSS3A",
+  "entry_year": "2024/2025",
+  "years": [
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 40,
+              "exam": 56
+            },
+            {
+              "name": "Mathematics",
+              "ca": 28,
+              "exam": 54
+            },
+            {
+              "name": "National Values",
+              "ca": 40,
+              "exam": 58
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 40,
+              "exam": 57
+            },
+            {
+              "name": "History",
+              "ca": 40,
+              "exam": 55
+            },
+            {
+              "name": "P.V.S",
+              "ca": 40,
+              "exam": 55
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 40,
+              "exam": 53
+            },
+            {
+              "name": "Yoruba",
+              "ca": 38,
+              "exam": 53
+            },
+            {
+              "name": "Business Studies",
+              "ca": 35,
+              "exam": 59
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 40,
+              "exam": 59
+            },
+            {
+              "name": "French",
+              "ca": 36,
+              "exam": 60
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 40,
+              "exam": 56
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 60
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 40,
+              "exam": 57
+            },
+            {
+              "name": "Mathematics",
+              "ca": 37,
+              "exam": 54
+            },
+            {
+              "name": "National Values",
+              "ca": 34,
+              "exam": 60
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 38,
+              "exam": 55
+            },
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 40,
+              "exam": 60
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 60
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 40,
+              "exam": 59
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 39,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 40,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

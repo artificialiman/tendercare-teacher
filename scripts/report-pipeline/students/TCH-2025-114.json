@@ -1,0 +1,137 @@
+{
+  "student_id": "TCH-2025-114",
+  "full_name": "Suli Fridaus",
+  "class_arm": "JSS3B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 33,
+              "exam": 54
+            },
+            {
+              "name": "Mathematics",
+              "ca": 36,
+              "exam": 24
+            },
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": 60
+            },
+            {
+              "name": "Basic Science",
+              "ca": 33,
+              "exam": 48
+            },
+            {
+              "name": "Pre-Vocational Studies",
+              "ca": 36,
+              "exam": 55
+            },
+            {
+              "name": "CRS",
+              "ca": 28,
+              "exam": 49
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 48
+            },
+            {
+              "name": "Yoruba",
+              "ca": 36,
+              "exam": 51
+            },
+            {
+              "name": "CCA",
+              "ca": 40,
+              "exam": 52
+            },
+            {
+              "name": "History",
+              "ca": 40,
+              "exam": 21
+            },
+            {
+              "name": "BST",
+              "ca": 40,
+              "exam": 54
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 57
+            },
+            {
+              "name": "PHE",
+              "ca": 46,
+              "exam": 56
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 37,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 35,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

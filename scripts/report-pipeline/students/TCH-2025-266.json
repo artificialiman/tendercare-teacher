@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-266",
+  "full_name": "Akinyugha kehinde",
+  "class_arm": "SS2 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Actuarial Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Maths",
+              "ca": 21,
+              "exam": 58
+            },
+            {
+              "name": "English",
+              "ca": 10,
+              "exam": 36
+            },
+            {
+              "name": "Civic",
+              "ca": 29,
+              "exam": 65
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 55
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 28,
+              "exam": 62
+            },
+            {
+              "name": "Yoruba",
+              "ca": 28,
+              "exam": 52
+            },
+            {
+              "name": "Literature",
+              "ca": 30,
+              "exam": 60
+            },
+            {
+              "name": "History",
+              "ca": 18,
+              "exam": 37
+            },
+            {
+              "name": "Government",
+              "ca": 10,
+              "exam": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 65
+            },
+            {
+              "name": "Livestock",
+              "ca": 22,
+              "exam": 54
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

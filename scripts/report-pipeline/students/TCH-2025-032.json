@@ -1,14 +1,14 @@
 {
   "student_id": "TCH-2025-032",
   "full_name": "Adeyemi Modesire",
-  "class_arm": "JSS1B",
+  "class_arm": "JSS2B",
   "entry_year": "2025/2026",
   "access_code_hint": "12345678",
   "years": [
     {
       "academic_year": "2025/2026",
       "class_at_time": "JS1",
-      "is_current": true,
+      "is_current": false,
       "terms": [
         {
           "term_name": "First",
@@ -90,6 +90,84 @@
           ],
           "teacher_remark": null,
           "principal_remark": null
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 38,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 39,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 39,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
         }
       ]
     }

@@ -106,7 +106,26 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 24,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 55
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

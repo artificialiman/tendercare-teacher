@@ -1,0 +1,172 @@
+{
+  "student_id": "TCH-2025-036",
+  "full_name": "Asuluka Obioma",
+  "class_arm": "JSS2B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 25,
+              "exam": 28
+            },
+            {
+              "name": "English Language",
+              "ca": 34,
+              "exam": 16
+            },
+            {
+              "name": "Basic Science",
+              "ca": 27,
+              "exam": 43
+            },
+            {
+              "name": "P.V.S",
+              "ca": 10,
+              "exam": 16
+            },
+            {
+              "name": "History",
+              "ca": 28,
+              "exam": 20
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": 17
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 20,
+              "exam": 12
+            },
+            {
+              "name": "Yoruba",
+              "ca": 10,
+              "exam": 23
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 20
+            },
+            {
+              "name": "National Values Education",
+              "ca": 21,
+              "exam": 20
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 10,
+              "exam": 3
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 14,
+              "exam": 10
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 15,
+              "exam": 29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 19,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 11,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 17,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 20,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

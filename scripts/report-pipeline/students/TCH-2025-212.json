@@ -1,0 +1,92 @@
+{
+  "student_id": "TCH-2025-212",
+  "full_name": "Lawal Promise",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 39
+            },
+            {
+              "name": "Civic Education",
+              "ca": 25,
+              "exam": 57
+            },
+            {
+              "name": "Biology",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Physics",
+              "ca": 19,
+              "exam": 44
+            },
+            {
+              "name": "Agriculture",
+              "ca": 30,
+              "exam": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 22,
+              "exam": 37
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 45
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

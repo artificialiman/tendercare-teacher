@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-248",
+  "full_name": "Friday Destiny",
+  "class_arm": "SS2 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Actuarial Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Maths",
+              "ca": 20,
+              "exam": 51
+            },
+            {
+              "name": "English",
+              "ca": 14,
+              "exam": 45
+            },
+            {
+              "name": "Civic",
+              "ca": 23,
+              "exam": 56
+            },
+            {
+              "name": "Livestock",
+              "ca": 24,
+              "exam": 45
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 24,
+              "exam": 56
+            },
+            {
+              "name": "Yoruba",
+              "ca": 20,
+              "exam": 36
+            },
+            {
+              "name": "Literature",
+              "ca": 29,
+              "exam": 45
+            },
+            {
+              "name": "History",
+              "ca": 22,
+              "exam": 44
+            },
+            {
+              "name": "Government",
+              "ca": 15,
+              "exam": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Civic Education",
+              "ca": 14,
+              "exam": 49
+            },
+            {
+              "name": "Livestock",
+              "ca": 19,
+              "exam": 47
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

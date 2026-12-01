@@ -1,0 +1,189 @@
+{
+  "student_id": "TCH-2025-070",
+  "full_name": "Edeniyi Ukharia",
+  "class_arm": "JSS3A",
+  "entry_year": "2024/2025",
+  "years": [
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 35,
+              "exam": 28
+            },
+            {
+              "name": "Mathematics",
+              "ca": 10,
+              "exam": 24
+            },
+            {
+              "name": "National Values",
+              "ca": 30,
+              "exam": 39
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 15,
+              "exam": 22
+            },
+            {
+              "name": "History",
+              "ca": 25,
+              "exam": 41
+            },
+            {
+              "name": "P.V.S",
+              "ca": 28,
+              "exam": 34
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 25,
+              "exam": 29
+            },
+            {
+              "name": "Yoruba",
+              "ca": 30,
+              "exam": 42
+            },
+            {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": 50
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 32,
+              "exam": 46
+            },
+            {
+              "name": "French",
+              "ca": 25,
+              "exam": 25
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 28,
+              "exam": 45
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 16,
+              "exam": 23
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 21,
+              "exam": 39
+            },
+            {
+              "name": "Mathematics",
+              "ca": 25,
+              "exam": 36
+            },
+            {
+              "name": "National Values",
+              "ca": 29,
+              "exam": 36
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": 39
+            },
+            {
+              "name": "P.V.S",
+              "ca": 20,
+              "exam": 34
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 32,
+              "exam": 20
+            },
+            {
+              "name": "Business Studies",
+              "ca": 25,
+              "exam": 32
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 25,
+              "exam": 32
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 31
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": 34
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 29,
+              "exam": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

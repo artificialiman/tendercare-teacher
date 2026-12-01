@@ -1,0 +1,97 @@
+{
+  "student_id": "TCH-2025-192",
+  "full_name": "Akinyugha Taiwo",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 28,
+              "exam": 58
+            },
+            {
+              "name": "English",
+              "ca": 23,
+              "exam": 60
+            },
+            {
+              "name": "Livestock",
+              "ca": 24,
+              "exam": 57
+            },
+            {
+              "name": "Civic Education",
+              "ca": 28,
+              "exam": 67
+            },
+            {
+              "name": "Biology",
+              "ca": 18,
+              "exam": 55
+            },
+            {
+              "name": "Physics",
+              "ca": 29,
+              "exam": 67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 24,
+              "exam": 64
+            },
+            {
+              "name": "Livestock",
+              "ca": 27,
+              "exam": 55
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

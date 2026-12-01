@@ -49,7 +49,51 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 15,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 16,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 27,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 14,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

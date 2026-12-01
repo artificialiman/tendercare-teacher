@@ -1,0 +1,119 @@
+{
+  "student_id": "TCH-2025-077",
+  "full_name": "Obaoye Dorcas",
+  "class_arm": "JSS3A",
+  "entry_year": "2024/2025",
+  "years": [
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 33,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 36,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 36,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 33,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 37,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 27,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

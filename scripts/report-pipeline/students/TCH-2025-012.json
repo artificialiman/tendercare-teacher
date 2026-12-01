@@ -1,0 +1,137 @@
+{
+  "student_id": "TCH-2025-012",
+  "full_name": "Enabulele Newton",
+  "class_arm": "JSS2A",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 35,
+              "exam": 51
+            },
+            {
+              "name": "Mathematics",
+              "ca": 32,
+              "exam": 40
+            },
+            {
+              "name": "Social Studies / Civic Education",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 31,
+              "exam": 50
+            },
+            {
+              "name": "History",
+              "ca": 38,
+              "exam": 32
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 25,
+              "exam": 39
+            },
+            {
+              "name": "Yoruba",
+              "ca": null,
+              "exam": 51
+            },
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": 50
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 40,
+              "exam": 55
+            },
+            {
+              "name": "French",
+              "ca": 35,
+              "exam": 48
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 38,
+              "exam": 53
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 60
+            },
+            {
+              "name": "Horticulture",
+              "ca": 30,
+              "exam": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 37,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 40,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

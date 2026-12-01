@@ -1,0 +1,225 @@
+{
+  "student_id": "TCH-2025-281",
+  "full_name": "Enabulele Itohan",
+  "class_arm": "SS3 Science",
+  "entry_year": "2021/2022",
+  "years": [
+    {
+      "academic_year": "2021/2022",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2022/2023",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2023/2024",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS2 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 20,
+              "exam": 39
+            },
+            {
+              "name": "Mathematics",
+              "ca": 25,
+              "exam": 41
+            },
+            {
+              "name": "Physics",
+              "ca": 25,
+              "exam": 50
+            },
+            {
+              "name": "Chemistry",
+              "ca": 22,
+              "exam": 44
+            },
+            {
+              "name": "Biology",
+              "ca": 22,
+              "exam": 41
+            },
+            {
+              "name": "Civic Education",
+              "ca": 22,
+              "exam": 54
+            },
+            {
+              "name": "Agriculture",
+              "ca": 26,
+              "exam": 36
+            },
+            {
+              "name": "Livestock",
+              "ca": 25,
+              "exam": 44
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 42
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 24,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 21,
+              "exam": 53
+            },
+            {
+              "name": "Physics",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 50
+            },
+            {
+              "name": "Agriculture",
+              "ca": 28,
+              "exam": 51
+            },
+            {
+              "name": "Livestock",
+              "ca": 18,
+              "exam": 46
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS3 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 22,
+              "exam": 50
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

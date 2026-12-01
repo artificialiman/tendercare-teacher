@@ -12,7 +12,66 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 39,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 36,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 36,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 33,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 36,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 32,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

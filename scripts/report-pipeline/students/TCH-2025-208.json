@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-208",
+  "full_name": "Ramos Hassanat",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 21,
+              "exam": 44
+            },
+            {
+              "name": "English",
+              "ca": 19,
+              "exam": 39
+            },
+            {
+              "name": "Livestock",
+              "ca": 26,
+              "exam": 40
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 32
+            },
+            {
+              "name": "Biology",
+              "ca": 18,
+              "exam": 43
+            },
+            {
+              "name": "Chemistry",
+              "ca": 26,
+              "exam": 33
+            },
+            {
+              "name": "Physics",
+              "ca": 27,
+              "exam": 54
+            },
+            {
+              "name": "Agriculture",
+              "ca": 18,
+              "exam": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 23,
+              "exam": 32
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 44
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

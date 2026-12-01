@@ -1,0 +1,167 @@
+{
+  "student_id": "TCH-2025-050",
+  "full_name": "Onibodo Quadri",
+  "class_arm": "JSS2B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 22,
+              "exam": 51
+            },
+            {
+              "name": "English Language",
+              "ca": 24,
+              "exam": 21
+            },
+            {
+              "name": "Basic Science",
+              "ca": 25,
+              "exam": 40
+            },
+            {
+              "name": "P.V.S",
+              "ca": 15,
+              "exam": 11
+            },
+            {
+              "name": "History",
+              "ca": 22,
+              "exam": 23
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": 17
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 25,
+              "exam": 11
+            },
+            {
+              "name": "Yoruba",
+              "ca": 10,
+              "exam": 23
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 20
+            },
+            {
+              "name": "National Values Education",
+              "ca": 22,
+              "exam": 54
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 15,
+              "exam": 30
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 10
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 15,
+              "exam": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 17,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 15,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 14,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

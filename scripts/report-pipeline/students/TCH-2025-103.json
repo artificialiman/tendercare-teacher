@@ -1,0 +1,137 @@
+{
+  "student_id": "TCH-2025-103",
+  "full_name": "Kamilu Saheed",
+  "class_arm": "JSS3B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 15,
+              "exam": 47
+            },
+            {
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 18
+            },
+            {
+              "name": "Business Studies",
+              "ca": 26,
+              "exam": 59
+            },
+            {
+              "name": "Basic Science",
+              "ca": 26,
+              "exam": 39
+            },
+            {
+              "name": "Pre-Vocational Studies",
+              "ca": 29,
+              "exam": 24
+            },
+            {
+              "name": "CRS",
+              "ca": 32,
+              "exam": 43
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 30
+            },
+            {
+              "name": "Yoruba",
+              "ca": 20,
+              "exam": 30
+            },
+            {
+              "name": "CCA",
+              "ca": 18,
+              "exam": 49
+            },
+            {
+              "name": "History",
+              "ca": 23,
+              "exam": 27
+            },
+            {
+              "name": "BST",
+              "ca": 39,
+              "exam": 32
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 25
+            },
+            {
+              "name": "PHE",
+              "ca": 15,
+              "exam": 15
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Digital Technology",
+              "ca": 21,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 33,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 29,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

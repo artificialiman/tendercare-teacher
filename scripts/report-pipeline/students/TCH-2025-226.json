@@ -1,0 +1,102 @@
+{
+  "student_id": "TCH-2025-226",
+  "full_name": "Onwuegbule Wisdom",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 18,
+              "exam": 31
+            },
+            {
+              "name": "English",
+              "ca": 14,
+              "exam": 36
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 57
+            },
+            {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 42
+            },
+            {
+              "name": "Biology",
+              "ca": 18,
+              "exam": 46
+            },
+            {
+              "name": "Chemistry",
+              "ca": 15,
+              "exam": 10
+            },
+            {
+              "name": "Physics",
+              "ca": 24,
+              "exam": 43
+            },
+            {
+              "name": "Agriculture",
+              "ca": 18,
+              "exam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 21,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 31
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

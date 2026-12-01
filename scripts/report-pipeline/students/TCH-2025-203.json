@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-203",
+  "full_name": "Chukwuemeka Favour",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 29,
+              "exam": 56
+            },
+            {
+              "name": "English",
+              "ca": 23,
+              "exam": 65
+            },
+            {
+              "name": "Livestock",
+              "ca": 26,
+              "exam": 57
+            },
+            {
+              "name": "Civic Education",
+              "ca": 28,
+              "exam": 54
+            },
+            {
+              "name": "Biology",
+              "ca": 26,
+              "exam": 50
+            },
+            {
+              "name": "Chemistry",
+              "ca": 28,
+              "exam": 41
+            },
+            {
+              "name": "Physics",
+              "ca": 29,
+              "exam": 63
+            },
+            {
+              "name": "Agriculture",
+              "ca": 30,
+              "exam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 24,
+              "exam": 53
+            },
+            {
+              "name": "Livestock",
+              "ca": 22,
+              "exam": 52
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

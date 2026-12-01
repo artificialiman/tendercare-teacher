@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-006",
+  "full_name": "Adeoye Ikimot",
+  "class_arm": "JSS2A",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 37,
+              "exam": 52
+            },
+            {
+              "name": "History",
+              "ca": 34,
+              "exam": 23
+            },
+            {
+              "name": "Yoruba",
+              "ca": 40,
+              "exam": 50
+            },
+            {
+              "name": "Business Studies",
+              "ca": 36,
+              "exam": 45
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 40,
+              "exam": 59
+            },
+            {
+              "name": "French",
+              "ca": 35,
+              "exam": 44
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 40,
+              "exam": 49
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 39,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

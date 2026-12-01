@@ -1,0 +1,179 @@
+{
+  "student_id": "TCH-2025-061",
+  "full_name": "Agbabiaka Ella",
+  "class_arm": "JSS3A",
+  "entry_year": "2024/2025",
+  "years": [
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS2A",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 33,
+              "exam": 51
+            },
+            {
+              "name": "Mathematics",
+              "ca": 15,
+              "exam": 33
+            },
+            {
+              "name": "National Values",
+              "ca": 22,
+              "exam": 48
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 31,
+              "exam": 50
+            },
+            {
+              "name": "History",
+              "ca": 35,
+              "exam": 42
+            },
+            {
+              "name": "P.V.S",
+              "ca": 40,
+              "exam": 44
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 35,
+              "exam": 44
+            },
+            {
+              "name": "Yoruba",
+              "ca": 40,
+              "exam": 44
+            },
+            {
+              "name": "Business Studies",
+              "ca": 35,
+              "exam": 53
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 30,
+              "exam": 50
+            },
+            {
+              "name": "French",
+              "ca": 36,
+              "exam": 40
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 34,
+              "exam": 53
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 58
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 38,
+              "exam": 51
+            },
+            {
+              "name": "Mathematics",
+              "ca": 31,
+              "exam": 37
+            },
+            {
+              "name": "National Values",
+              "ca": 29,
+              "exam": 50
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 26,
+              "exam": 42
+            },
+            {
+              "name": "Business Studies",
+              "ca": 39,
+              "exam": 50
+            },
+            {
+              "name": "Basic Science & Technology",
+              "ca": 30,
+              "exam": 51
+            },
+            {
+              "name": "French",
+              "ca": 24,
+              "exam": 32
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 48,
+              "exam": 50
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS3A",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

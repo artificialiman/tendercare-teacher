@@ -30,7 +30,31 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Business Studies",
+              "ca": 36,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 32,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 33,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

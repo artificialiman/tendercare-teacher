@@ -1,0 +1,216 @@
+{
+  "student_id": "TCH-2025-278",
+  "full_name": "Bakare Aliyat",
+  "class_arm": "SS3 Science",
+  "entry_year": "2021/2022",
+  "years": [
+    {
+      "academic_year": "2021/2022",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2022/2023",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2023/2024",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2024/2025",
+      "class_at_time": "(not recorded)",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS2 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 20,
+              "exam": 50
+            },
+            {
+              "name": "Mathematics",
+              "ca": 25,
+              "exam": 56
+            },
+            {
+              "name": "Physics",
+              "ca": 17,
+              "exam": 30
+            },
+            {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": 35
+            },
+            {
+              "name": "Biology",
+              "ca": 30,
+              "exam": 49
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 64
+            },
+            {
+              "name": "Agriculture",
+              "ca": 25,
+              "exam": 53
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 44
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 29
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 19,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 18,
+              "exam": 68
+            },
+            {
+              "name": "Physics",
+              "ca": 28,
+              "exam": null
+            },
+            {
+              "name": "Chemistry",
+              "ca": 25,
+              "exam": 25
+            },
+            {
+              "name": "Biology",
+              "ca": 24,
+              "exam": 49
+            },
+            {
+              "name": "Civic Education",
+              "ca": 65,
+              "exam": null
+            },
+            {
+              "name": "Agriculture",
+              "ca": 30,
+              "exam": 63
+            },
+            {
+              "name": "Livestock",
+              "ca": 18,
+              "exam": 61
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 27,
+              "exam": 41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS3 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "student_id": "TCH-2025-211",
+  "full_name": "Julius-Caleb Okenwan",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 28,
+              "exam": 66
+            },
+            {
+              "name": "English",
+              "ca": 24,
+              "exam": 65
+            },
+            {
+              "name": "Livestock",
+              "ca": 24,
+              "exam": 57
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": 68
+            },
+            {
+              "name": "Biology",
+              "ca": 26,
+              "exam": 55
+            },
+            {
+              "name": "Chemistry",
+              "ca": 30,
+              "exam": 48
+            },
+            {
+              "name": "Physics",
+              "ca": 29,
+              "exam": 88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": 70
+            },
+            {
+              "name": "Livestock",
+              "ca": 25,
+              "exam": 60
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

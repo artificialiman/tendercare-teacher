@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-257",
+  "full_name": "Ikujuni Oluwasikemi",
+  "class_arm": "SS2 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Actuarial Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Maths",
+              "ca": 23,
+              "exam": 45
+            },
+            {
+              "name": "English",
+              "ca": 20,
+              "exam": 47
+            },
+            {
+              "name": "Civic",
+              "ca": 26,
+              "exam": 61
+            },
+            {
+              "name": "Livestock",
+              "ca": 14,
+              "exam": 71
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 28,
+              "exam": 38
+            },
+            {
+              "name": "Yoruba",
+              "ca": 28,
+              "exam": 50
+            },
+            {
+              "name": "Literature",
+              "ca": 30,
+              "exam": 49
+            },
+            {
+              "name": "History",
+              "ca": 23,
+              "exam": 40
+            },
+            {
+              "name": "Government",
+              "ca": 20,
+              "exam": 57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Civic Education",
+              "ca": 22,
+              "exam": 48
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 51
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

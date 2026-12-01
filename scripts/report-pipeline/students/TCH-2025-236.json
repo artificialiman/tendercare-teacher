@@ -1,0 +1,93 @@
+{
+  "student_id": "TCH-2025-236",
+  "full_name": "Ekum honesty",
+  "class_arm": "SS2 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Actuarial Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Maths",
+              "ca": 17,
+              "exam": 30
+            },
+            {
+              "name": "English",
+              "ca": 10,
+              "exam": 45
+            },
+            {
+              "name": "Civic",
+              "ca": 24,
+              "exam": 39
+            },
+            {
+              "name": "Livestock",
+              "ca": 18,
+              "exam": 29
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 22,
+              "exam": 46
+            },
+            {
+              "name": "Yoruba",
+              "ca": 24,
+              "exam": 48
+            },
+            {
+              "name": "Literature",
+              "ca": 29,
+              "exam": 39
+            },
+            {
+              "name": "History",
+              "ca": 22,
+              "exam": 29
+            },
+            {
+              "name": "Government",
+              "ca": 30,
+              "exam": 39
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

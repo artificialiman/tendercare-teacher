@@ -1,0 +1,162 @@
+{
+  "student_id": "TCH-2025-039",
+  "full_name": "Dickson Samson",
+  "class_arm": "JSS2B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 18,
+              "exam": 25
+            },
+            {
+              "name": "English Language",
+              "ca": 27,
+              "exam": 30
+            },
+            {
+              "name": "Basic Science",
+              "ca": 20,
+              "exam": 40
+            },
+            {
+              "name": "P.V.S",
+              "ca": 15,
+              "exam": 25
+            },
+            {
+              "name": "History",
+              "ca": 24,
+              "exam": 23
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 30,
+              "exam": 30
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 10,
+              "exam": 12
+            },
+            {
+              "name": "Yoruba",
+              "ca": 21,
+              "exam": 23
+            },
+            {
+              "name": "French",
+              "ca": 24,
+              "exam": 25
+            },
+            {
+              "name": "National Values Education",
+              "ca": 4,
+              "exam": 24
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 20,
+              "exam": 30
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 26,
+              "exam": 29
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 18,
+              "exam": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 24,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 24,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 29,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

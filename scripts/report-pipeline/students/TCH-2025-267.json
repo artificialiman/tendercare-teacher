@@ -1,0 +1,97 @@
+{
+  "student_id": "TCH-2025-267",
+  "full_name": "Musa emmanuella",
+  "class_arm": "SS2 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Actuarial Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English",
+              "ca": 12,
+              "exam": 56
+            },
+            {
+              "name": "Civic",
+              "ca": 30,
+              "exam": 66
+            },
+            {
+              "name": "Livestock",
+              "ca": 14,
+              "exam": 50
+            },
+            {
+              "name": "Government",
+              "ca": null,
+              "exam": null
+            },
+            {
+              "name": "Marketing",
+              "ca": 65,
+              "exam": 95
+            },
+            {
+              "name": "Commerce",
+              "ca": 64,
+              "exam": 94
+            },
+            {
+              "name": "Economics",
+              "ca": null,
+              "exam": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": 69
+            },
+            {
+              "name": "Livestock",
+              "ca": 27,
+              "exam": 55
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

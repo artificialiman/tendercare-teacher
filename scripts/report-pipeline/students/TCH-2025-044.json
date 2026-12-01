@@ -1,0 +1,172 @@
+{
+  "student_id": "TCH-2025-044",
+  "full_name": "Jewoola Olamide",
+  "class_arm": "JSS2B",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "JSS1B",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 34,
+              "exam": 53
+            },
+            {
+              "name": "English Language",
+              "ca": 39,
+              "exam": 46
+            },
+            {
+              "name": "Basic Science",
+              "ca": 39,
+              "exam": 43
+            },
+            {
+              "name": "P.V.S",
+              "ca": 18,
+              "exam": 27
+            },
+            {
+              "name": "History",
+              "ca": 38,
+              "exam": 34
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 25,
+              "exam": 43
+            },
+            {
+              "name": "CRS/IRS",
+              "ca": 37,
+              "exam": 35
+            },
+            {
+              "name": "Yoruba",
+              "ca": 38,
+              "exam": 35
+            },
+            {
+              "name": "French",
+              "ca": 34,
+              "exam": 30
+            },
+            {
+              "name": "National Values Education",
+              "ca": 29,
+              "exam": 40
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 38,
+              "exam": 38
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 37,
+              "exam": 59
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 40,
+              "exam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "JSS2B",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 40,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 38,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 37,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 35,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 35,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 40,
+              "exam": null
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

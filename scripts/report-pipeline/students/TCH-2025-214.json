@@ -1,14 +1,14 @@
 {
   "student_id": "TCH-2025-214",
   "full_name": "Musa Nimotallahi",
-  "class_arm": "SS1 Science",
+  "class_arm": "SS2 Science",
   "entry_year": "2025/2026",
   "access_code_hint": "12345678",
   "years": [
     {
       "academic_year": "2025/2026",
       "class_at_time": "SS1 Science",
-      "is_current": true,
+      "is_current": false,
       "terms": [
         {
           "term_name": "First",
@@ -50,6 +50,44 @@
           ],
           "teacher_remark": null,
           "principal_remark": null
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 63
+            },
+            {
+              "name": "Livestock",
+              "ca": 23,
+              "exam": 52
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
         }
       ]
     }

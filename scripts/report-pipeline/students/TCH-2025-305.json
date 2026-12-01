@@ -1,0 +1,117 @@
+{
+  "student_id": "TCH-2025-305",
+  "full_name": "Abisoye Gold",
+  "class_arm": "SS3 Actuarial",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS2 Actuarial",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 17,
+              "exam": 47
+            },
+            {
+              "name": "English",
+              "ca": 18,
+              "exam": 46
+            },
+            {
+              "name": "Civic Education",
+              "ca": 15,
+              "exam": 42
+            },
+            {
+              "name": "Data Processing",
+              "ca": 23,
+              "exam": 23
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 52
+            },
+            {
+              "name": "Government",
+              "ca": 10,
+              "exam": 49
+            },
+            {
+              "name": "Literature",
+              "ca": 29,
+              "exam": 35
+            },
+            {
+              "name": "Yoruba",
+              "ca": 24,
+              "exam": 39
+            },
+            {
+              "name": "CRS",
+              "ca": 22,
+              "exam": 30
+            },
+            {
+              "name": "History",
+              "ca": 28,
+              "exam": 29
+            }
+          ]
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS3 Actuarial",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 16,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 40
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}

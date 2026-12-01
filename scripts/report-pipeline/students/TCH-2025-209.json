@@ -1,0 +1,107 @@
+{
+  "student_id": "TCH-2025-209",
+  "full_name": "Hilary Favour",
+  "class_arm": "SS2 Science",
+  "entry_year": "2025/2026",
+  "years": [
+    {
+      "academic_year": "2025/2026",
+      "class_at_time": "SS1 Science",
+      "is_current": false,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": false
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 23,
+              "exam": 48
+            },
+            {
+              "name": "English",
+              "ca": 14,
+              "exam": 46
+            },
+            {
+              "name": "Livestock",
+              "ca": 26,
+              "exam": 51
+            },
+            {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 48
+            },
+            {
+              "name": "Biology",
+              "ca": 18,
+              "exam": 46
+            },
+            {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": 33
+            },
+            {
+              "name": "Physics",
+              "ca": 29,
+              "exam": 60
+            },
+            {
+              "name": "Agriculture",
+              "ca": 30,
+              "exam": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academic_year": "2026/2027",
+      "class_at_time": "SS2 Science",
+      "is_current": true,
+      "terms": [
+        {
+          "term_name": "First",
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 44
+            },
+            {
+              "name": "Livestock",
+              "ca": 19,
+              "exam": 49
+            }
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
+        },
+        {
+          "term_name": "Second",
+          "digitized": false
+        },
+        {
+          "term_name": "Third",
+          "digitized": false
+        }
+      ]
+    }
+  ]
+}
