@@ -4050,6 +4050,62 @@
    "status": "active",
    "admitted_academic_year": "2026/2027",
    "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-112",
+   "full_name": "Ndubuisi Peter",
+   "class_id": "SS3 Science",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-113",
+   "full_name": "Audu Vanessa",
+   "class_id": "SS3 Science",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-114",
+   "full_name": "Neri Raphael",
+   "class_id": "SS3 Science",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-115",
+   "full_name": "Orukpe Glory",
+   "class_id": "SS3 Science",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-116",
+   "full_name": "Fowowe Isabella Abiola",
+   "class_id": "SS3 Science",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-117",
+   "full_name": "Alaka Fawas",
+   "class_id": "SS3 Science",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
+  },
+  {
+   "id": "TCH-2026-118",
+   "full_name": "Abdulsalam Aliyat",
+   "class_id": "SS3 Actuarial",
+   "status": "active",
+   "admitted_academic_year": "2026/2027",
+   "admission_type": "transfer_in"
   }
  ]
 }

@@ -1,0 +1,9 @@
+{"academic_year":"2026/2027","source":"First-term CA record sheets, 2026/2027 (Livestock, English, Civic). Confirmed by Mr Iman on 1 Dec 2026: Ndubuisi Peter and Audu Vanessa are new; Neri Raphael (written Neo/Neri), Orukpe Glory, Fowowe Isabella Abiola, Alaka Fawas and Abdulsalam Aliyat are existing students missing from the roster.",
+"changes":[
+ {"action":"add","full_name":"Ndubuisi Peter","class_id":"SS3 Science","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Audu Vanessa","class_id":"SS3 Science","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Neri Raphael","class_id":"SS3 Science","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Orukpe Glory","class_id":"SS3 Science","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Fowowe Isabella Abiola","class_id":"SS3 Science","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Alaka Fawas","class_id":"SS3 Science","admission_type":"transfer_in"},
+ {"action":"add","full_name":"Abdulsalam Aliyat","class_id":"SS3 Actuarial","admission_type":"transfer_in"}]}
