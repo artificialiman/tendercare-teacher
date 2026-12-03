@@ -119,6 +119,11 @@
               "exam": 61
             },
             {
+              "name": "Agricultural Science",
+              "ca": 22,
+              "exam": 45
+            },
+            {
               "name": "Livestock",
               "ca": 20,
               "exam": 54
