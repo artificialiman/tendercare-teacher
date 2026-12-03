@@ -82,6 +82,9 @@ class_subjects = [
         r"\('([^']+)', \(select id from subjects where name = '([^']+)'\)\)",
         block(roster_sql, 'insert into class_subjects', 'on conflict'))
 ]
+# Taught this session but missing from 001 (seen on the 2026/2027 first-term CA sheets).
+EXTRA_CLASS_SUBJECTS = [[c, 'nve'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B')] + [[c, 'dt'] for c in ('JSS3A', 'JSS3B')]
+class_subjects += [x for x in EXTRA_CLASS_SUBJECTS if x not in class_subjects]
 
 # --- students ----------------------------------------------------------
 students = [list(t) for t in re.findall(
@@ -146,6 +149,9 @@ if INCLUDE_SEED_SCORES:
         num = lambda v: None if v == 'null' else float(v)
         scores.append([stu, subj_id, term, num(ca), num(exam)])
 
+# Fields transcribed by the office from the paper record sheets are read-only on every device.
+OFFICE_SOURCE = 'CA record sheets (transcribed)'
+office_locked: list[str] = []
 if INCLUDE_TERM_SCORES:
     term_ids = {t['id'] for t in terms}
     merged_rows = dropped = 0
@@ -160,6 +166,9 @@ if INCLUDE_TERM_SCORES:
                 row += [r.get('ca_at') or '', r.get('exam_at') or '']
             scores.append(row)
             merged_rows += 1
+            for fld in ('ca', 'exam'):
+                if r.get(fld) is not None and OFFICE_SOURCE in (r.get(f'{fld}_src') or ''):
+                    office_locked.append(f"{r['student_id']}|{r['subject_id']}|{doc['term_id']}|{fld}")
     print(f'merged term scores: {merged_rows} rows' + (f' ({dropped} dropped: student/term not in this build)' if dropped else ''))
 
 # --- emit --------------------------------------------------------------
@@ -239,6 +248,9 @@ export const scores: ScoreRecord[] = ({j(scores)} as [string, string, string, nu
 		...(exam_at ? {{ exam_at }} : {{}})
 	}})
 );
+
+/** Score fields entered by the office from the paper record sheets: read-only on every device ("student|subject|term|field"). */
+export const officeLocked: ReadonlySet<string> = new Set({j(office_locked)});
 
 export const remarks: RemarkRecord[] = [];
 """

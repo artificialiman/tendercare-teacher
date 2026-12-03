@@ -166,3 +166,57 @@ export function nigerianGrade(total: number, maxCA: number, maxExam: number): st
 	if (pct >= 40) return 'E8';
 	return 'F9';
 }
+
+// ---------------------------------------------------------------------------
+// Results status (read-only): what is in the system for a term, school-wide
+// ---------------------------------------------------------------------------
+
+export type SubjectState = 'complete' | 'exam-partial' | 'ca-only' | 'none';
+
+export interface SubjectStatus {
+	subject: Subject;
+	state: SubjectState;
+	/** Students with a CA / an exam / both, out of the class size. */
+	ca: number;
+	exam: number;
+	both: number;
+}
+
+export interface ClassStatus {
+	classId: string;
+	label: string;
+	size: number;
+	subjects: SubjectStatus[];
+}
+
+/** Every class and every subject it studies, with how much of the term's scores are in. Never writes. */
+export function termStatus(termId: string): ClassStatus[] {
+	const byKey = new Map<string, { ca: number | null; exam: number | null }>();
+	for (const r of scores) if (r.term_id === termId) byKey.set(`${r.student_id}:${r.subject_id}`, r);
+	const order: Record<SubjectState, number> = { complete: 0, 'exam-partial': 1, 'ca-only': 2, none: 3 };
+
+	return [...classes]
+		.sort((a, b) => a.sort_order - b.sort_order)
+		.map((c) => {
+			const roster = students.filter((s) => s.class_id === c.id && s.active);
+			const studied = new Set(classSubjects.filter((cs) => cs.class_id === c.id).map((cs) => cs.subject_id));
+			const list = subjects
+				.filter((s) => studied.has(s.id))
+				.map((subject) => {
+					let ca = 0, exam = 0, both = 0;
+					for (const st of roster) {
+						const r = byKey.get(`${st.id}:${subject.id}`);
+						const hasCa = r?.ca != null, hasEx = r?.exam != null;
+						if (hasCa) ca++;
+						if (hasEx) exam++;
+						if (hasCa && hasEx) both++;
+					}
+					const state: SubjectState =
+						ca === 0 && exam === 0 ? 'none' : exam === 0 ? 'ca-only' : both === ca && exam >= ca ? 'complete' : 'exam-partial';
+					return { subject, state, ca, exam, both };
+				})
+				.sort((a, b) => order[a.state] - order[b.state] || a.subject.name.localeCompare(b.subject.name));
+			return { classId: c.id, label: c.label, size: roster.length, subjects: list };
+		})
+		.filter((c) => c.size > 0);
+}

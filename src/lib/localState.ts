@@ -34,7 +34,11 @@
 // ============================================================================
 
 import { writable } from 'svelte/store';
-import { DATA_VERSION, students, classes, classSubjects, scores, remarks, type ScoreRecord } from './teacherData';
+import { DATA_VERSION, students, classes, classSubjects, scores, remarks, officeLocked, type ScoreRecord } from './teacherData';
+
+/** True when the office entered this field from the paper record sheet; teachers cannot change it here. */
+export const isOfficeLocked = (studentId: string, subjectId: string, termId: string, field: 'ca' | 'exam'): boolean =>
+	officeLocked.has(`${studentId}|${subjectId}|${termId}|${field}`);
 
 const KEY = 'tc_local_state';
 const EDITS = 'tc_score_edits';
@@ -150,8 +154,11 @@ function applyEditToScores(e: ScoreEdit): void {
 	}
 	// A score merged into the shipped baseline carries the time it was typed; a
 	// device edit typed before that is older news and must not undo it.
-	if (e.ca !== undefined && !(row.ca_at && (e.ca_at ?? '') < row.ca_at)) row.ca = e.ca;
-	if (e.exam !== undefined && !(row.exam_at && (e.exam_at ?? '') < row.exam_at)) row.exam = e.exam;
+	// Office record-sheet scores are read-only: no device edit or restored backup replaces them.
+	const lockedCa = isOfficeLocked(e.student_id, e.subject_id, e.term_id, 'ca');
+	const lockedExam = isOfficeLocked(e.student_id, e.subject_id, e.term_id, 'exam');
+	if (e.ca !== undefined && !lockedCa && !(row.ca_at && (e.ca_at ?? '') < row.ca_at)) row.ca = e.ca;
+	if (e.exam !== undefined && !lockedExam && !(row.exam_at && (e.exam_at ?? '') < row.exam_at)) row.exam = e.exam;
 }
 
 const isScoreOrNull = (v: unknown): v is number | null => v === null || (typeof v === 'number' && Number.isFinite(v));
@@ -215,6 +222,7 @@ export interface ScoreChange {
  */
 export function recordScoreChanges(changes: ScoreChange[], at: string = new Date().toISOString()): SaveStatus {
 	for (const c of changes) {
+		if (isOfficeLocked(c.student_id, c.subject_id, c.term_id, c.field)) continue; // read-only
 		const k = editKey(c.student_id, c.subject_id, c.term_id);
 		const e: ScoreEdit = edits.get(k) ?? { student_id: c.student_id, subject_id: c.subject_id, term_id: c.term_id };
 		if (c.field === 'ca') {

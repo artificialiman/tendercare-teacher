@@ -195,6 +195,13 @@
 					>Read-only view of every subject you are concerned with, class by class.</span
 				>
 			</a>
+			<a class="mode-card" href="/status">
+				<span class="mode-card-icon">✅</span>
+				<span class="mode-card-title">Results Status</span>
+				<span class="mode-card-desc"
+					>Read-only, whole school: which CA is in, which results are complete, and what is left.</span
+				>
+			</a>
 		</div>
 
 		<p class="section-label">Broadsheets in progress</p>

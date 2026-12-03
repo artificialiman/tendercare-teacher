@@ -5,7 +5,7 @@
 	import { listRoster, getCurrentTermId, type Student } from '$lib/roster';
 	import { subjects as allSubjects, classes as allClasses, terms } from '$lib/teacherData';
 	import { listScores, saveScore, saveScores, nigerianGrade, type ScoreEntry } from '$lib/scores';
-	import { saveStatus, requestPersistentStorage } from '$lib/localState';
+	import { saveStatus, requestPersistentStorage, isOfficeLocked } from '$lib/localState';
 	import { getActiveStaffId, listMyAssignments, type Assignment } from '$lib/teacherIdentity';
 	import Crest from '$lib/components/Crest.svelte';
 
@@ -134,7 +134,11 @@
 	const maxFor = (field: 'ca' | 'exam') => (field === 'ca' ? maxCA : maxExam);
 
 	/** Typed text that cannot be saved as it stands: not a number, negative, or above the maximum. */
+	const locked = (studentId: string, field: 'ca' | 'exam') => !!termId && isOfficeLocked(studentId, subjectId, termId, field);
+	const lockedCount = $derived(students.reduce((n, s) => n + (locked(s.id, 'ca') ? 1 : 0) + (locked(s.id, 'exam') ? 1 : 0), 0));
+
 	function isInvalid(studentId: string, field: 'ca' | 'exam'): boolean {
+		if (locked(studentId, field)) return false; // office scores keep the paper sheet's own maximum
 		const raw = editValues.get(studentId)?.[field] ?? '';
 		if (raw === '') return false;
 		const n = Number(raw);
@@ -159,6 +163,7 @@
 
 	async function handleBlur(studentId: string, field: 'ca' | 'exam') {
 		if (!termId) return;
+		if (locked(studentId, field)) return; // read-only: entered by the office from the record sheet
 		const v = editValues.get(studentId);
 		if (!v) return;
 		const raw = v[field].trim();
@@ -285,6 +290,9 @@
 			<button class="btn-secondary" onclick={handleClearAll}>Clear all</button>
 		</div>
 
+		{#if lockedCount > 0}
+			<p class="office-note">🔒 {lockedCount} score{lockedCount === 1 ? '' : 's'} on this sheet came from the paper record sheet and are read-only here. To correct one, tell the office.</p>
+		{/if}
 		<div class="sheet-stats">
 			<div class="sheet-stat"><span class="stat-label">Students</span><span class="stat-value">{students.length}</span></div>
 			<div class="sheet-stat"><span class="stat-label">Average</span><span class="stat-value">{average.toFixed(1)}</span></div>
@@ -326,6 +334,9 @@
 								class="score-input"
 								class:saving={savingCell === `${s.id}:ca`}
 								class:refused={refusedCells.has(`${s.id}:ca`) || isInvalid(s.id, 'ca')}
+								class:locked={locked(s.id, 'ca')}
+								readonly={locked(s.id, 'ca')}
+								title={locked(s.id, 'ca') ? 'Entered by the office from the record sheet — read-only' : undefined}
 								value={editValues.get(s.id)?.ca ?? ''}
 								oninput={(e) => updateValue(s.id, 'ca', (e.target as HTMLInputElement).value)}
 								onfocus={() => (activeField = 'ca')}
@@ -341,6 +352,9 @@
 								class="score-input"
 								class:saving={savingCell === `${s.id}:exam`}
 								class:refused={refusedCells.has(`${s.id}:exam`) || isInvalid(s.id, 'exam')}
+								class:locked={locked(s.id, 'exam')}
+								readonly={locked(s.id, 'exam')}
+								title={locked(s.id, 'exam') ? 'Entered by the office from the record sheet — read-only' : undefined}
 								value={editValues.get(s.id)?.exam ?? ''}
 								oninput={(e) => updateValue(s.id, 'exam', (e.target as HTMLInputElement).value)}
 								onfocus={() => (activeField = 'exam')}
@@ -540,6 +554,20 @@
 	}
 	.btn-secondary:hover {
 		background: var(--color-cream-warm);
+	}
+	.office-note {
+		margin: 0 0 10px;
+		padding: 8px 12px;
+		border-radius: 8px;
+		background: #f3ecfa;
+		color: #3a1a5c;
+		font-size: 13px;
+	}
+	.score-input.locked {
+		background: #f1ede6;
+		color: #3a1a5c;
+		font-weight: 600;
+		cursor: not-allowed;
 	}
 	.sheet-stats {
 		display: grid;
