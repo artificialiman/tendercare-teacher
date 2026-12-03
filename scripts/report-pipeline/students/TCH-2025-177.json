@@ -38,6 +38,11 @@
               "exam": null
             },
             {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 53
+            },
+            {
               "name": "Livestock",
               "ca": 17,
               "exam": 48
