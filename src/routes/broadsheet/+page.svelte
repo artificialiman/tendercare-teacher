@@ -1,34 +1,47 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import Crest from '$lib/components/Crest.svelte';
-	import { getProfile, broadsheetScope } from '$lib/teacherIdentity';
 	import { buildBroadsheet, listTerms, type Broadsheet } from '$lib/scores';
-	import { currentTerm } from '$lib/teacherData';
+	import { currentTerm, classes, classSubjects, students } from '$lib/teacherData';
+	import { officeRev, officeSync } from '$lib/localState';
 
 	// Read-only by design: this page only ever reads. Editing happens in
 	// Score Entry; adding/removing/moving students happens in Attendance & Bio.
+	// Open to every teacher: every class, every subject on its timetable,
+	// whatever subjects, classes or role a teacher picked on the dashboard.
+	// Office scores update here by themselves whenever the device is online.
 
 	const terms = listTerms();
 
 	let ready = $state(false);
-	let hasProfile = $state(false);
-	let scope = $state<{ classId: string; label: string; subjectIds: string[] }[]>([]);
 	let activeClass = $state('');
 	let termId = $state(currentTerm.id);
 
+	const scope = $derived.by(() => {
+		void $officeRev;
+		return [...classes]
+			.sort((a, b) => a.sort_order - b.sort_order)
+			.filter((c) => students.some((s) => s.class_id === c.id && s.active))
+			.map((c) => ({
+				classId: c.id,
+				label: c.label,
+				subjectIds: classSubjects.filter((cs) => cs.class_id === c.id).map((cs) => cs.subject_id)
+			}));
+	});
+
 	onMount(() => {
-		const p = getProfile();
-		hasProfile = !!p && (p.subjectIds.length > 0 || p.classIds.length > 0);
-		scope = broadsheetScope();
 		activeClass = scope[0]?.classId ?? '';
 		ready = true;
 	});
 
-	const sheet = $derived<Broadsheet | null>(
-		ready && activeClass
+	const sheet = $derived.by<Broadsheet | null>(() => {
+		void $officeRev;
+		return ready && activeClass
 			? buildBroadsheet(activeClass, scope.find((s) => s.classId === activeClass)?.subjectIds ?? [], termId)
-			: null
-	);
+			: null;
+	});
+	const stamp = (iso: string | null) =>
+		iso ? new Date(iso).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
 
 	const anyScores = $derived(!!sheet && sheet.rows.some((r) => r.scoredSubjects > 0));
 
@@ -47,7 +60,10 @@
 		<Crest size="2.1rem" style="color:var(--color-purple-light)" />
 		<div class="bs-titles">
 			<h1>Broadsheet</h1>
-			<p>Read-only · the subjects you are concerned with</p>
+			<p>
+				Read-only · every class and subject · office scores
+				{$officeSync.ok ? `updated, checked ${stamp($officeSync.checkedAt)}` : $officeSync.ok === false ? 'as last received (offline)' : 'checking…'}
+			</p>
 		</div>
 		<label class="bs-term">
 			<span>Term</span>
@@ -61,10 +77,8 @@
 
 	{#if !ready}
 		<p class="bs-empty">Opening…</p>
-	{:else if !hasProfile || scope.length === 0}
-		<p class="bs-empty">
-			Choose your subjects and classes on the <a href="/">dashboard</a> first, then your broadsheets appear here.
-		</p>
+	{:else if scope.length === 0}
+		<p class="bs-empty">No classes have students yet.</p>
 	{:else}
 		<nav class="bs-tabs" aria-label="Class">
 			{#each scope as c (c.classId)}
@@ -76,7 +90,7 @@
 
 		{#if sheet}
 			{#if sheet.subjects.length === 0}
-				<p class="bs-empty">None of your subjects are studied in {scope.find((s) => s.classId === activeClass)?.label}.</p>
+				<p class="bs-empty">No subjects are on the timetable for {scope.find((s) => s.classId === activeClass)?.label}.</p>
 			{:else if sheet.rows.length === 0}
 				<p class="bs-empty">There are no active students in this class.</p>
 			{:else}

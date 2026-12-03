@@ -91,24 +91,63 @@ ax.set_xticks([j+0.5 for j in range(len(subs_ca))]); ax.set_xticklabels([subject
 ax.set_yticks([i+0.5 for i in range(len(data))]); ax.set_yticklabels([d['label'] for d in data])
 ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
 fig.savefig(OUT/'3_ca_average_heatmap.png',facecolor=SURF); plt.close(fig)
-# 4 headline tiles
+# 4 at a glance: every count says out of what, for which department, class and arm
 tot={k:sum(1 for d in data for s in d['subs'] if s['state']==k) for k in ST}; n=sum(tot.values())
 scored=len({r['student_id'] for r in rows}); fields=sum((r['ca'] is not None)+(r['exam'] is not None) for r in rows)
-fig=plt.figure(figsize=(11,4.6),dpi=170); brand(fig,'Results status at a glance','Class–subject sheets across the 12 classes, as held in the teacher app')
-tiles=[('Complete',tot['complete'],ST['complete'][0]),('Exams partly in',tot['partial'],ST['partial'][0]),('CA in, exam to come',tot['ca'],ST['ca'][0]),('Not in yet',tot['none'],'#9c90a8'),('Students with scores',scored,'#3a1a5c'),('Scores entered',fields,'#3a1a5c')]
-for k,(lab,v,col) in enumerate(tiles):
-    x=0.04+k*0.157; ax=fig.add_axes([x,0.13,0.145,0.6]); ax.axis('off')
-    ax.add_patch(FancyBboxPatch((0,0),1,1,boxstyle='round,pad=0,rounding_size=0.06',fc='#fff',ec='#e6dcc8',transform=ax.transAxes))
-    ax.add_patch(FancyBboxPatch((0.08,0.83),0.25,0.05,boxstyle='round,pad=0,rounding_size=0.02',fc=col,ec='none',transform=ax.transAxes))
-    ax.text(0.08,0.45,f'{v:,}',fontsize=26,fontweight='bold',color=INK,transform=ax.transAxes)
-    ax.text(0.08,0.2,lab,fontsize=9,color=MUTED,transform=ax.transAxes)
-    if k<4: ax.text(0.08,0.07,f'of {n} sheets',fontsize=8,color=MUTED,transform=ax.transAxes)
+pupils=sum(d['size'] for d in data)
+cmeta={c['id']:c for c in classes}
+FULL={'Sci':'Science','Act':'Actuarial'}
+nice=lambda l:' '.join(FULL.get(w,w) for w in l.split())
+def dept(d):
+    c=cmeta[d['id']]
+    return 'Junior School (JSS)' if c['stage']=='JSS' else f"Senior School · {FULL.get(d['label'].split(' ',1)[1],d['label'].split(' ',1)[1])}"
+groups={}
+for d in data: groups.setdefault(dept(d),[]).append(d)
+lines=[]
+for g,ds in groups.items():
+    lines.append(('head',g,None))
+    for d in ds: lines.append(('row',nice(d['label']),[d]))
+    if len(ds)>1: lines.append(('sub',f'All {g.split(" · ")[-1] if "·" in g else "JSS"} classes',ds))
+lines.append(('total','Whole school',data))
+H=1.55+0.36*len(lines)+0.5
+fig=plt.figure(figsize=(14,H),dpi=170)
+brand(fig,'Results status at a glance',f'Each count is subjects out of the subjects on that class’s timetable · {len(data)} classes · {pupils} students on roll · {n} class-subject sheets in all')
+ax=fig.add_axes([0.03,0.04,0.95,1-1.25/H-0.04]); ax.axis('off'); ax.set_xlim(0,100); ax.set_ylim(len(lines)+1,0)
+COL=[('Department / class · arm',0,'left'),('Students',22,'right'),('Subjects',29,'right'),('Complete',37,'right'),('Exams partly in',46.5,'right'),('CA only',53,'right'),('Not in yet',60.5,'right')]
+for t,x,ha in COL: ax.text(x,0.5,t,fontsize=9,color=MUTED,ha=ha,va='center',fontweight='bold')
+ax.text(63,0.5,'Share of sheets',fontsize=9,color=MUTED,va='center',fontweight='bold')
+ax.text(82,0.5,'Complete / partly in',fontsize=9,color=MUTED,va='center',fontweight='bold')
+ax.plot([0,100],[1,1],color='#cfc5b4',lw=0.8)
+for i,(kind,label,ds) in enumerate(lines,start=1):
+    y=i+0.5
+    if kind=='head':
+        ax.text(0,y,label.upper(),fontsize=9.5,color='#3a1a5c',fontweight='bold',va='center'); continue
+    subs=[s for d in ds for s in d['subs']]; N=len(subs); c={k:sum(1 for s in subs if s['state']==k) for k in ST}
+    bold='bold' if kind in('sub','total') else 'normal'
+    if kind in('sub','total'): ax.add_patch(plt.Rectangle((0,i+0.06),100,0.88,fc='#f1ebdf' if kind=='sub' else '#e9e0f3',ec='none'))
+    ax.text(1.2 if kind=='row' else 0,y,label,fontsize=9.5,color=INK,va='center',fontweight=bold)
+    ax.text(22,y,str(sum(d['size'] for d in ds)),fontsize=9.5,ha='right',va='center',color=INK,fontweight=bold)
+    ax.text(29,y,str(N),fontsize=9.5,ha='right',va='center',color=INK,fontweight=bold)
+    for k,x in zip(['complete','partial','ca','none'],[37,46.5,53,60.5]):
+        ax.text(x,y,f'{c[k]} of {N}',fontsize=9.5,ha='right',va='center',color=INK if c[k] else '#b5aaa0',fontweight=bold)
+    left=63
+    for k in ['complete','partial','ca','none']:
+        w=17*c[k]/N if N else 0
+        if w: ax.add_patch(plt.Rectangle((left,i+0.28),w,0.44,fc=ST[k][0],ec=SURF,lw=1))
+        left+=w
+    if kind=='row':
+        done=sorted(s['name'] for s in subs if s['state']=='complete')
+        part=sorted(s['name'] for s in subs if s['state']=='partial')
+        t='; '.join(x for x in [', '.join(done),('partly in: '+', '.join(part)) if part else ''] if x) or '—'
+        ax.text(82,y,t if len(t)<46 else t[:44]+'…',fontsize=8.3,color=INK if done or part else '#b5aaa0',va='center')
+ax.legend(handles=[Patch(color=ST[k][0],label=ST[k][1]) for k in ST],ncol=4,loc='upper right',bbox_to_anchor=(1,1.0+0.62/(1-1.25/H-0.04)/H),frameon=False,fontsize=8.5)
+fig.text(0.97,0.015,f'{scored} students have at least one score · {fields:,} CA/exam scores entered',fontsize=8,color=MUTED,ha='right')
 fig.savefig(OUT/'0_at_a_glance.png',facecolor=SURF); plt.close(fig)
 print(tot,n,scored,fields)
 
 # Light copies for the teacher app's Result Completion Status page (precached for offline, so kept small).
 from PIL import Image
-WEB = T / 'static/status'; WEB.mkdir(parents=True, exist_ok=True)
+WEB = T / 'static/office/status'; WEB.mkdir(parents=True, exist_ok=True)
 for f in sorted(OUT.glob('*.png')):
     im = Image.open(f).convert('RGB')
     im = im.resize((im.width * 6 // 10, im.height * 6 // 10), Image.LANCZOS)

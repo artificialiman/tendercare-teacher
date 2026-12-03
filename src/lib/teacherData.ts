@@ -36,6 +36,11 @@ export interface TermRecord { id: string; academic_year: string; term_number: nu
 // whether a device's saved roster edits still sit on top of the same baseline.
 export const DATA_VERSION = '4a956970be';
 
+// Release number of the office's record-sheet scores built into this copy of the
+// app. Devices fetch /office/scores.json and apply any release with a higher
+// number at once, without waiting for an app update (localState.ts).
+export const OFFICE_SEQ = 1;
+
 export const terms: TermRecord[] = [{"id":"2025-2026-T1","academic_year":"2025/2026","term_number":1,"is_current":false},{"id":"2025-2026-T2","academic_year":"2025/2026","term_number":2,"is_current":false},{"id":"2025-2026-T3","academic_year":"2025/2026","term_number":3,"is_current":false},{"id":"2026-2027-T1","academic_year":"2026/2027","term_number":1,"is_current":true}];
 export const currentTerm: TermRecord = terms.find((t) => t.is_current)!;
 

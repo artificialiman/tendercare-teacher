@@ -5,7 +5,7 @@
 	import { listRoster, getCurrentTermId, type Student } from '$lib/roster';
 	import { subjects as allSubjects, classes as allClasses, terms } from '$lib/teacherData';
 	import { listScores, saveScore, saveScores, nigerianGrade, type ScoreEntry } from '$lib/scores';
-	import { saveStatus, requestPersistentStorage, isOfficeLocked } from '$lib/localState';
+	import { saveStatus, requestPersistentStorage, isOfficeLocked, officeRev } from '$lib/localState';
 	import { getActiveStaffId, listMyAssignments, type Assignment } from '$lib/teacherIdentity';
 	import Crest from '$lib/components/Crest.svelte';
 
@@ -130,6 +130,29 @@
 			loading = false;
 		}
 	}
+
+	// A newer office release arrived while this sheet is open: put the office's
+	// values into its read-only cells. Cells the teacher can type in are not touched.
+	let seenRev = $officeRev;
+	$effect(() => {
+		const rev = $officeRev;
+		if (rev === seenRev || !termId || loading) return;
+		seenRev = rev;
+		void (async () => {
+			const fresh = await listScores(students.map((s) => s.id), subjectId, termId!);
+			const next = new Map(editValues);
+			for (const st of students) {
+				const cur = next.get(st.id) ?? { ca: '', exam: '' };
+				const f = fresh.get(st.id);
+				const v = { ...cur };
+				if (locked(st.id, 'ca')) v.ca = f?.ca != null ? String(f.ca) : '';
+				if (locked(st.id, 'exam')) v.exam = f?.exam != null ? String(f.exam) : '';
+				next.set(st.id, v);
+			}
+			scoresByStudent = fresh;
+			editValues = next;
+		})();
+	});
 
 	const maxFor = (field: 'ca' | 'exam') => (field === 'ca' ? maxCA : maxExam);
 

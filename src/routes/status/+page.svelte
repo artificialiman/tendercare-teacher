@@ -1,17 +1,22 @@
 <script lang="ts">
 	import { termStatus, type SubjectState } from '$lib/scores';
 	import { currentTerm } from '$lib/teacherData';
+	import { officeRev, officeSync } from '$lib/localState';
 
 	// Read-only for every teacher. Two parts, both offline:
-	//  1. the office's charts (static/status/*.png, made by scripts/scores/analytics_pngs.py)
+	//  1. the office's charts (static/office/status/*.png, fetched fresh when online, made by scripts/scores/analytics_pngs.py)
 	//  2. a plain list worked out on this device from the scores in the app.
 
-	const status = termStatus(currentTerm.id);
+	// Recomputed whenever a newer office release reaches this device.
+	const status = $derived.by(() => {
+		void $officeRev;
+		return termStatus(currentTerm.id);
+	});
 	const charts = [
-		{ src: '/status/0_at_a_glance.png', alt: 'Results status at a glance' },
-		{ src: '/status/1_completion_by_class.png', alt: 'Results completion by class' },
-		{ src: '/status/2_status_matrix.png', alt: 'Completion status, class by subject' },
-		{ src: '/status/3_ca_average_heatmap.png', alt: 'Average CA by class and subject' }
+		{ src: '/office/status/0_at_a_glance.png', alt: 'Results status at a glance' },
+		{ src: '/office/status/1_completion_by_class.png', alt: 'Results completion by class' },
+		{ src: '/office/status/2_status_matrix.png', alt: 'Completion status, class by subject' },
+		{ src: '/office/status/3_ca_average_heatmap.png', alt: 'Average CA by class and subject' }
 	];
 	const WORD: Record<SubjectState, string> = {
 		complete: 'Complete',
@@ -19,7 +24,7 @@
 		'ca-only': 'CA in, exam to come',
 		none: 'Not in yet'
 	};
-	const group = (c: (typeof status)[number], st: SubjectState) => c.subjects.filter((s) => s.state === st);
+	const group = (c: ReturnType<typeof termStatus>[number], st: SubjectState) => c.subjects.filter((s) => s.state === st);
 </script>
 
 <svelte:head>
@@ -32,11 +37,12 @@
 	<p class="sub">
 		{currentTerm.academic_year} · Term {currentTerm.term_number} · read-only. Scores the office entered from the paper
 		record sheets cannot be changed in Score Entry; to correct one, tell the office.
+		{$officeSync.ok ? 'Up to date with the office.' : $officeSync.ok === false ? 'Offline: showing the last update received.' : 'Checking for office updates…'}
 	</p>
 
 	<h2>Charts</h2>
 	{#each charts as c (c.src)}
-		<a class="chart" href={c.src} target="_blank" rel="noopener"><img src={c.src} alt={c.alt} loading="lazy" /></a>
+		<a class="chart" href={c.src} target="_blank" rel="noopener"><img src={`${c.src}?r=${$officeSync.seq}`} alt={c.alt} loading="lazy" /></a>
 	{/each}
 
 	<h2>Class by class</h2>

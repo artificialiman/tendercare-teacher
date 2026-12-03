@@ -152,6 +152,7 @@ if INCLUDE_SEED_SCORES:
 # Fields transcribed by the office from the paper record sheets are read-only on every device.
 OFFICE_SOURCE = 'CA record sheets (transcribed)'
 office_locked: list[str] = []
+office_rows: dict = {}
 if INCLUDE_TERM_SCORES:
     term_ids = {t['id'] for t in terms}
     merged_rows = dropped = 0
@@ -169,7 +170,26 @@ if INCLUDE_TERM_SCORES:
             for fld in ('ca', 'exam'):
                 if r.get(fld) is not None and OFFICE_SOURCE in (r.get(f'{fld}_src') or ''):
                     office_locked.append(f"{r['student_id']}|{r['subject_id']}|{doc['term_id']}|{fld}")
+                    o = office_rows.setdefault((r['student_id'], r['subject_id'], doc['term_id']), [None, None, 0])
+                    o[0 if fld == 'ca' else 1] = r[fld]
+                    o[2] |= 1 if fld == 'ca' else 2
     print(f'merged term scores: {merged_rows} rows' + (f' ({dropped} dropped: student/term not in this build)' if dropped else ''))
+
+# --- office live file: the office scores every device pulls (static/office/scores.json) ---
+_j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
+office_entries = sorted([*k, *v] for k, v in office_rows.items())
+office_payload = {'students': sorted(students), 'class_subjects': sorted(class_subjects), 'entries': office_entries}
+office_version = __import__('hashlib').sha256(_j(office_payload).encode()).hexdigest()[:16]
+rel_path = root / 'scripts/scores/office_release.json'
+rel = json.loads(rel_path.read_text()) if rel_path.exists() else {'seq': 0, 'version': ''}
+if rel['version'] != office_version:
+    from datetime import datetime, timezone
+    rel = {'seq': rel['seq'] + 1, 'version': office_version, 'published_at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+    rel_path.write_text(json.dumps(rel, indent=1) + '\n')
+office_seq = rel['seq']
+(root / 'static/office').mkdir(parents=True, exist_ok=True)
+(root / 'static/office/scores.json').write_text(_j({'format': 'tendercare-office-scores', 'seq': office_seq, 'version': office_version, 'published_at': rel['published_at'], **office_payload}))
+print(f'office release {office_seq} ({len(office_entries)} rows, {len(office_locked)} fields)')
 
 # --- emit --------------------------------------------------------------
 j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
@@ -212,6 +232,11 @@ export interface TermRecord {{ id: string; academic_year: string; term_number: n
 // Changes whenever the baseline below changes; localState.ts uses it to decide
 // whether a device's saved roster edits still sit on top of the same baseline.
 export const DATA_VERSION = '{version}';
+
+// Release number of the office's record-sheet scores built into this copy of the
+// app. Devices fetch /office/scores.json and apply any release with a higher
+// number at once, without waiting for an app update (localState.ts).
+export const OFFICE_SEQ = {office_seq};
 
 export const terms: TermRecord[] = {j(terms)};
 export const currentTerm: TermRecord = terms.find((t) => t.is_current)!;

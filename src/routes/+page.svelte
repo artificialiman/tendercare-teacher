@@ -11,6 +11,7 @@
 		type Assignment
 	} from '$lib/teacherIdentity';
 	import { getCurrentTerm, sheetProgress, type SheetProgress } from '$lib/scores';
+	import { officeRev } from '$lib/localState';
 
 	// Everything here is read from data bundled with the app and from this
 	// device's own storage -- nothing is fetched.
@@ -39,6 +40,12 @@
 			await loadDashboard();
 		}
 		ready = true;
+	});
+
+	// A newer office release changes the progress numbers: redraw them.
+	$effect(() => {
+		$officeRev;
+		if (ready && !setup && profile) void loadDashboard();
 	});
 
 	async function loadDashboard() {
@@ -102,6 +109,10 @@
 			<Crest class="landing-crest" size="3.5rem" />
 			<h1>Tendercare Teacher</h1>
 			<p>Tell the app what you teach. This stays on this device.</p>
+			<p class="open-links">
+				Open to every teacher without setup: <a href="/broadsheet">Broadsheets</a> ·
+				<a href="/status">Result Completion Status</a>
+			</p>
 		</header>
 		<form class="setup-form" onsubmit={(e) => { e.preventDefault(); saveSetup(); }}>
 			<label class="setup-field">
@@ -410,6 +421,10 @@
 		.mode-grid {
 			grid-template-columns: 1fr;
 		}
+	}
+	.open-links a {
+		color: inherit;
+		font-weight: 700;
 	}
 	.mode-card {
 		display: flex;

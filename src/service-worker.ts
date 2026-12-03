@@ -23,17 +23,24 @@ import { build, files, version } from '$service-worker';
 // on a weak connection that is also simply faster than asking the server.
 //
 // Updates: a new version downloads in the background into its own cache and
-// then WAITS. It takes over only after every open tab of the old version has
-// been closed, so a deploy can never swap files out from under a teacher in
-// the middle of entering scores. (The one exception is the very first
-// install, where there is nothing to disturb.) The old copy keeps working
-// until then, and its shell and files are always from the same version.
+// takes over as soon as it is complete. Phones keep a home-screen app open for
+// days, so waiting for "every tab closed" meant teachers never saw updates.
+// Nothing is lost by switching: every score is saved on the device the moment
+// it is typed. The page reloads itself onto the new version only when no box
+// is being typed in (+layout.svelte).
+//
+// /office/* (the office's scores file and status charts) is live data, not
+// part of the app: it is always fetched fresh when there is a connection, and
+// the last copy received is kept in its own cache for offline use.
 // ============================================================================
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 
 const CACHE_NAME = `app-shell-${version}`;
-const ASSETS = [...build, ...files];
+const LIVE_CACHE = 'office-live';
+const isLive = (path: string) => path.startsWith('/office/');
+const ASSETS = [...build, ...files.filter((f) => !isLive(f))];
+const LIVE = files.filter(isLive);
 const SHELL = '/';
 
 sw.addEventListener('install', (event) => {
@@ -44,9 +51,14 @@ sw.addEventListener('install', (event) => {
 			// `reload` skips the browser's HTTP cache so the shell stored here is
 			// the one that goes with this exact version's files.
 			await cache.add(new Request(SHELL, { cache: 'reload' }));
-			// First install only: nothing is running yet, so take over at once.
-			// On an update, stay waiting (see the note above).
-			if (!sw.registration.active) await sw.skipWaiting();
+			// Seed the live files once so they open offline from the first visit.
+			const live = await caches.open(LIVE_CACHE);
+			await Promise.all(
+				LIVE.map(async (f) => {
+					if (!(await live.match(f))) await live.add(new Request(f, { cache: 'reload' })).catch(() => {});
+				})
+			);
+			await sw.skipWaiting();
 		})()
 	);
 });
@@ -55,7 +67,7 @@ sw.addEventListener('activate', (event) => {
 	event.waitUntil(
 		(async () => {
 			const keys = await caches.keys();
-			await Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key)));
+			await Promise.all(keys.filter((key) => key !== CACHE_NAME && key !== LIVE_CACHE).map((key) => caches.delete(key)));
 			await sw.clients.claim();
 		})()
 	);
@@ -92,6 +104,24 @@ sw.addEventListener('fetch', (event) => {
 		return;
 	}
 
+	// Live office data: network first, last copy received when offline.
+	if (isLive(url.pathname)) {
+		event.respondWith(
+			(async () => {
+				const live = await caches.open(LIVE_CACHE);
+				try {
+					const response = await fetch(request, { cache: 'no-store' });
+					if (response.ok) await live.put(url.pathname, response.clone());
+					return response;
+				} catch {
+					const cached = await live.match(url.pathname);
+					return cached ?? new Response('', { status: 503 });
+				}
+			})()
+		);
+		return;
+	}
+
 	// Built files and static files: stored copy first, network only if missing.
 	if (ASSETS.includes(url.pathname)) {
 		event.respondWith(
@@ -106,8 +136,7 @@ sw.addEventListener('fetch', (event) => {
 	}
 });
 
-// Lets the page ask a waiting update to take over now (used only if a person
-// chooses to, never automatically).
+// Lets the page ask a waiting update to take over now.
 sw.addEventListener('message', (event) => {
 	if (event.data === 'SKIP_WAITING') sw.skipWaiting();
 });

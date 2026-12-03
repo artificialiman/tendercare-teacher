@@ -34,11 +34,70 @@
 // ============================================================================
 
 import { writable } from 'svelte/store';
-import { DATA_VERSION, students, classes, classSubjects, scores, remarks, officeLocked, type ScoreRecord } from './teacherData';
+import { DATA_VERSION, OFFICE_SEQ, students, classes, classSubjects, scores, remarks, officeLocked, type ScoreRecord } from './teacherData';
+
+// ---------------------------------------------------------------------------
+// Office scores, kept live on every device.
+//
+// The office's record-sheet scores ship inside the app (teacherData.ts) AND as
+// one file, /office/scores.json, that every device checks whenever it is
+// online (on opening, on coming back to the app, on reconnecting, and every
+// few minutes). A newer release is applied at once -- no app update, no reload
+// -- and saved on the device so it is still there offline.
+//
+// Office values always win: whatever a teacher typed in those cells, and
+// whatever backup they restore, the office's value is what every sheet,
+// broadsheet and status page shows. The teacher's own typing is not deleted
+// (it stays in their saved edits and in any scores file they hand in); it is
+// simply not shown where the office has a value.
+// ---------------------------------------------------------------------------
+
+const OFFICE_KEY = 'tc_office_live';
+const OFFICE_URL = '/office/scores.json';
+
+interface OfficeRelease {
+	format: 'tendercare-office-scores';
+	seq: number;
+	version: string;
+	published_at: string;
+	students: [string, string, string][];
+	class_subjects: [string, string][];
+	/** [student, subject, term, ca, exam, mask] -- mask 1 = CA is the office's, 2 = exam is. */
+	entries: [string, string, string, number | null, number | null, number][];
+}
+
+export interface OfficeSyncState {
+	/** Release in use on this device (the built-in one until a newer one arrives). */
+	seq: number;
+	publishedAt: string | null;
+	/** Last time this device reached the office file, successful or not. */
+	checkedAt: string | null;
+	ok: boolean | null;
+	fields: number;
+}
+
+let locks = new Set<string>(officeLocked);
+/** Increases every time office scores change on this device; pages recompute from it. */
+export const officeRev = writable(0);
+export const officeSync = writable<OfficeSyncState>({ seq: OFFICE_SEQ, publishedAt: null, checkedAt: null, ok: null, fields: locks.size });
 
 /** True when the office entered this field from the paper record sheet; teachers cannot change it here. */
 export const isOfficeLocked = (studentId: string, subjectId: string, termId: string, field: 'ca' | 'exam'): boolean =>
-	officeLocked.has(`${studentId}|${subjectId}|${termId}|${field}`);
+	locks.has(`${studentId}|${subjectId}|${termId}|${field}`);
+
+/** The scores exactly as built into the app, before any office release or device typing. */
+const builtInScores: ScoreRecord[] = scores.map((r) => ({ ...r }));
+
+function isRelease(x: any): x is OfficeRelease {
+	return (
+		!!x &&
+		x.format === 'tendercare-office-scores' &&
+		Number.isInteger(x.seq) &&
+		Array.isArray(x.entries) &&
+		Array.isArray(x.students) &&
+		Array.isArray(x.class_subjects)
+	);
+}
 
 const KEY = 'tc_local_state';
 const EDITS = 'tc_score_edits';
@@ -351,6 +410,124 @@ export async function requestPersistentStorage(): Promise<boolean | null> {
 }
 
 // ---------------------------------------------------------------------------
+// Applying an office release
+// ---------------------------------------------------------------------------
+
+let activeRelease: OfficeRelease | null = null;
+
+/** Rebuilds the score table: built-in scores, then the office release, then this device's typing (office cells excepted). */
+function rebuildScores(): void {
+	const rows = builtInScores.map((r) => ({ ...r }));
+	if (activeRelease) {
+		const rel = activeRelease;
+		const byKey = new Map(rows.map((r) => [editKey(r.student_id, r.subject_id, r.term_id), r]));
+		// Cells the built-in copy had from the office but this release no longer
+		// carries were withdrawn by the office: clear them.
+		for (const k of locks) {
+			const [st, su, te, f] = k.split('|');
+			const r = byKey.get(editKey(st, su, te));
+			if (r) r[f as 'ca' | 'exam'] = null;
+		}
+		locks = new Set();
+		for (const [st, su, te, ca, ex, mask] of rel.entries) {
+			const k = editKey(st, su, te);
+			let r = byKey.get(k);
+			if (!r) {
+				r = { student_id: st, subject_id: su, term_id: te, ca: null, exam: null };
+				rows.push(r);
+				byKey.set(k, r);
+			}
+			if (mask & 1) {
+				r.ca = ca;
+				locks.add(`${k}|ca`);
+			}
+			if (mask & 2) {
+				r.exam = ex;
+				locks.add(`${k}|exam`);
+			}
+		}
+		// Students and class subjects the office added since this app was built.
+		// Existing entries (and this device's own roster changes) are left alone.
+		const known = new Set(students.map((x) => x.id));
+		for (const [id, full_name, class_id] of rel.students) {
+			if (known.has(id)) continue;
+			students.push({
+				id,
+				full_name,
+				class_id,
+				active: true,
+				deleted_at: null,
+				repeating: false,
+				repeat_assigned_at: null,
+				repeat_pardoned_at: null,
+				portrait_url: null,
+				bio: null
+			});
+		}
+		const pairs = new Set(classSubjects.map((c) => `${c.class_id}|${c.subject_id}`));
+		for (const [class_id, subject_id] of rel.class_subjects)
+			if (!pairs.has(`${class_id}|${subject_id}`)) classSubjects.push({ class_id, subject_id });
+	}
+	replaceContents(scores, rows);
+	reindexScores();
+	for (const e of edits.values()) applyEditToScores(e);
+	officeSync.update((x) => ({ ...x, seq: activeRelease?.seq ?? OFFICE_SEQ, publishedAt: activeRelease?.published_at ?? x.publishedAt, fields: locks.size }));
+	officeRev.update((n) => n + 1);
+}
+
+function adoptRelease(rel: OfficeRelease, save: boolean): boolean {
+	if (rel.seq <= (activeRelease?.seq ?? OFFICE_SEQ)) return false;
+	activeRelease = rel;
+	if (save && hasStorage()) {
+		try {
+			localStorage.setItem(OFFICE_KEY, JSON.stringify(rel));
+		} catch {
+			/* applied for this session; fetched again next time */
+		}
+	}
+	rebuildScores();
+	return true;
+}
+
+let checking: Promise<void> | null = null;
+
+/** Fetches the office file and applies it if it is newer. Quiet when offline. */
+export function checkOfficeScores(): Promise<void> {
+	if (checking) return checking;
+	checking = (async () => {
+		try {
+			const res = await fetch(`${OFFICE_URL}?t=${Date.now()}`, { cache: 'no-store' });
+			if (!res.ok) throw new Error(String(res.status));
+			const rel = await res.json();
+			if (!isRelease(rel)) throw new Error('bad file');
+			adoptRelease(rel, true);
+			officeSync.update((x) => ({ ...x, checkedAt: new Date().toISOString(), ok: true }));
+		} catch {
+			officeSync.update((x) => ({ ...x, checkedAt: new Date().toISOString(), ok: false }));
+		} finally {
+			checking = null;
+		}
+	})();
+	return checking;
+}
+
+let syncStarted = false;
+
+/** Starts the background checks. Safe to call more than once. */
+export function startOfficeSync(everyMs = 3 * 60 * 1000): void {
+	if (syncStarted || typeof window === 'undefined') return;
+	syncStarted = true;
+	void checkOfficeScores();
+	window.addEventListener('online', () => void checkOfficeScores());
+	document.addEventListener('visibilitychange', () => {
+		if (document.visibilityState === 'visible') void checkOfficeScores();
+	});
+	setInterval(() => {
+		if (document.visibilityState === 'visible') void checkOfficeScores();
+	}, everyMs);
+}
+
+// ---------------------------------------------------------------------------
 // Load (runs once, when the app first opens)
 // ---------------------------------------------------------------------------
 
@@ -423,6 +600,10 @@ function load(): void {
 	}
 
 	patchStatus({ scoreCells: edits.size });
+
+	// 4. the newest office release this device has already received
+	const savedRelease = readRecord(OFFICE_KEY);
+	if (isRelease(savedRelease)) adoptRelease(savedRelease, false);
 }
 
 load();
