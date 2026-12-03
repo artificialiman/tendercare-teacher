@@ -2,6 +2,692 @@
  "term_id": "2026-2027-T1",
  "rows": [
   {
+   "student_id": "TCH-2025-125",
+   "subject_id": "agriculture",
+   "ca": 24,
+   "exam": 50,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-128",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 42,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-129",
+   "subject_id": "agriculture",
+   "ca": 10,
+   "exam": 25,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-130",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 40,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-134",
+   "subject_id": "agriculture",
+   "ca": 28,
+   "exam": 53,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-137",
+   "subject_id": "agriculture",
+   "ca": 24,
+   "exam": 38,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-139",
+   "subject_id": "agriculture",
+   "ca": 12,
+   "exam": 25,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-141",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 48,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-142",
+   "subject_id": "agriculture",
+   "ca": 24,
+   "exam": 36,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-144",
+   "subject_id": "agriculture",
+   "ca": 19,
+   "exam": 37,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-145",
+   "subject_id": "agriculture",
+   "ca": 10,
+   "exam": 30,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-146",
+   "subject_id": "agriculture",
+   "ca": 12,
+   "exam": 28,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-150",
+   "subject_id": "agriculture",
+   "ca": 27,
+   "exam": 50,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-154",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 38,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-159",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 44,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-160",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 55,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-168",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 30,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-169",
+   "subject_id": "agriculture",
+   "ca": 27,
+   "exam": 38,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-173",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 32,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-174",
+   "subject_id": "agriculture",
+   "ca": 22,
+   "exam": 40,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-178",
+   "subject_id": "agriculture",
+   "ca": 20,
+   "exam": 50,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-179",
+   "subject_id": "agriculture",
+   "ca": 8,
+   "exam": 22,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-180",
+   "subject_id": "agriculture",
+   "ca": 20,
+   "exam": 42,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-181",
+   "subject_id": "agriculture",
+   "ca": 21,
+   "exam": 45,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-182",
+   "subject_id": "agriculture",
+   "ca": 11,
+   "exam": 19,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-185",
+   "subject_id": "agriculture",
+   "ca": 21,
+   "exam": 19,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-186",
+   "subject_id": "agriculture",
+   "ca": 17,
+   "exam": 43,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-187",
+   "subject_id": "agriculture",
+   "ca": 22,
+   "exam": null,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-189",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 50,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-190",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 32,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-191",
+   "subject_id": "agriculture",
+   "ca": 19,
+   "exam": 38,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-192",
+   "subject_id": "agriculture",
+   "ca": 26,
+   "exam": 50,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-193",
+   "subject_id": "agriculture",
+   "ca": 22,
+   "exam": 40,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-195",
+   "subject_id": "agriculture",
+   "ca": 20,
+   "exam": 45,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-196",
+   "subject_id": "agriculture",
+   "ca": 19,
+   "exam": 45,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-197",
+   "subject_id": "agriculture",
+   "ca": 23,
+   "exam": 47,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-199",
+   "subject_id": "agriculture",
+   "ca": 20,
+   "exam": 45,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-200",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 37,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-201",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 25,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-203",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 52,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-204",
+   "subject_id": "agriculture",
+   "ca": 13,
+   "exam": 42,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-205",
+   "subject_id": "agriculture",
+   "ca": 28,
+   "exam": 64,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-206",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 51,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-207",
+   "subject_id": "agriculture",
+   "ca": 13,
+   "exam": 35,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-208",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 37,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-209",
+   "subject_id": "agriculture",
+   "ca": 16,
+   "exam": 40,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-210",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 40,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-212",
+   "subject_id": "agriculture",
+   "ca": 17,
+   "exam": 40,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-213",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 42,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-214",
+   "subject_id": "agriculture",
+   "ca": 22,
+   "exam": 52,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-215",
+   "subject_id": "agriculture",
+   "ca": 22,
+   "exam": 45,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-216",
+   "subject_id": "agriculture",
+   "ca": 23,
+   "exam": null,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-217",
+   "subject_id": "agriculture",
+   "ca": 11,
+   "exam": 39,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-218",
+   "subject_id": "agriculture",
+   "ca": 20,
+   "exam": 43,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-220",
+   "subject_id": "agriculture",
+   "ca": 23,
+   "exam": 37,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-222",
+   "subject_id": "agriculture",
+   "ca": 19,
+   "exam": 7,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-223",
+   "subject_id": "agriculture",
+   "ca": 20,
+   "exam": 41,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-224",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 48,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-226",
+   "subject_id": "agriculture",
+   "ca": 12,
+   "exam": 45,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-227",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 38,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-228",
+   "subject_id": "agriculture",
+   "ca": 17,
+   "exam": 33,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-229",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 33,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-231",
+   "subject_id": "agriculture",
+   "ca": 15,
+   "exam": 38,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-232",
+   "subject_id": "agriculture",
+   "ca": 28,
+   "exam": 55,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2025-233",
+   "subject_id": "agriculture",
+   "ca": 17,
+   "exam": 54,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2026-072",
+   "subject_id": "agriculture",
+   "ca": 18,
+   "exam": 36,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2026-073",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 48,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2026-074",
+   "subject_id": "agriculture",
+   "ca": 25,
+   "exam": 50,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
+   "student_id": "TCH-2026-079",
+   "subject_id": "agriculture",
+   "ca": 22,
+   "exam": 44,
+   "ca_at": "2026-12-03T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json",
+   "exam_at": "2026-12-03T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203b.json"
+  },
+  {
    "student_id": "TCH-2025-001",
    "subject_id": "bt",
    "ca": 39,
@@ -19612,5 +20298,5 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
   }
  ],
- "updated": "2026-12-03T14:40:16+00:00"
+ "updated": "2026-12-03T14:57:10+00:00"
 }

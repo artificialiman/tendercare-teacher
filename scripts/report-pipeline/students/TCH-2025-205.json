@@ -83,6 +83,11 @@
               "name": "Civic Education",
               "ca": 30,
               "exam": 70
+            },
+            {
+              "name": "Agricultural Science",
+              "ca": 28,
+              "exam": 64
             }
           ],
           "teacher_remark": null,
