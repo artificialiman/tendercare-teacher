@@ -197,9 +197,9 @@
 			</a>
 			<a class="mode-card" href="/status">
 				<span class="mode-card-icon">✅</span>
-				<span class="mode-card-title">Results Status</span>
+				<span class="mode-card-title">Result Completion Status</span>
 				<span class="mode-card-desc"
-					>Read-only, whole school: which CA is in, which results are complete, and what is left.</span
+					>Read-only: which CA is in, which results are complete, what is left, with the charts.</span
 				>
 			</a>
 		</div>

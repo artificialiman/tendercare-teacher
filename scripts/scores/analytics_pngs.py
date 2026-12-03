@@ -105,3 +105,12 @@ for k,(lab,v,col) in enumerate(tiles):
     if k<4: ax.text(0.08,0.07,f'of {n} sheets',fontsize=8,color=MUTED,transform=ax.transAxes)
 fig.savefig(OUT/'0_at_a_glance.png',facecolor=SURF); plt.close(fig)
 print(tot,n,scored,fields)
+
+# Light copies for the teacher app's Result Completion Status page (precached for offline, so kept small).
+from PIL import Image
+WEB = T / 'static/status'; WEB.mkdir(parents=True, exist_ok=True)
+for f in sorted(OUT.glob('*.png')):
+    im = Image.open(f).convert('RGB')
+    im = im.resize((im.width * 6 // 10, im.height * 6 // 10), Image.LANCZOS)
+    im.quantize(colors=48, method=Image.Quantize.MEDIANCUT).save(WEB / f.name, optimize=True)
+print('web copies:', {f.name: f.stat().st_size for f in sorted(WEB.glob('*.png'))})
