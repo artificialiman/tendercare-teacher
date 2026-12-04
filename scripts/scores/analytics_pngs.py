@@ -40,7 +40,7 @@ def brand(fig,title,sub):
     fig.patch.set_facecolor(SURF); H=fig.get_figheight()
     fig.text(0.04,1-0.25/H,title,fontsize=17,fontweight='bold',color='#3a1a5c',va='top')
     fig.text(0.04,1-0.58/H,sub,fontsize=10,color=MUTED,va='top')
-    fig.text(0.04,0.015,'Tender Care Comprehensive College · 2026/2027 First Term · from the CA record sheets entered up to 3 Dec 2026',fontsize=8,color=MUTED)
+    fig.text(0.04,0.015,'Tender Care Comprehensive College · 2026/2027 First Term · from the record sheets entered up to '+__import__('datetime').date.today().strftime('%-d %b %Y').replace(' ',' ',1),fontsize=8,color=MUTED)
 # 1 overview: stacked bars per class
 fig,ax=plt.subplots(figsize=(11,6.4),dpi=170); brand(fig,'Results completion by class','Subjects in each class by how much of the term’s result is in the system')
 fig.subplots_adjust(left=0.13,right=0.97,top=0.80,bottom=0.12); ax.set_facecolor(SURF)
