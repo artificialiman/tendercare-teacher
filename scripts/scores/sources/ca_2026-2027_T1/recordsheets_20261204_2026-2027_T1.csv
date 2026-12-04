@@ -1,0 +1,551 @@
+class,subject,student_id,name,ca,exam,total
+JSS1A,Mathematics,TCH-2026-008,Folorunsho Boluwatife,21,30,51
+JSS1A,Mathematics,TCH-2026-025,Owolewa Seun,21,31,52
+JSS1A,Mathematics,TCH-2026-003,Afuwape Tomiwa,24,34,58
+JSS1A,Mathematics,TCH-2026-023,Mmaduabuchi Cynthia,20,20,40
+JSS1A,Mathematics,TCH-2026-007,Benson Ezekiel,21,42,63
+JSS1A,Mathematics,TCH-2026-020,Adeboye Victoria,20,15,35
+JSS1A,Mathematics,TCH-2026-012,Olalere Habeeb,27,50,77
+JSS1A,Mathematics,TCH-2026-014,Samuel Divine,30,41,71
+JSS1A,Mathematics,TCH-2026-029,Sunny Grace,38,57,95
+JSS1A,Mathematics,TCH-2026-024,Ologunore Favour,38,45,83
+JSS1A,Mathematics,TCH-2026-015,Tiamyu Elijah,20,20,40
+JSS1A,Mathematics,TCH-2026-022,James Cherish,20,32,52
+JSS1A,Mathematics,TCH-2026-089,Bello Sulaimon,20,20,40
+JSS1A,Mathematics,TCH-2026-010,Mustapha Ibrahim,23,35,58
+JSS1A,Mathematics,TCH-2026-006,Awotoye Anthony,20,25,45
+JSS1A,Mathematics,TCH-2026-002,Aduloju Favour,38,45,83
+JSS1A,Mathematics,TCH-2026-005,Atunde Praise,31,53,84
+JSS1A,Mathematics,TCH-2026-027,Oyewole Temiloluwa,22,45,67
+JSS1A,Mathematics,TCH-2026-018,Adeboye Imisi,23,20,43
+JSS1A,Mathematics,TCH-2026-009,Joseph Matthew,20,20,40
+JSS1A,Mathematics,TCH-2026-001,Abraham Babayemi,20,35,55
+JSS1A,Mathematics,TCH-2026-026,Oyebanji Oluwatobiloba,31,49,80
+JSS1A,Mathematics,TCH-2026-101,Odekoya Subomi,22,47,69
+JSS1A,Mathematics,TCH-2026-013,Paulinus Godwin,20,10,30
+JSS1A,Mathematics,TCH-2026-004,Aniebo Onyekachi,20,40,60
+JSS1A,Mathematics,TCH-2026-016,Lateef Mubaraq,20,43,63
+JSS1A,Mathematics,TCH-2026-021,Precious Nehmat,20,22,42
+JSS1A,Mathematics,TCH-2026-011,Odusanya Semilore,40,52,92
+JSS1A,Mathematics,TCH-2026-028,Sulaimon Amirat,20,20,40
+JSS1A,Mathematics,TCH-2026-017,Amirat Abdulrahman,38,54,92
+JSS1A,Mathematics,TCH-2026-019,Adeyemo Waliat,40,43,83
+JSS1B,Mathematics,TCH-2026-045,Abdulakeem Aishat,40,48,88
+JSS1B,Mathematics,TCH-2026-033,Amos Owen,32,30,62
+JSS1B,Mathematics,TCH-2026-030,Abdulmojeed Aliamin,40,38,78
+JSS1B,Mathematics,TCH-2026-031,Awodiya David Oluwadamilola,20,20,40
+JSS1B,Mathematics,TCH-2026-042,Olusola James,35,49,84
+JSS1B,Mathematics,TCH-2026-038,Oluwaseun Samuel,38,46,84
+JSS1B,Mathematics,TCH-2026-044,Bakare Bamidele,40,,
+JSS1B,Mathematics,TCH-2026-057,Sanni Arafat,20,15,35
+JSS1B,Mathematics,TCH-2026-052,Olumide Sharon,24,32,56
+JSS1B,Mathematics,TCH-2026-055,Oyebode Mercy,26,43,69
+JSS1B,Mathematics,TCH-2026-053,Okebiyi Phoebe,31,42,73
+JSS1B,Mathematics,TCH-2026-032,Alexander Chibuzor,36,46,82
+JSS1B,Mathematics,TCH-2026-046,Ajibola Aishat,24,22,46
+JSS1B,Mathematics,TCH-2026-043,Oyesiji Prosper,31,31,62
+JSS1B,Mathematics,TCH-2026-034,Elumezie Goodluck,35,38,73
+JSS1B,Mathematics,TCH-2026-087,Fakunle Eniola,31,30,61
+JSS1B,Mathematics,TCH-2026-039,Okezuoeze Kamsi,20,30,50
+JSS1B,Mathematics,TCH-2026-054,Obaoye Dasola,40,27,67
+JSS1B,Mathematics,TCH-2026-041,Yusuf Abdulwahab,31,20,51
+JSS1B,Mathematics,TCH-2026-036,Lateef Malik,38,30,68
+JSS1B,Mathematics,TCH-2026-049,Hassan Jazeelat,35,30,65
+JSS1B,Mathematics,TCH-2026-035,Idowu Samson,20,10,30
+JSS1B,Mathematics,TCH-2026-047,Abdulganiu Misturah,40,48,88
+JSS1B,Mathematics,TCH-2026-037,Ajayi Inioluwa,38,51,89
+JSS1B,Mathematics,TCH-2026-058,Toki Abigail,24,42,66
+JSS1B,Mathematics,TCH-2026-051,Law Egbueje Kendra,23,20,43
+JSS1B,Mathematics,TCH-2026-040,Olowu Faruq,20,30,50
+JSS1B,Mathematics,TCH-2026-050,Jimoh Abidat,38,52,90
+JSS1B,Mathematics,TCH-2026-056,Shobowalw Faith,40,46,86
+JSS2A,Mathematics,TCH-2025-015,Jackson Grace,38,43,81
+JSS2A,Mathematics,TCH-2026-105,Olayinka Caleb,32,45,77
+JSS2A,Mathematics,TCH-2025-007,Adeyemo Olamide,36,35,71
+JSS2A,Mathematics,TCH-2025-012,Enabulele Newton,33,41,74
+JSS2A,Mathematics,TCH-2025-029,Yusuf Al-meen,38,39,77
+JSS2A,Mathematics,TCH-2025-028,Soyode Emmanuel,32,20,52
+JSS2A,Mathematics,TCH-2025-024,Oni Grace Oluwadarasimi,31,35,66
+JSS2A,Mathematics,TCH-2026-106,Oloyede Oluwatomisin,38,51,89
+JSS2A,Mathematics,TCH-2026-060,Fakunmoju Enoch,34,25,59
+JSS2A,Mathematics,TCH-2025-017,Mohammed Abdul-salam,30,15,45
+JSS2A,Mathematics,TCH-2026-107,Monday Victory,27,49,76
+JSS2A,Mathematics,TCH-2025-003,Adebanjo Anjola,34,42,76
+JSS2A,Mathematics,TCH-2025-011,Ehigie Jeffrey,20,30,50
+JSS2A,Mathematics,TCH-2025-014,Idowu Taiwo,36,15,51
+JSS2A,Mathematics,TCH-2025-006,Adeoye Ikimot,28,51,79
+JSS2A,Mathematics,TCH-2026-109,Ogunleye Joshua,20,30,50
+JSS2A,Mathematics,TCH-2025-001,Abraham Comfort Princess,20,35,55
+JSS2A,Mathematics,TCH-2025-016,Jimoh Sodiq,20,17,37
+JSS2A,Mathematics,TCH-2025-025,Otuole Innocent,20,25,45
+JSS2A,Mathematics,TCH-2025-026,Peter John,21,25,46
+JSS2A,Mathematics,TCH-2025-002,Abraham Nanmwa,20,22,42
+JSS2A,Mathematics,TCH-2025-005,Ademola Daniel,26,40,66
+JSS2A,Mathematics,TCH-2025-021,Ogunlana Aishat,38,37,75
+JSS2A,Mathematics,TCH-2025-004,Adegboye Adam,21,25,46
+JSS2A,Mathematics,TCH-2025-023,Olukoga Akorede,23,25,48
+JSS2A,Mathematics,TCH-2025-019,Obaoye Adeola Ruth,25,25,50
+JSS2A,Mathematics,TCH-2025-020,Oduwaye Abdul-salam,38,49,87
+JSS2A,Mathematics,TCH-2026-108,Ndubuisi Favour,20,17,37
+JSS2A,Mathematics,TCH-2025-027,Rafiu Aishat,20,21,41
+JSS2A,Mathematics,TCH-2025-009,Ayegba Anthony,21,48,69
+JSS2A,Mathematics,TCH-2025-008,Adiukwu Chimuanya,27,25,52
+JSS2A,Mathematics,TCH-2025-013,Hamzat Alaba,33,55,88
+JSS2A,Mathematics,TCH-2025-022,Okwuabudike Michael,20,15,35
+JSS2B,Mathematics,TCH-2025-049,Oni Fikayo,20,26,46
+JSS2B,Mathematics,TCH-2025-054,Sandy Enoch,21,45,66
+JSS2B,Mathematics,TCH-2025-051,Owoade Praise,20,25,45
+JSS2B,Mathematics,TCH-2025-033,Agbo Wonderful,20,30,50
+JSS2B,Mathematics,TCH-2025-035,Akindutire Michael,26,30,56
+JSS2B,Mathematics,TCH-2025-036,Asuluka Obioma,20,20,40
+JSS2B,Mathematics,TCH-2026-104,Busari Yusuf,20,29,49
+JSS2B,Mathematics,TCH-2025-038,Dada Ayodeji,20,15,35
+JSS2B,Mathematics,TCH-2025-058,Yusuff Salamat Semilore,20,20,40
+JSS2B,Mathematics,TCH-2025-050,Onibodo Quadri,20,20,40
+JSS2B,Mathematics,TCH-2025-034,Akeju Emmanuel,20,15,35
+JSS2B,Mathematics,TCH-2025-040,Idowu Kehinde,20,25,45
+JSS2B,Mathematics,TCH-2025-037,Babarinde Testimony,20,20,40
+JSS2B,Mathematics,TCH-2026-102,Oyeniran Rokibat,20,25,45
+JSS2B,Mathematics,TCH-2025-053,Safiriyu Simisola,21,30,51
+JSS2B,Mathematics,TCH-2025-045,Jonathan Frednard,20,20,40
+JSS2B,Mathematics,TCH-2025-039,Dickson Samson,20,20,40
+JSS2B,Mathematics,TCH-2025-055,Shokoya Imole,20,17,37
+JSS2B,Mathematics,TCH-2025-044,Jewoola Olamide,29,41,70
+JSS2B,Mathematics,TCH-2025-031,Adeniyi Basit,20,15,35
+JSS2B,Mathematics,TCH-2025-041,Ikujuni Samuel,20,17,37
+JSS2B,Mathematics,TCH-2026-103,Olushola Esther,20,15,35
+JSS2B,Mathematics,TCH-2025-047,Odulate Boluwatife,20,40,60
+JSS2B,Mathematics,TCH-2025-057,Ubi Richard Victoria,20,15,35
+JSS2B,Mathematics,TCH-2025-032,Adeyemi Modesire,20,35,55
+JSS2B,Mathematics,TCH-2025-043,Ishola Suliat,26,46,72
+JSS2B,Mathematics,TCH-2025-042,Irinyemi Halleluyah,20,20,40
+JSS2B,Mathematics,TCH-2025-048,Okezueze Ifechukwu,20,35,55
+JSS2B,Mathematics,TCH-2025-046,Makinde Tofunmi,20,16,36
+JSS2B,Mathematics,TCH-2025-030,Adeniyi Nifemi,20,15,35
+JSS3A,Mathematics,TCH-2025-075,Musa Isaac,38,50,88
+JSS3A,Mathematics,TCH-2025-071,Falope Kikiope,23,44,67
+JSS3A,Mathematics,TCH-2025-060,Adeniyi Mubarak,25,25,50
+JSS3A,Mathematics,TCH-2025-064,Aremu Praise,40,46,86
+JSS3A,Mathematics,TCH-2026-099,Oluwatoyin Pemisire,20,43,63
+JSS3A,Mathematics,TCH-2025-067,Bamiro David,20,42,62
+JSS3A,Mathematics,TCH-2025-078,Ogoyemi Josephine,20,27,47
+JSS3A,Mathematics,TCH-2025-084,Oyeboade Erioluwa,20,30,50
+JSS3A,Mathematics,TCH-2025-073,Mudashiru Abidat,33,41,74
+JSS3A,Mathematics,TCH-2026-096,Adebayo Abdulrahmon,29,20,49
+JSS3A,Mathematics,TCH-2025-082,Oriabor Joy,28,24,52
+JSS3A,Mathematics,TCH-2025-068,Biobaku Azraa,20,20,40
+JSS3A,Mathematics,TCH-2026-094,Babayemi David,36,41,77
+JSS3A,Mathematics,TCH-2025-087,Oyewole Daniel,36,58,94
+JSS3A,Mathematics,TCH-2025-069,Boladale Esther,20,51,71
+JSS3A,Mathematics,TCH-2025-081,Opeyemi Rosheedat,20,10,30
+JSS3A,Mathematics,TCH-2025-080,Olubiyi Godwin,20,15,35
+JSS3A,Mathematics,TCH-2026-095,Aniebo Munachi,26,23,49
+JSS3A,Mathematics,TCH-2025-083,Orukpe Daniel,25,21,46
+JSS3A,Mathematics,TCH-2025-059,Abey Phoebe,34,37,71
+JSS3A,Mathematics,TCH-2025-099,Fagbola Oladerin Emmanualla,23,30,53
+JSS3A,Mathematics,TCH-2026-091,Adio Daniel Oluwadami,20,10,30
+JSS3A,Mathematics,TCH-2025-077,Obaoye Dorcas,31,26,57
+JSS3A,Mathematics,TCH-2025-086,Oyetunji Adejoke,33,45,78
+JSS3A,Mathematics,TCH-2025-085,Oyediji Israel,20,10,30
+JSS3A,Mathematics,TCH-2026-110,Hassan Mariam,20,,
+JSS3A,Mathematics,TCH-2025-074,Muh'awwal Alitorf,23,30,53
+JSS3A,Mathematics,TCH-2025-089,Raji Joshua,22,48,70
+JSS3A,Mathematics,TCH-2025-076,Neri Testimony,20,15,35
+JSS3A,Mathematics,TCH-2025-079,Olowu Jamal,23,10,33
+JSS3A,Mathematics,TCH-2025-072,Ida Wisdom,22,35,57
+JSS3A,Mathematics,TCH-2025-088,Rafiu Rofiat,20,10,30
+JSS3A,Mathematics,TCH-2025-062,Alaka Faridat,40,51,91
+JSS3A,Mathematics,TCH-2026-097,Oyelakin Lateefat,20,10,30
+JSS3A,Mathematics,TCH-2025-063,Aramide Hikimot,20,27,47
+JSS3A,Mathematics,TCH-2026-098,Muhammed Okiki,20,12,32
+JSS3B,Mathematics,TCH-2025-103,Kamilu Saheed,20,10,30
+JSS3B,Mathematics,TCH-2025-094,Adesuyi Ademola,20,22,42
+JSS3B,Mathematics,TCH-2025-112,Sakiru John,20,20,40
+JSS3B,Mathematics,TCH-2025-106,Ojochegbe Linda,30,35,65
+JSS3B,Mathematics,TCH-2026-100,Adedeji Christianah,21,24,45
+JSS3B,Mathematics,TCH-2025-101,Idris Faridat,20,27,47
+JSS3B,Mathematics,TCH-2025-097,Alexander Chinaza,30,33,63
+JSS3B,Mathematics,TCH-2026-092,Adio Daniel Araoluwa,20,11,31
+JSS3B,Mathematics,TCH-2025-093,Adeniran Isaac,20,25,45
+JSS3B,Mathematics,TCH-2025-095,Akinade Darasimi,20,11,31
+JSS3B,Mathematics,TCH-2026-090,Adedokun Oluwadarasimi,30,42,72
+JSS3B,Mathematics,TCH-2025-091,Abolanle Nancy,20,10,30
+JSS3B,Mathematics,TCH-2025-107,Olaniyi Mary,20,30,50
+JSS3B,Mathematics,TCH-2025-109,Ologunre Marvellous,36,51,87
+JSS3B,Mathematics,TCH-2025-114,Suli Fridaus,23,30,53
+JSS3B,Mathematics,TCH-2025-098,Balogun Muminat,30,31,61
+JSS3B,Mathematics,TCH-2025-092,Adeboyo Taiwo,20,10,30
+JSS3B,Mathematics,TCH-2026-059,Noragbon Beauty,31,43,74
+JSS3B,Mathematics,TCH-2025-096,Akinola Abdulhamid,20,22,42
+JSS3B,Mathematics,TCH-2025-111,Oseni Idayat,20,15,35
+JSS3B,Mathematics,TCH-2026-093,Adewale Shedrack,28,38,66
+JSS3B,Mathematics,TCH-2026-111,Ilo David,20,17,37
+JSS3B,Mathematics,TCH-2025-102,Ikechukwu Miracle,20,10,30
+JSS3B,Mathematics,TCH-2025-113,Shofowora Nifemi,20,10,30
+JSS2B,CRS,TCH-2025-032,Adeyemi Modesire,25,47,72
+JSS2B,CRS,TCH-2025-038,Dada Ayodeji,22,14,36
+JSS2B,CRS,TCH-2025-049,Oni Fikayo,22,29,51
+JSS2B,CRS,TCH-2025-039,Dickson Samson,24,40,64
+JSS2B,CRS,TCH-2025-036,Asuluka Obioma,22,11,33
+JSS2B,CRS,TCH-2025-050,Onibodo Quadri,22,14,36
+JSS2B,CRS,TCH-2025-042,Irinyemi Halleluyah,30,44,74
+JSS2B,CRS,TCH-2025-057,Ubi Richard Victoria,24,47,71
+JSS2B,CRS,TCH-2025-047,Odulate Boluwatife,23,34,57
+JSS2B,CRS,TCH-2025-048,Okezueze Ifechukwu,23,55,78
+JSS2B,CRS,TCH-2025-034,Akeju Emmanuel,22,29,51
+JSS2B,CRS,TCH-2025-041,Ikujuni Samuel,22,38,60
+JSS2B,CRS,TCH-2025-055,Shokoya Imole,27,45,72
+JSS2B,CRS,TCH-2025-031,Adeniyi Basit,24,13,37
+JSS2B,CRS,TCH-2025-054,Sandy Enoch,32,37,69
+JSS2B,CRS,TCH-2025-035,Akindutire Michael,22,42,64
+JSS2B,CRS,TCH-2025-051,Owoade Praise,29,43,72
+JSS2B,CRS,TCH-2025-033,Agbo Wonderful,37,45,82
+JSS2B,CRS,TCH-2025-030,Adeniyi Nifemi,22,30,52
+JSS2B,CRS,TCH-2025-044,Jewoola Olamide,31,45,76
+JSS2B,CRS,TCH-2025-037,Babarinde Testimony,22,21,43
+JSS2B,CRS,TCH-2026-103,Olushola Esther,23,19,42
+JSS2B,CRS,TCH-2025-045,Jonathan Frednard,22,19,41
+JSS2B,CRS,TCH-2025-053,Safiriyu Simisola,22,,
+JSS2A,CRS,TCH-2025-024,Oni Grace Oluwadarasimi,40,52,92
+JSS2A,CRS,TCH-2025-026,Peter John,27,36,63
+JSS2A,CRS,TCH-2026-060,Fakunmoju Enoch,30,55,85
+JSS2A,CRS,TCH-2025-007,Adeyemo Olamide,36,55,91
+JSS2A,CRS,TCH-2025-019,Obaoye Adeola Ruth,28,50,78
+JSS2A,CRS,TCH-2025-015,Jackson Grace,40,55,95
+JSS2A,CRS,TCH-2025-011,Ehigie Jeffrey,27,29,56
+JSS2A,CRS,TCH-2026-108,Ndubuisi Favour,28,40,68
+JSS2A,CRS,TCH-2025-005,Ademola Daniel,40,50,90
+JSS2A,CRS,TCH-2025-009,Ayegba Anthony,37,53,90
+JSS2A,CRS,TCH-2026-109,Ogunleye Joshua,33,44,77
+JSS2A,CRS,TCH-2026-106,Oloyede Oluwatomisin,40,55,95
+JSS2A,CRS,TCH-2025-012,Enabulele Newton,37,50,87
+JSS2A,CRS,TCH-2025-002,Abraham Nanmwa,26,41,67
+JSS2A,CRS,TCH-2026-105,Olayinka Caleb,36,50,86
+JSS2A,CRS,TCH-2026-107,Monday Victory,28,57,85
+JSS2A,CRS,TCH-2025-003,Adebanjo Anjola,27,42,69
+JSS2A,CRS,TCH-2025-023,Olukoga Akorede,31,48,79
+JSS2A,CRS,TCH-2025-025,Otuole Innocent,26,51,77
+JSS2A,CRS,TCH-2025-028,Soyode Emmanuel,25,40,65
+JSS2A,CRS,TCH-2025-001,Abraham Comfort Princess,34,56,90
+JSS2A,CRS,TCH-2025-008,Adiukwu Chimuanya,28,41,69
+JSS2A,NVE,TCH-2025-004,Adegboye Adam,22,19,41
+JSS2A,NVE,TCH-2025-005,Ademola Daniel,40,55,95
+JSS2A,NVE,TCH-2025-008,Adiukwu Chimuanya,40,47,87
+JSS2A,NVE,TCH-2025-009,Ayegba Anthony,40,53,93
+JSS2A,NVE,TCH-2025-011,Ehigie Jeffrey,27,35,62
+JSS2A,NVE,TCH-2025-012,Enabulele Newton,40,56,96
+JSS2A,NVE,TCH-2026-060,Fakunmoju Enoch,31,52,83
+JSS2A,NVE,TCH-2025-014,Idowu Taiwo,32,36,68
+JSS2A,NVE,TCH-2025-016,Jimoh Sodiq,27,13,40
+JSS2A,NVE,TCH-2025-017,Mohammed Abdul-salam,40,44,84
+JSS2A,NVE,TCH-2025-020,Oduwaye Abdul-salam,34,51,85
+JSS2A,NVE,TCH-2026-109,Ogunleye Joshua,30,44,74
+JSS2A,NVE,TCH-2025-022,Okwuabudike Michael,22,24,46
+JSS2A,NVE,TCH-2026-106,Oloyede Oluwatomisin,40,59,99
+JSS2A,NVE,TCH-2025-023,Olukoga Akorede,40,57,97
+JSS2A,NVE,TCH-2026-105,Olayinka Caleb,40,43,83
+JSS2A,NVE,TCH-2025-025,Otuole Innocent,27,46,73
+JSS2A,NVE,TCH-2025-026,Peter John,35,25,60
+JSS2A,NVE,TCH-2025-028,Soyode Emmanuel,35,40,75
+JSS2A,NVE,TCH-2025-029,Yusuf Al-meen,40,55,95
+JSS2A,NVE,TCH-2025-002,Abraham Nanmwa,27,24,51
+JSS2A,NVE,TCH-2025-001,Abraham Comfort Princess,36,56,92
+JSS2A,NVE,TCH-2025-003,Adebanjo Anjola,33,56,89
+JSS2A,NVE,TCH-2025-006,Adeoye Ikimot,40,59,99
+JSS2A,NVE,TCH-2025-007,Adeyemo Olamide,33,59,92
+JSS2A,NVE,TCH-2025-015,Jackson Grace,40,57,97
+JSS2A,NVE,TCH-2025-013,Hamzat Alaba,40,51,91
+JSS2A,NVE,TCH-2026-108,Ndubuisi Favour,34,36,70
+JSS2A,NVE,TCH-2025-019,Obaoye Adeola Ruth,36,56,92
+JSS2A,NVE,TCH-2025-021,Ogunlana Aishat,40,58,98
+JSS2A,NVE,TCH-2025-024,Oni Grace Oluwadarasimi,40,60,100
+JSS2A,NVE,TCH-2025-027,Rafiu Aishat,35,19,54
+JSS2A,NVE,TCH-2026-107,Monday Victory,37,47,84
+JSS2B,NVE,TCH-2025-033,Agbo Wonderful,36,56,92
+JSS2B,NVE,TCH-2025-044,Jewoola Olamide,38,51,89
+JSS2B,NVE,TCH-2025-043,Ishola Suliat,38,57,95
+JSS2B,NVE,TCH-2025-032,Adeyemi Modesire,32,50,82
+JSS2B,NVE,TCH-2025-053,Safiriyu Simisola,37,43,80
+JSS2B,NVE,TCH-2025-057,Ubi Richard Victoria,36,50,86
+JSS2B,NVE,TCH-2025-047,Odulate Boluwatife,36,54,90
+JSS2B,NVE,TCH-2025-042,Irinyemi Halleluyah,35,54,89
+JSS2B,NVE,TCH-2025-048,Okezueze Ifechukwu,40,55,95
+JSS2B,NVE,TCH-2025-041,Ikujuni Samuel,38,37,75
+JSS2B,NVE,TCH-2025-051,Owoade Praise,32,45,77
+JSS2B,NVE,TCH-2025-049,Oni Fikayo,31,34,65
+JSS2B,NVE,TCH-2025-030,Adeniyi Nifemi,36,49,85
+JSS2B,NVE,TCH-2025-055,Shokoya Imole,24,43,67
+JSS2B,NVE,TCH-2025-038,Dada Ayodeji,30,39,69
+JSS2B,NVE,TCH-2025-034,Akeju Emmanuel,26,34,60
+JSS2B,NVE,TCH-2025-050,Onibodo Quadri,22,30,52
+JSS2B,NVE,TCH-2025-045,Jonathan Frednard,26,28,54
+JSS2B,NVE,TCH-2025-039,Dickson Samson,24,33,57
+JSS2B,NVE,TCH-2025-040,Idowu Kehinde,34,22,56
+JSS2B,NVE,TCH-2025-031,Adeniyi Basit,36,27,63
+JSS2B,NVE,TCH-2026-104,Busari Yusuf,31,58,89
+JSS2B,NVE,TCH-2025-035,Akindutire Michael,36,52,88
+JSS2B,NVE,TCH-2025-046,Makinde Tofunmi,40,48,88
+JSS2B,NVE,TCH-2026-102,Oyeniran Rokibat,38,48,86
+JSS2B,NVE,TCH-2025-058,Yusuff Salamat Semilore,30,36,66
+JSS2B,NVE,TCH-2026-103,Olushola Esther,27,30,57
+JSS2B,NVE,TCH-2025-037,Babarinde Testimony,30,23,53
+JSS2B,NVE,TCH-2025-036,Asuluka Obioma,22,19,41
+JSS3A,NVE,TCH-2025-062,Alaka Faridat,40,58,98
+JSS3A,NVE,TCH-2025-063,Aramide Hikimot,40,30,70
+JSS3A,NVE,TCH-2025-064,Aremu Praise,40,57,97
+JSS3A,NVE,TCH-2025-059,Abey Phoebe,40,56,96
+JSS3A,NVE,TCH-2025-069,Boladale Esther,40,57,97
+JSS3A,NVE,TCH-2025-068,Biobaku Azraa,20,30,50
+JSS3A,NVE,TCH-2025-099,Fagbola Oladerin Emmanualla,40,40,80
+JSS3A,NVE,TCH-2026-110,Hassan Mariam,31,,
+JSS3A,NVE,TCH-2026-098,Muhammed Okiki,20,23,43
+JSS3A,NVE,TCH-2025-073,Mudashiru Abidat,31,39,70
+JSS3A,NVE,TCH-2025-078,Ogoyemi Josephine,31,35,66
+JSS3A,NVE,TCH-2025-077,Obaoye Dorcas,36,55,91
+JSS3A,NVE,TCH-2025-082,Oriabor Joy,40,52,92
+JSS3A,NVE,TCH-2025-084,Oyeboade Erioluwa,40,36,76
+JSS3A,NVE,TCH-2025-086,Oyetunji Adejoke,40,58,98
+JSS3A,NVE,TCH-2026-099,Oluwatoyin Pemisire,40,56,96
+JSS3A,NVE,TCH-2025-081,Opeyemi Rosheedat,25,22,47
+JSS3A,NVE,TCH-2026-097,Oyelakin Lateefat,31,20,51
+JSS3A,NVE,TCH-2025-088,Rafiu Rofiat,33,50,83
+JSS3A,NVE,TCH-2026-096,Adebayo Abdulrahmon,28,24,52
+JSS3A,NVE,TCH-2026-095,Aniebo Munachi,40,53,93
+JSS3A,NVE,TCH-2025-060,Adeniyi Mubarak,28,28,56
+JSS3A,NVE,TCH-2025-067,Bamiro David,40,34,74
+JSS3A,NVE,TCH-2025-072,Ida Wisdom,40,54,94
+JSS3A,NVE,TCH-2025-071,Falope Kikiope,40,48,88
+JSS3A,NVE,TCH-2025-074,Muh'awwal Alitorf,36,40,76
+JSS3A,NVE,TCH-2025-075,Musa Isaac,38,58,96
+JSS3A,NVE,TCH-2025-079,Olowu Jamal,37,23,60
+JSS3A,NVE,TCH-2025-083,Orukpe Daniel,36,56,92
+JSS3A,NVE,TCH-2025-087,Oyewole Daniel,40,57,97
+JSS3A,NVE,TCH-2025-080,Olubiyi Godwin,22,14,36
+JSS3A,NVE,TCH-2025-089,Raji Joshua,37,56,93
+JSS3A,NVE,TCH-2025-076,Neri Testimony,27,19,46
+JSS3A,NVE,TCH-2026-094,Babayemi David,40,36,76
+JSS3A,NVE,TCH-2025-085,Oyediji Israel,32,43,75
+JSS3A,NVE,TCH-2026-091,Adio Daniel Oluwadami,29,30,59
+JSS3B,NVE,TCH-2025-109,Ologunre Marvellous,40,58,98
+JSS3B,NVE,TCH-2025-107,Olaniyi Mary,40,54,94
+JSS3B,NVE,TCH-2026-090,Adedokun Oluwadarasimi,40,57,97
+JSS3B,NVE,TCH-2025-101,Idris Faridat,40,49,89
+JSS3B,NVE,TCH-2025-106,Ojochegbe Linda,40,56,96
+JSS3B,NVE,TCH-2025-111,Oseni Idayat,40,45,85
+JSS3B,NVE,TCH-2025-114,Suli Fridaus,40,50,90
+JSS3B,NVE,TCH-2025-097,Alexander Chinaza,40,50,90
+JSS3B,NVE,TCH-2026-092,Adio Daniel Araoluwa,27,18,45
+JSS3B,NVE,TCH-2025-102,Ikechukwu Miracle,20,38,58
+JSS3B,NVE,TCH-2025-113,Shofowora Nifemi,32,40,72
+JSS3B,NVE,TCH-2025-098,Balogun Muminat,40,44,84
+JSS3B,NVE,TCH-2025-095,Akinade Darasimi,32,30,62
+JSS3B,NVE,TCH-2025-092,Adeboyo Taiwo,32,21,53
+JSS3B,NVE,TCH-2025-091,Abolanle Nancy,20,35,55
+JSS3B,NVE,TCH-2025-096,Akinola Abdulhamid,30,43,73
+JSS3B,NVE,TCH-2025-093,Adeniran Isaac,22,15,37
+JSS3B,NVE,TCH-2026-111,Ilo David,40,50,90
+JSS3B,NVE,TCH-2026-093,Adewale Shedrack,40,57,97
+JSS3B,NVE,TCH-2025-103,Kamilu Saheed,33,18,51
+JSS3B,NVE,TCH-2026-059,Noragbon Beauty,40,58,98
+JSS3B,NVE,TCH-2026-100,Adedeji Christianah,40,50,90
+JSS3B,NVE,TCH-2025-094,Adesuyi Ademola,37,56,93
+JSS3B,NVE,TCH-2025-112,Sakiru John,34,36,70
+JSS1B,CRS,TCH-2026-033,Amos Owen,37,46,83
+JSS1B,CRS,TCH-2026-052,Olumide Sharon,36,39,75
+JSS1B,CRS,TCH-2026-043,Oyesiji Prosper,40,40,80
+JSS1B,CRS,TCH-2026-055,Oyebode Mercy,34,38,72
+JSS1B,CRS,TCH-2026-056,Shobowalw Faith,40,58,98
+JSS1B,CRS,TCH-2026-058,Toki Abigail,38,46,84
+JSS1B,CRS,TCH-2026-031,Awodiya David Oluwadamilola,38,41,79
+JSS1B,CRS,TCH-2026-053,Okebiyi Phoebe,40,58,98
+JSS1B,CRS,TCH-2026-087,Fakunle Eniola,38,59,97
+JSS1B,CRS,TCH-2026-032,Alexander Chibuzor,38,59,97
+JSS1B,CRS,TCH-2026-054,Obaoye Dasola,40,55,95
+JSS1B,CRS,TCH-2026-044,Bakare Bamidele,40,57,97
+JSS1B,CRS,TCH-2026-051,Law Egbueje Kendra,38,42,80
+JSS1B,CRS,TCH-2026-037,Ajayi Inioluwa,40,59,99
+JSS1B,CRS,TCH-2026-034,Elumezie Goodluck,37,37,74
+JSS1B,CRS,TCH-2026-039,Okezuoeze Kamsi,38,55,93
+JSS1B,CRS,TCH-2026-042,Olusola James,34,57,91
+JSS1B,CRS,TCH-2026-038,Oluwaseun Samuel,37,54,91
+JSS1B,CRS,TCH-2026-035,Idowu Samson,30,26,56
+SS2 Actuarial,History,TCH-2025-251,Adeyemo ikimat,28,21,49
+SS2 Actuarial,History,TCH-2025-259,Olukoja omowunmi,19,14,33
+SS2 Actuarial,History,TCH-2025-252,Ajayi fiyinfoluwa,26,51,77
+SS2 Actuarial,History,TCH-2025-261,Tijani Aishat,24,13,37
+SS2 Actuarial,History,TCH-2025-253,Bello opeyemi,27,27,54
+SS2 Actuarial,History,TCH-2026-082,Falola Omotayo,26,44,70
+SS2 Actuarial,History,TCH-2025-257,Ikujuni Oluwasikemi,28,50,78
+SS2 Actuarial,History,TCH-2026-084,Olayinka Keziah,30,52,82
+SS2 Actuarial,History,TCH-2025-239,Oche ojochegbe michael,26,24,50
+SS2 Actuarial,History,TCH-2025-248,Friday Destiny,26,45,71
+SS2 Actuarial,History,TCH-2026-083,Aduloju Fortune,28,28,56
+SS2 Actuarial,History,TCH-2025-260,Onojah Victoria,29,51,80
+SS2 Actuarial,History,TCH-2025-235,Arekwen clement,28,33,61
+SS2 Actuarial,History,TCH-2025-264,Nosiru halimat,25,34,59
+SS2 Actuarial,History,TCH-2025-237,Kehinde anjolaoluwa,23,26,49
+SS2 Actuarial,History,TCH-2025-188,Adeshina Fawaz,21,35,56
+SS2 Actuarial,History,TCH-2025-247,Aiwe Destiny,24,15,39
+SS2 Actuarial,History,TCH-2025-256,Idowu Amidat,27,25,52
+SS2 Actuarial,History,TCH-2025-234,Abdulmojeed Saheed,16,19,35
+SS2 Actuarial,History,TCH-2025-250,Mohammed fayade,20,23,43
+SS2 Actuarial,History,TCH-2025-262,Tujiki anuoluwapo,18,22,40
+SS2 Actuarial,History,TCH-2025-255,Fowowe Abigail,16,17,33
+SS2 Actuarial,History,TCH-2025-249,Akeju David,21,24,45
+SS2 Actuarial,History,TCH-2025-266,Akinyugha kehinde,30,39,69
+SS2 Actuarial,History,TCH-2025-258,Livinus chioma,27,31,58
+SS2 Actuarial,History,TCH-2025-241,Oni peter,17,25,42
+SS2 Actuarial,History,TCH-2025-254,Falope oluwajomiloju,26.5,38,64.5
+SS2 Actuarial,History,TCH-2025-240,Olajire anuoluwapo,23,13,36
+JSS1B,BT,TCH-2026-030,Abdulmojeed Aliamin,36,53,89
+JSS1B,BT,TCH-2026-037,Ajayi Inioluwa,35,59,94
+JSS1B,BT,TCH-2026-032,Alexander Chibuzor,36,57,93
+JSS1B,BT,TCH-2026-033,Amos Owen,35,54,89
+JSS1B,BT,TCH-2026-034,Elumezie Goodluck,33,51,84
+JSS1B,BT,TCH-2026-035,Idowu Samson,30,40,70
+JSS1B,BT,TCH-2026-036,Lateef Malik,39,52,91
+JSS1B,BT,TCH-2026-040,Olowu Faruq,39,38,77
+JSS1B,BT,TCH-2026-038,Oluwaseun Samuel,31,53,84
+JSS1B,BT,TCH-2026-042,Olusola James,40,59,99
+JSS1B,BT,TCH-2026-039,Okezuoeze Kamsi,35,60,95
+JSS1B,BT,TCH-2026-043,Oyesiji Prosper,24,47,71
+JSS1B,BT,TCH-2026-041,Yusuf Abdulwahab,35,51,86
+JSS1B,BT,TCH-2026-031,Awodiya David Oluwadamilola,35,42,77
+JSS1B,BT,TCH-2026-044,Bakare Bamidele,40,58,98
+JSS1B,BT,TCH-2026-047,Abdulganiu Misturah,40,59,99
+JSS1B,BT,TCH-2026-046,Ajibola Aishat,25,56,81
+JSS1B,BT,TCH-2026-045,Abdulakeem Aishat,40,60,100
+JSS1B,BT,TCH-2026-049,Hassan Jazeelat,30,38,68
+JSS1B,BT,TCH-2026-050,Jimoh Abidat,40,59,99
+JSS1B,BT,TCH-2026-051,Law Egbueje Kendra,24,39,63
+JSS1B,BT,TCH-2026-054,Obaoye Dasola,27,54,81
+JSS1B,BT,TCH-2026-053,Okebiyi Phoebe,39,43,82
+JSS1B,BT,TCH-2026-052,Olumide Sharon,39,54,93
+JSS1B,BT,TCH-2026-055,Oyebode Mercy,33,51,84
+JSS1B,BT,TCH-2026-056,Shobowalw Faith,40,52,92
+JSS1B,BT,TCH-2026-057,Sanni Arafat,30,55,85
+JSS1B,BT,TCH-2026-058,Toki Abigail,30,57,87
+JSS1B,BT,TCH-2026-087,Fakunle Eniola,27,60,87
+JSS2A,BT,TCH-2025-025,Otuole Innocent,32,32,64
+JSS2A,BT,TCH-2025-007,Adeyemo Olamide,39,57,96
+JSS2A,BT,TCH-2025-017,Mohammed Abdul-salam,37,42,79
+JSS2A,BT,TCH-2025-020,Oduwaye Abdul-salam,35,44,79
+JSS2A,BT,TCH-2025-029,Yusuf Al-meen,31,45,76
+JSS2A,BT,TCH-2025-002,Abraham Nanmwa,30,33,63
+JSS2A,BT,TCH-2026-107,Monday Victory,38,48,86
+JSS2A,BT,TCH-2026-105,Olayinka Caleb,39,50,89
+JSS2A,BT,TCH-2025-015,Jackson Grace,40,57,97
+JSS2A,BT,TCH-2025-016,Jimoh Sodiq,33,11,44
+JSS2A,BT,TCH-2025-008,Adiukwu Chimuanya,36,57,93
+JSS2A,BT,TCH-2025-021,Ogunlana Aishat,39,55,94
+JSS2A,BT,TCH-2025-027,Rafiu Aishat,33,26,59
+JSS2A,BT,TCH-2025-014,Idowu Taiwo,37,20,57
+JSS2A,BT,TCH-2025-028,Soyode Emmanuel,34,45,79
+JSS2A,BT,TCH-2025-023,Olukoga Akorede,38,53,91
+JSS2A,BT,TCH-2025-024,Oni Grace Oluwadarasimi,40,54,94
+JSS2A,BT,TCH-2025-005,Ademola Daniel,40,55,95
+JSS2A,BT,TCH-2025-012,Enabulele Newton,40,51,91
+JSS2A,BT,TCH-2025-004,Adegboye Adam,18,19,37
+JSS2A,BT,TCH-2025-006,Adeoye Ikimot,39,56,95
+JSS2A,BT,TCH-2026-108,Ndubuisi Favour,32,39,71
+JSS2A,BT,TCH-2025-019,Obaoye Adeola Ruth,34,48,82
+JSS2A,BT,TCH-2025-009,Ayegba Anthony,39,55,94
+JSS2A,BT,TCH-2026-109,Ogunleye Joshua,23,43,66
+JSS2A,BT,TCH-2025-003,Adebanjo Anjola,37,45,82
+JSS2A,BT,TCH-2025-026,Peter John,40,12,52
+JSS2A,BT,TCH-2026-106,Oloyede Oluwatomisin,40,57,97
+JSS2A,BT,TCH-2025-001,Abraham Comfort Princess,39,55,94
+JSS2A,BT,TCH-2026-060,Fakunmoju Enoch,33,49,82
+JSS2A,BT,TCH-2025-013,Hamzat Alaba,39,55,94
+JSS2A,BT,TCH-2025-011,Ehigie Jeffrey,22,36,58
+JSS2A,BT,TCH-2025-022,Okwuabudike Michael,32,27,59
+JSS2B,BT,TCH-2025-030,Adeniyi Nifemi,36,42,78
+JSS2B,BT,TCH-2025-041,Ikujuni Samuel,32,33,65
+JSS2B,BT,TCH-2025-057,Ubi Richard Victoria,39,34,73
+JSS2B,BT,TCH-2026-102,Oyeniran Rokibat,32,46,78
+JSS2B,BT,TCH-2025-055,Shokoya Imole,39,53,92
+JSS2B,BT,TCH-2025-033,Agbo Wonderful,40,56,96
+JSS2B,BT,TCH-2025-046,Makinde Tofunmi,31,33,64
+JSS2B,BT,TCH-2025-043,Ishola Suliat,36,60,96
+JSS2B,BT,TCH-2025-040,Idowu Kehinde,30,30,60
+JSS2B,BT,TCH-2026-103,Olushola Esther,24,24,48
+JSS2B,BT,TCH-2025-045,Jonathan Frednard,16,25,41
+JSS2B,BT,TCH-2025-050,Onibodo Quadri,14,26,40
+JSS2B,BT,TCH-2025-053,Safiriyu Simisola,31,49,80
+JSS2B,BT,TCH-2025-058,Yusuff Salamat Semilore,26,18,44
+JSS2B,BT,TCH-2025-031,Adeniyi Basit,21,19,40
+JSS2B,BT,TCH-2025-037,Babarinde Testimony,35,26,61
+JSS2B,BT,TCH-2026-104,Busari Yusuf,37,58,95
+JSS2B,BT,TCH-2025-034,Akeju Emmanuel,32,41,73
+JSS2B,BT,TCH-2025-035,Akindutire Michael,40,49,89
+JSS2B,BT,TCH-2025-054,Sandy Enoch,40,38,78
+JSS2B,BT,TCH-2025-044,Jewoola Olamide,40,49,89
+JSS2B,BT,TCH-2025-038,Dada Ayodeji,22,28,50
+JSS2B,BT,TCH-2025-051,Owoade Praise,39,49,88
+JSS2B,BT,TCH-2025-048,Okezueze Ifechukwu,38,51,89
+JSS2B,BT,TCH-2025-039,Dickson Samson,29,39,68
+JSS2B,BT,TCH-2025-049,Oni Fikayo,32,37,69
+JSS2B,BT,TCH-2025-032,Adeyemi Modesire,39,48,87
+JSS2B,BT,TCH-2025-047,Odulate Boluwatife,36,59,95
+JSS2B,BT,TCH-2025-042,Irinyemi Halleluyah,40,55,95
+JSS2B,BT,TCH-2025-036,Asuluka Obioma,20,13,33
+JSS3A,BT,TCH-2026-098,Muhammed Okiki,14,6,20
+JSS3A,BT,TCH-2025-060,Adeniyi Mubarak,28,15,43
+JSS3A,BT,TCH-2026-095,Aniebo Munachi,26,52,78
+JSS3A,BT,TCH-2026-091,Adio Daniel Oluwadami,14,22,36
+JSS3A,BT,TCH-2026-094,Babayemi David,23,42,65
+JSS3A,BT,TCH-2025-078,Ogoyemi Josephine,27,36,63
+JSS3A,BT,TCH-2025-075,Musa Isaac,36,52,88
+JSS3A,BT,TCH-2025-059,Abey Phoebe,31,53,84
+JSS3A,BT,TCH-2025-076,Neri Testimony,19,20,39
+JSS3A,BT,TCH-2025-085,Oyediji Israel,24,34,58
+JSS3A,BT,TCH-2026-110,Hassan Mariam,23,,
+JSS3A,BT,TCH-2025-079,Olowu Jamal,19,49,68
+JSS3A,BT,TCH-2025-086,Oyetunji Adejoke,40,57,97
+JSS3A,BT,TCH-2025-099,Fagbola Oladerin Emmanualla,24,44,68
+JSS3A,BT,TCH-2025-087,Oyewole Daniel,34,59,93
+JSS3A,BT,TCH-2025-077,Obaoye Dorcas,27,38,65
+JSS3A,BT,TCH-2025-069,Boladale Esther,37,58,95
+JSS3A,BT,TCH-2025-071,Falope Kikiope,31,53,84
+JSS3A,BT,TCH-2025-080,Olubiyi Godwin,14,22,36
+JSS3A,BT,TCH-2025-082,Oriabor Joy,28,40,68
+JSS3A,BT,TCH-2025-083,Orukpe Daniel,28,36,64
+JSS3A,BT,TCH-2025-074,Muh'awwal Alitorf,28,33,61
+JSS3A,BT,TCH-2025-072,Ida Wisdom,28,45,73
+JSS3A,BT,TCH-2025-073,Mudashiru Abidat,40,37,77
+JSS3A,BT,TCH-2025-081,Opeyemi Rosheedat,15,11,26
+JSS3A,BT,TCH-2025-089,Raji Joshua,38,50,88
+JSS3A,BT,TCH-2026-096,Adebayo Abdulrahmon,19,54,73
+JSS3A,BT,TCH-2025-063,Aramide Hikimot,23,20,43
+JSS3A,BT,TCH-2025-084,Oyeboade Erioluwa,24,45,69
+JSS3A,BT,TCH-2025-088,Rafiu Rofiat,30,29,59
+JSS3A,BT,TCH-2026-099,Oluwatoyin Pemisire,30,56,86
+JSS3A,BT,TCH-2025-064,Aremu Praise,36,59,95
+JSS3A,BT,TCH-2026-097,Oyelakin Lateefat,20,26,46
+JSS3A,BT,TCH-2025-068,Biobaku Azraa,29,24,53
+JSS3A,BT,TCH-2025-062,Alaka Faridat,40,59,99
+JSS3A,BT,TCH-2025-067,Bamiro David,40,47,87
+JSS3B,BT,TCH-2025-096,Akinola Abdulhamid,33,36,69
+JSS3B,BT,TCH-2025-098,Balogun Muminat,35,57,92
+JSS3B,BT,TCH-2025-103,Kamilu Saheed,29,9,38
+JSS3B,BT,TCH-2025-093,Adeniran Isaac,17,7,24
+JSS3B,BT,TCH-2025-095,Akinade Darasimi,17,18,35
+JSS3B,BT,TCH-2025-112,Sakiru John,28,36,64
+JSS3B,BT,TCH-2025-111,Oseni Idayat,32,36,68
+JSS3B,BT,TCH-2025-091,Abolanle Nancy,17,15,32
+JSS3B,BT,TCH-2025-107,Olaniyi Mary,36,50,86
+JSS3B,BT,TCH-2026-090,Adedokun Oluwadarasimi,39,57,96
+JSS3B,BT,TCH-2025-097,Alexander Chinaza,39,51,90
+JSS3B,BT,TCH-2025-102,Ikechukwu Miracle,29,25,54
+JSS3B,BT,TCH-2025-113,Shofowora Nifemi,19,19,38
+JSS3B,BT,TCH-2026-092,Adio Daniel Araoluwa,19,16,35
+JSS3B,BT,TCH-2025-114,Suli Fridaus,35,54,89
+JSS3B,BT,TCH-2025-092,Adeboyo Taiwo,20,32,52
+JSS3B,BT,TCH-2025-101,Idris Faridat,29,57,86
+JSS3B,BT,TCH-2025-106,Ojochegbe Linda,40,39,79
+JSS3B,BT,TCH-2026-100,Adedeji Christianah,40,50,90
+JSS3B,BT,TCH-2025-109,Ologunre Marvellous,40,59,99
+JSS3B,BT,TCH-2026-059,Noragbon Beauty,40,52,92
+JSS3B,BT,TCH-2026-111,Ilo David,30,49,79
+JSS3B,BT,TCH-2026-093,Adewale Shedrack,34,54,88
+JSS3B,BT,TCH-2025-094,Adesuyi Ademola,35,36,71
