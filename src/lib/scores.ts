@@ -1,4 +1,4 @@
-import { subjects, classes, classSubjects, scores, students, terms, currentTerm } from './teacherData';
+import { subjects, classes, classSubjects, scores, students, terms, currentTerm, isTaught } from './teacherData';
 import { recordScoreChanges, type SaveStatus, type ScoreChange } from './localState';
 import type { Student } from './roster';
 
@@ -113,7 +113,7 @@ export interface Broadsheet {
  * Only subjects the class actually studies are included. Never writes.
  */
 export function buildBroadsheet(classId: string, subjectIds: string[], termId: string): Broadsheet {
-	const studied = new Set(classSubjects.filter((cs) => cs.class_id === classId).map((cs) => cs.subject_id));
+	const studied = new Set(classSubjects.filter((cs) => cs.class_id === classId && isTaught(classId, cs.subject_id)).map((cs) => cs.subject_id));
 	const cols = subjects.filter((s) => subjectIds.includes(s.id) && studied.has(s.id)).sort((a, b) => a.name.localeCompare(b.name));
 
 	const byKey = new Map<string, { ca: number | null; exam: number | null }>();
@@ -199,7 +199,7 @@ export function termStatus(termId: string): ClassStatus[] {
 		.sort((a, b) => a.sort_order - b.sort_order)
 		.map((c) => {
 			const roster = students.filter((s) => s.class_id === c.id && s.active);
-			const studied = new Set(classSubjects.filter((cs) => cs.class_id === c.id).map((cs) => cs.subject_id));
+			const studied = new Set(classSubjects.filter((cs) => cs.class_id === c.id && isTaught(c.id, cs.subject_id)).map((cs) => cs.subject_id));
 			const list = subjects
 				.filter((s) => studied.has(s.id))
 				.map((subject) => {

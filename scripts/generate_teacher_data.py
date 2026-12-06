@@ -85,9 +85,9 @@ class_subjects = [
 # Taught this session but missing from 001 (seen on the 2026/2027 first-term CA sheets).
 EXTRA_CLASS_SUBJECTS = [[c, 'nve'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B')] + [[c, 'dt'] for c in ('JSS3A', 'JSS3B')]
 class_subjects += [x for x in EXTRA_CLASS_SUBJECTS if x not in class_subjects]
-# Not in the junior curriculum any more (confirmed 6 Dec 2026): seed 001 still lists them.
-NOT_TAUGHT = {('JSS', 'agriculture'), ('JSS', 'basic-science')}
-class_subjects = [x for x in class_subjects if (x[0][:3], x[1]) not in NOT_TAUGHT]
+# Not in the junior curriculum any more (confirmed 6 Dec 2026). Score entry keeps every subject in the
+# seed; only the read-only and analytics sides (broadsheet, status, charts, register) leave these out.
+NOT_TAUGHT = [['JSS', 'agriculture'], ['JSS', 'basic-science']]
 
 # --- students ----------------------------------------------------------
 students = [list(t) for t in re.findall(
@@ -249,6 +249,11 @@ export const subjects: SubjectRecord[] = {j(subjects)};
 export const classSubjects: ClassSubjectRecord[] = ({j(class_subjects)} as [string, string][]).map(
 	([class_id, subject_id]) => ({{ class_id, subject_id }})
 );
+
+/** Subjects no longer taught at a stage (class id prefix). Read-only and analytics views leave them out; score entry does not. */
+export const notTaught: [string, string][] = {j(NOT_TAUGHT)} as [string, string][];
+export const isTaught = (classId: string, subjectId: string): boolean =>
+	!notTaught.some(([stage, sid]) => classId.startsWith(stage) && sid === subjectId);
 
 export const students: Student[] = ({j(students)} as [string, string, string][]).map(
 	([id, full_name, class_id]) => ({{

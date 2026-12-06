@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import Crest from '$lib/components/Crest.svelte';
 	import { buildBroadsheet, listTerms, type Broadsheet } from '$lib/scores';
-	import { currentTerm, classes, classSubjects, students } from '$lib/teacherData';
+	import { currentTerm, classes, classSubjects, students, isTaught } from '$lib/teacherData';
 	import { officeRev, officeSync } from '$lib/localState';
 
 	// Read-only by design: this page only ever reads. Editing happens in
@@ -25,7 +25,7 @@
 			.map((c) => ({
 				classId: c.id,
 				label: c.label,
-				subjectIds: classSubjects.filter((cs) => cs.class_id === c.id).map((cs) => cs.subject_id)
+				subjectIds: classSubjects.filter((cs) => cs.class_id === c.id && isTaught(c.id, cs.subject_id)).map((cs) => cs.subject_id)
 			}));
 	});
 

@@ -11,7 +11,9 @@ td=(T/'src/lib/teacherData.ts').read_text()
 arr=lambda name: json.loads(re.search(rf'export const {name}\b[^=]*= \(?(\[.*?\])(?:\)| as |;)',td,re.S).group(1))
 classes=sorted(arr('classes'),key=lambda c:c['sort_order']); subjects={s['id']:s['name'] for s in arr('subjects')}; subjects['cit-heritage']='Civic'; subjects['bt']='Basic Tech'
 cs=defaultdict(set)
-for c,s in arr('classSubjects'): cs[c].add(s)
+NT=json.loads(re.search(r'export const notTaught\b[^=]*= (\[.*?\]) as',td,re.S).group(1))
+for c,s in arr('classSubjects'):
+    if not any(c.startswith(a) and s==b for a,b in NT): cs[c].add(s)
 roster=json.loads((T/'scripts/roster/students.json').read_text())['students']
 members=defaultdict(list)
 for s in roster:
@@ -111,18 +113,29 @@ for g,ds in groups.items():
 lines.append(('total','Whole school',data))
 H=1.55+0.36*len(lines)+0.5
 fig=plt.figure(figsize=(14,H),dpi=170)
-brand(fig,'Results status at a glance',f'Each count is subjects out of the subjects on that class’s timetable · {len(data)} classes · {pupils} students on roll · {n} class-subject sheets in all')
+brand(fig,'Results status at a glance',f'Class-arm rows count the subjects that arm takes · department and school rows count each subject once, across all its arms · {len(data)} class arms · {pupils} students on roll')
 ax=fig.add_axes([0.03,0.04,0.95,1-1.25/H-0.04]); ax.axis('off'); ax.set_xlim(0,100); ax.set_ylim(len(lines)+1,0)
 COL=[('Department / class · arm',0,'left'),('Students',22,'right'),('Subjects',29,'right'),('Complete',37,'right'),('Exams partly in',46.5,'right'),('CA only',53,'right'),('Not in yet',60.5,'right')]
 for t,x,ha in COL: ax.text(x,0.5,t,fontsize=9,color=MUTED,ha=ha,va='center',fontweight='bold')
-ax.text(63,0.5,'Share of sheets',fontsize=9,color=MUTED,va='center',fontweight='bold')
+ax.text(63,0.5,'Share of subjects',fontsize=9,color=MUTED,va='center',fontweight='bold')
 ax.text(82,0.5,'Complete / partly in',fontsize=9,color=MUTED,va='center',fontweight='bold')
 ax.plot([0,100],[1,1],color='#cfc5b4',lw=0.8)
 for i,(kind,label,ds) in enumerate(lines,start=1):
     y=i+0.5
     if kind=='head':
         ax.text(0,y,label.upper(),fontsize=9.5,color='#3a1a5c',fontweight='bold',va='center'); continue
-    subs=[s for d in ds for s in d['subs']]; N=len(subs); c={k:sum(1 for s in subs if s['state']==k) for k in ST}
+    if kind=='row': subs=ds[0]['subs']
+    else:  # one entry per subject: complete only when complete in every arm that takes it
+        agg={}
+        for d in ds:
+            for x in d['subs']: agg.setdefault(x['id'],[]).append(x['state'])
+        def one(sts):
+            if all(t=='complete' for t in sts): return 'complete'
+            if any(t in('complete','partial') for t in sts): return 'partial'
+            if any(t=='ca' for t in sts): return 'ca'
+            return 'none'
+        subs=[dict(id=k,name=subjects[k],state=one(v)) for k,v in agg.items()]
+    N=len(subs); c={k:sum(1 for s in subs if s['state']==k) for k in ST}
     bold='bold' if kind in('sub','total') else 'normal'
     if kind in('sub','total'): ax.add_patch(plt.Rectangle((0,i+0.06),100,0.88,fc='#f1ebdf' if kind=='sub' else '#e9e0f3',ec='none'))
     ax.text(1.2 if kind=='row' else 0,y,label,fontsize=9.5,color=INK,va='center',fontweight=bold)

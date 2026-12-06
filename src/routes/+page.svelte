@@ -20,6 +20,8 @@
 	let setup = $state(false); // true while the teacher is choosing subjects/classes
 	let profile = $state<TeacherProfile | null>(null);
 	let assignments = $state<Assignment[]>([]);
+	const mySubjects = $derived(new Set(assignments.map((a) => a.subject_id)).size);
+	const myArms = $derived(new Set(assignments.map((a) => a.class_id)).size);
 	let progressByAssignment = $state<Map<string, SheetProgress>>(new Map());
 	let termLabel = $state('');
 
@@ -178,8 +180,8 @@
 		<section class="welcome-section">
 			<h1>Welcome back{profile?.name ? `, ${profile.name}` : ''}</h1>
 			<p>
-				{assignments.length} subject-class assignment{assignments.length === 1 ? '' : 's'}{(profile?.classTeacherIds.length ?? 0) > 0
-					? ' · Class teacher'
+				{mySubjects} subject{mySubjects === 1 ? '' : 's'} · {myArms} class arm{myArms === 1 ? '' : 's'}{(profile?.classTeacherIds.length ?? 0) > 0
+					? ` · Class teacher of ${profile?.classTeacherIds.join(', ')}`
 					: ''}.
 			</p>
 		</section>
@@ -196,7 +198,7 @@
 				<span class="mode-card-icon">📝</span>
 				<span class="mode-card-title">Score Entry</span>
 				<span class="mode-card-desc"
-					>Open a subject-class broadsheet. CA + Exam auto-totals, live row/column highlight.</span
+					>Pick a subject and a class arm. CA + Exam auto-totals, live row/column highlight.</span
 				>
 			</a>
 			<a class="mode-card" href="/broadsheet">
