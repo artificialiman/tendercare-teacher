@@ -135,3 +135,107 @@ doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
        + '</main></body></html>')
 (OUT / 'performance_2026-2027_T1.html').write_text(doc)
 print('performance:', len(subs_seen), 'subjects with results;', sum(len(v) for v in RES.values()), 'results')
+
+# ---- PNG versions (for the status page and for sharing) ----
+import matplotlib; matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+from PIL import Image
+SURF = '#fbf8f2'; INK = '#2a2233'; MUTED = '#7a7084'; PURPLE = '#3a1a5c'; GREEN = '#1e7a46'; GOLD = '#d9a400'
+plt.rcParams.update({'font.family': 'Inter', 'font.size': 10})
+STAMP = f'Tender Care Comprehensive College · 2026/2027 First Term · results entered up to {datetime.date.today():%-d %b %Y} · a result is CA + exam out of 100'
+MEDAL = {1: GOLD, 2: '#9aa3ad', 3: '#b9824c'}
+
+def cards_png(fname, title, sub, cards, ncols=3, lines_max=5):
+    """cards: [(heading, note, [(rank, name, detail, value)])]"""
+    rows = -(-len(cards) // ncols)
+    ch = 0.62 + 0.31 * lines_max + 0.35
+    W = 4.3 * ncols + 0.4; H = 1.45 + rows * (ch + 0.22) + 0.35
+    fig = plt.figure(figsize=(W, H), dpi=170); fig.patch.set_facecolor(SURF)
+    fig.text(0.3 / W, 1 - 0.25 / H, title, fontsize=17, fontweight='bold', color=PURPLE, va='top')
+    fig.text(0.3 / W, 1 - 0.62 / H, sub, fontsize=9.5, color=MUTED, va='top')
+    fig.text(0.3 / W, 0.12 / H, STAMP, fontsize=7.5, color=MUTED)
+    ax = fig.add_axes([0, 0, 1, 1]); ax.axis('off'); ax.set_xlim(0, W); ax.set_ylim(H, 0)
+    for k, (head, note, items) in enumerate(cards):
+        r, c = divmod(k, ncols); x = 0.25 + c * 4.3; y = 1.15 + r * (ch + 0.22)
+        ax.add_patch(FancyBboxPatch((x, y), 4.1, ch, boxstyle='round,pad=0,rounding_size=0.08', fc='#ffffff', ec='#e3d9c4', lw=0.8))
+        ax.text(x + 0.15, y + 0.28, head, fontsize=11, fontweight='bold', color=PURPLE, va='center')
+        ax.text(x + 0.15, y + 0.55, note, fontsize=7.3, color=MUTED, va='center')
+        if not items:
+            ax.text(x + 0.15, y + 0.95, 'Not enough complete results yet', fontsize=8.5, color=MUTED, va='center'); continue
+        for i, (rk, nm, det, val) in enumerate(items[:lines_max]):
+            yy = y + 0.92 + i * 0.31
+            ax.add_patch(plt.Circle((x + 0.27, yy), 0.11, fc=MEDAL.get(rk, '#ddd5c6'), ec='none'))
+            ax.text(x + 0.27, yy, str(rk), fontsize=7.5, ha='center', va='center', color='#fff' if rk in MEDAL else INK, fontweight='bold')
+            nm_s = nm if len(nm) <= (28 if not det else 24) else nm[:(27 if not det else 23)] + '…'
+            ax.text(x + 0.48, yy, nm_s, fontsize=8.8, color=INK, va='center')
+            if det: ax.text(x + 3.42, yy, det, fontsize=7, color=MUTED, va='center', ha='right')
+            ax.text(x + 3.95, yy, val, fontsize=9, color=GREEN, va='center', ha='right', fontweight='bold')
+    fig.savefig(OUT / 'analytics' / fname, facecolor=SURF); plt.close(fig)
+    im = Image.open(OUT / 'analytics' / fname).convert('RGB')
+    im = im.resize((im.width * 6 // 10, im.height * 6 // 10), Image.LANCZOS)
+    im.quantize(colors=64, method=Image.Quantize.MEDIANCUT).save(T / 'static/office/status' / fname, optimize=True)
+
+short = lambda subs: 'over ' + (', '.join(SUBJ[s] for s in subs) if subs else '—')
+pngs = []
+for title, groups in GROUPS:
+    top = 3 if title == 'Class arm' else 5
+    cards = []
+    for g, sids in groups:
+        common, ranked = ranking(sids, top)
+        cards.append((g, short(common) if common else 'no subject has results for most of this group yet',
+                      [(rk, name(s), '' if title == 'Class arm' else roster[s]['class_id'], f'{v:.1f}') for rk, s, v in ranked]))
+    fn = {'Class arm': '5_best_per_arm.png', 'Class': '6_best_per_class.png', 'Department': '7_best_per_department.png'}[title]
+    cards_png(fn, f'Best students per {title.lower()}',
+              f'Top {top} · average over the subjects at least 80% of the {title.lower()} have results in · a student needs every one of them to be ranked',
+              cards, ncols=3 if title != 'Department' else 3, lines_max=top + 1)
+    pngs.append(fn)
+# per subject, per class
+cards = []
+for l in dict.fromkeys(level(a) for a in ARMS):
+    arms = [a for a in ARMS if level(a) == l]
+    for sj in subs_seen:
+        got = sorted(((RES[s][sj], s) for a in arms for s in members[a] if sj in RES[s]), key=lambda x: -x[0])
+        if not got: continue
+        out, rank = [], 0
+        for i, (v, s) in enumerate(got):
+            if i == 0 or v != got[i - 1][0]: rank = i + 1
+            if rank > 3: break
+            out.append((rank, name(s), roster[s]['class_id'], str(v)))
+        allv = [v for v, _ in got]
+        cards.append((f'{l} · {SUBJ[sj]}', f'{len(got)} students · class average {sum(allv)/len(allv):.1f}', out))
+cards_png('8_best_per_subject.png', 'Best students per subject', 'Top 3 in each subject for each class, across its arms (ties included) · result out of 100', cards, ncols=4, lines_max=5)
+pngs.append('8_best_per_subject.png')
+print('performance pngs:', pngs)
+
+# subject summary table
+trs=[]
+for d in dict.fromkeys(dept(a) for a in ARMS):
+    arms=[a for a in ARMS if dept(a)==d]
+    for sj in subs_seen:
+        got=[(RES[s][sj],s) for a in arms for s in members[a] if sj in RES[s]]
+        if not got: continue
+        v=[x for x,_ in got]; hi=max(got)
+        trs.append((d,SUBJ[sj],f'{sum(v)/len(v):.1f}',str(len(v)),str(max(v)),str(min(v)),f'{name(hi[1])} ({roster[hi[1]]["class_id"]})'))
+COLS=[('Department',0.25,'left'),('Subject',2.55,'left'),('Average',5.0,'right'),('Students',6.2,'right'),('Highest',7.35,'right'),('Lowest',8.45,'right'),('Top scorer',8.9,'left')]
+W=13.2; H=1.55+0.36*(len(trs)+1)+0.4
+fig=plt.figure(figsize=(W,H),dpi=170); fig.patch.set_facecolor(SURF)
+fig.text(0.3/W,1-0.25/H,'Average result per subject',fontsize=17,fontweight='bold',color=PURPLE,va='top')
+fig.text(0.3/W,1-0.62/H,'Each department, over every student with CA and exam in · result out of 100',fontsize=9.5,color=MUTED,va='top')
+fig.text(0.3/W,0.12/H,STAMP,fontsize=7.5,color=MUTED)
+ax=fig.add_axes([0,0,1,1]); ax.axis('off'); ax.set_xlim(0,W); ax.set_ylim(H,0)
+y0=1.25
+for t,x,ha in COLS: ax.text(x,y0,t,fontsize=9,color=MUTED,fontweight='bold',ha=ha,va='center')
+ax.plot([0.25,W-0.25],[y0+0.2,y0+0.2],color='#cfc5b4',lw=0.8)
+prev=None
+for i,r in enumerate(trs):
+    y=y0+0.38*(i+1)+0.05
+    if i%2==0: ax.add_patch(plt.Rectangle((0.2,y-0.18),W-0.4,0.36,fc='#f3ecdf',ec='none'))
+    for (t,x,ha),val in zip(COLS,r):
+        if t=='Department' and val==prev: val=''
+        ax.text(x,y,val,fontsize=9.3,ha=ha,va='center',color=GREEN if t=='Average' else INK,fontweight='bold' if t in('Subject','Average') else 'normal')
+    prev=r[0]
+fig.savefig(OUT/'analytics'/'4_subject_summary.png',facecolor=SURF); plt.close(fig)
+im=Image.open(OUT/'analytics'/'4_subject_summary.png').convert('RGB'); im=im.resize((im.width*6//10,im.height*6//10),Image.LANCZOS)
+im.quantize(colors=64,method=Image.Quantize.MEDIANCUT).save(T/'static/office/status'/'4_subject_summary.png',optimize=True)
+print('summary rows',len(trs))

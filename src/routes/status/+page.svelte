@@ -16,7 +16,12 @@
 		{ src: '/office/status/0_at_a_glance.png', alt: 'Results status at a glance' },
 		{ src: '/office/status/1_completion_by_class.png', alt: 'How far each class arm has got' },
 		{ src: '/office/status/2_status_matrix.png', alt: 'Which subjects are in, class arm by class arm' },
-		{ src: '/office/status/3_subject_averages.png', alt: 'Average result per subject' }
+		{ src: '/office/status/3_subject_averages.png', alt: 'Average result per subject' },
+		{ src: '/office/status/4_subject_summary.png', alt: 'Average, highest and lowest result per subject' },
+		{ src: '/office/status/5_best_per_arm.png', alt: 'Best students per class arm' },
+		{ src: '/office/status/6_best_per_class.png', alt: 'Best students per class' },
+		{ src: '/office/status/7_best_per_department.png', alt: 'Best students per department' },
+		{ src: '/office/status/8_best_per_subject.png', alt: 'Best students per subject' }
 	];
 	const WORD: Record<SubjectState, string> = {
 		complete: 'Complete',
