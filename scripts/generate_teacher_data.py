@@ -85,6 +85,9 @@ class_subjects = [
 # Taught this session but missing from 001 (seen on the 2026/2027 first-term CA sheets).
 EXTRA_CLASS_SUBJECTS = [[c, 'nve'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B')] + [[c, 'dt'] for c in ('JSS3A', 'JSS3B')]
 class_subjects += [x for x in EXTRA_CLASS_SUBJECTS if x not in class_subjects]
+# Not in the junior curriculum any more (confirmed 6 Dec 2026): seed 001 still lists them.
+NOT_TAUGHT = {('JSS', 'agriculture'), ('JSS', 'basic-science')}
+class_subjects = [x for x in class_subjects if (x[0][:3], x[1]) not in NOT_TAUGHT]
 
 # --- students ----------------------------------------------------------
 students = [list(t) for t in re.findall(
