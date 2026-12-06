@@ -43,56 +43,87 @@ def brand(fig,title,sub):
     fig.text(0.04,1-0.25/H,title,fontsize=17,fontweight='bold',color='#3a1a5c',va='top')
     fig.text(0.04,1-0.58/H,sub,fontsize=10,color=MUTED,va='top')
     fig.text(0.04,0.015,'Tender Care Comprehensive College · 2026/2027 First Term · from the record sheets entered up to '+__import__('datetime').date.today().strftime('%-d %b %Y').replace(' ',' ',1),fontsize=8,color=MUTED)
-# 1 overview: stacked bars per class
-fig,ax=plt.subplots(figsize=(11,6.4),dpi=170); brand(fig,'Results completion by class','Subjects in each class by how much of the term’s result is in the system')
-fig.subplots_adjust(left=0.13,right=0.97,top=0.80,bottom=0.12); ax.set_facecolor(SURF)
-labels=[d['label'] for d in data][::-1]; left=[0]*len(labels)
+# shared: departments, full class names, subjects in a fixed reading order
+FULLNAME={'Sci':'Science','Act':'Actuarial'}
+fullname=lambda l:' '.join(FULLNAME.get(w,w) for w in l.split())
+DEPTS=[('Junior school',[d for d in data if d['id'].startswith('JSS')]),
+       ('Senior school · Science',[d for d in data if d['id'].endswith('Science')]),
+       ('Senior school · Actuarial',[d for d in data if d['id'].endswith('Actuarial')])]
+FIRST=['english','mathematics']
+def order(ids,ds):
+    takers=lambda x:sum(1 for d in ds if any(t['id']==x for t in d['subs']))
+    return sorted(ids,key=lambda x:(x not in FIRST, FIRST.index(x) if x in FIRST else 0, -takers(x), subjects[x]))
+wrap=lambda t:t.replace(' & ','\n& ').replace(' ','\n') if len(t)>9 else t
+def panels(fname,title,sub,cell,legend,only=None):
+    """One panel per department; only that department's subjects; full class names; words in the cells."""
+    blocks=[]
+    for g,ds in DEPTS:
+        ids={t['id'] for d in ds for t in d['subs'] if only is None or only(d,t)}
+        if ids: blocks.append((g,ds,order(ids,ds)))
+    ncol=max(len(c) for _,_,c in blocks)
+    hr=[len(ds)+1.9 for _,ds,_ in blocks]
+    W=max(10.5,2.3+0.78*ncol); H=1.7+0.42*sum(hr)
+    fig=plt.figure(figsize=(W,H),dpi=170); brand(fig,title,sub)
+    gs=fig.add_gridspec(len(blocks),1,height_ratios=hr,left=1.9/W,right=1-0.15/W,top=1-1.35/H,bottom=0.45/H,hspace=0.05)
+    for k,(g,ds,cols) in enumerate(blocks):
+        ax=fig.add_subplot(gs[k]); ax.set_facecolor(SURF); ax.axis('off')
+        ax.set_xlim(-2.4,max(ncol,(W-2.3)/0.78)); ax.set_ylim(len(ds)+0.05,-1.9)
+        ax.text(-2.4,-1.55,g.upper(),fontsize=10,fontweight='bold',color='#3a1a5c',va='center')
+        for j,sid in enumerate(cols): ax.text(j+0.5,-0.12,wrap(subjects[sid]),ha='center',va='bottom',fontsize=7.6,color=INK,linespacing=1.05)
+        for i,d in enumerate(ds):
+            ax.text(-0.12,i+0.5,f"{fullname(d['label'])}\n",ha='right',va='center',fontsize=9,color=INK)
+            ax.text(-0.12,i+0.66,f"{d['size']} students",ha='right',va='center',fontsize=7,color=MUTED)
+            by={t['id']:t for t in d['subs']}
+            for j,sid in enumerate(cols):
+                t=by.get(sid)
+                if t is None: ax.text(j+0.5,i+0.5,'not taken',ha='center',va='center',fontsize=6.5,color='#c4bbb0'); continue
+                fc,big,small,tc=cell(d,t)
+                ax.add_patch(FancyBboxPatch((j+0.05,i+0.07),0.9,0.86,boxstyle='round,pad=0,rounding_size=0.1',fc=fc,ec='none'))
+                ax.text(j+0.5,i+0.4,big,ha='center',va='center',fontsize=8.6,fontweight='bold',color=tc)
+                if small: ax.text(j+0.5,i+0.73,small,ha='center',va='center',fontsize=6.4,color=tc)
+    if legend: fig.legend(handles=legend,ncol=len(legend),loc='upper left',bbox_to_anchor=(0.035,1-0.92/H),frameon=False,fontsize=8.5)
+    fig.savefig(OUT/fname,facecolor=SURF); plt.close(fig)
+
+# 1 subjects fully in, per class arm
+fig,ax=plt.subplots(figsize=(11,6.6),dpi=170); brand(fig,'How far each class arm has got','Each bar is one class arm’s subjects, split by how much of the term’s result is in')
+fig.subplots_adjust(left=0.17,right=0.97,top=0.80,bottom=0.12); ax.set_facecolor(SURF)
+labels=[fullname(d['label']) for d in data][::-1]; left=[0]*len(labels)
 for k in ['complete','partial','ca','none']:
-    vals=[sum(1 for s in d['subs'] if s['state']==k) for d in data][::-1]
+    vals=[sum(1 for t in d['subs'] if t['state']==k) for d in data][::-1]
     ax.barh(labels,vals,left=left,color=ST[k][0],edgecolor=SURF,linewidth=2,height=0.62,label=ST[k][1])
     for i,(v,l) in enumerate(zip(vals,left)):
         if v: ax.text(l+v/2,i,str(v),ha='center',va='center',fontsize=9,color='#fff' if k in('complete','partial') else INK,fontweight='bold')
-    left=[a+b for a,b in zip(left,vals)]
-ax.set_xlabel('Subjects on the class’s timetable'); ax.spines[['top','right','left']].set_visible(False); ax.tick_params(axis='y',length=0)
+    left=[x+y for x,y in zip(left,vals)]
+ax.set_xlabel('Number of subjects'); ax.spines[['top','right','left']].set_visible(False); ax.tick_params(axis='y',length=0)
 ax.legend(ncol=4,loc='lower left',bbox_to_anchor=(0,1.0),frameon=False,fontsize=9)
 fig.savefig(OUT/'1_completion_by_class.png',facecolor=SURF); plt.close(fig)
-# 2 matrix
-allsubs=sorted({s['id'] for d in data for s in d['subs']},key=lambda x:subjects[x])
-fig,ax=plt.subplots(figsize=(13,7.2),dpi=170); brand(fig,'Completion status — class × subject','Each cell: students scored out of the class size. Blank = not on that class’s timetable.')
-fig.subplots_adjust(left=0.10,right=0.98,top=0.80,bottom=0.17); ax.set_facecolor(SURF)
-for i,d in enumerate(data):
-    by={s['id']:s for s in d['subs']}
-    for j,sid in enumerate(allsubs):
-        s=by.get(sid)
-        if not s: continue
-        col=ST[s['state']][0]
-        ax.add_patch(FancyBboxPatch((j+0.06,i+0.08),0.88,0.84,boxstyle='round,pad=0,rounding_size=0.12',fc=col,ec='none'))
-        txt={'complete':f"{s['both']}/{d['size']}",'partial':f"{s['both']}/{d['size']}",'ca':f"{s['ca']}/{d['size']}",'none':'—'}[s['state']]
-        ax.text(j+0.5,i+0.5,txt,ha='center',va='center',fontsize=7.2,color='#fff' if s['state'] in('complete','partial') else INK)
-ax.set_xlim(0,len(allsubs)); ax.set_ylim(len(data),0)
-ax.set_xticks([j+0.5 for j in range(len(allsubs))]); ax.set_xticklabels([subjects[s] for s in allsubs],rotation=55,ha='right',fontsize=8.5)
-ax.set_yticks([i+0.5 for i in range(len(data))]); ax.set_yticklabels([f"{d['label']} ({d['size']})" for d in data],fontsize=9)
-ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
-ax.legend(handles=[Patch(color=ST[k][0],label=ST[k][1]) for k in ST],ncol=4,loc='lower left',bbox_to_anchor=(0,1.0),frameon=False,fontsize=9)
-fig.savefig(OUT/'2_status_matrix.png',facecolor=SURF); plt.close(fig)
-# 3 CA average % heatmap (sequential purple)
+
+# 2 subject by subject, in words
+def status_cell(d,t):
+    n=d['size']
+    if t['state']=='complete': return ST['complete'][0],'Done',f"{t['both']} of {n}",'#fff'
+    if t['state']=='partial':  return ST['partial'][0],'Exams in',f"{t['ex']} of {n}",'#fff'
+    if t['state']=='ca':       return ST['ca'][0],'CA only',f"{t['ca']} of {n}",INK
+    return ST['none'][0],'Not in','',MUTED
+panels('2_status_matrix.png','Which subjects are in, class arm by class arm',
+       'Done = CA and exam in · Exams in = some exam scores in · CA only = exam still to come · counts are students with a score',
+       status_cell,[Patch(color=ST[k][0],label=l) for k,l in [('complete','Done'),('partial','Exams partly in'),('ca','CA only'),('none','Not in yet')]])
+
+# 3 average result (CA + exam out of 100) per subject, students with both scores in
+res=defaultdict(list)
+for r in rows:
+    if r.get('ca') is not None and r.get('exam') is not None: res[(r['student_id'],r['subject_id'])]=r['ca']+r['exam']
+for d in data:
+    for t in d['subs']:
+        v=[res[(st,t['id'])] for st in members[d['id']] if (st,t['id']) in res]
+        t['res']=(sum(v)/len(v),len(v)) if v else None
 from matplotlib.colors import LinearSegmentedColormap
-cmap=LinearSegmentedColormap.from_list('p',['#efe7f7','#3a1a5c'])
-subs_ca=sorted({s['id'] for d in data for s in d['subs'] if s['avg'] is not None},key=lambda x:subjects[x])
-fig,ax=plt.subplots(figsize=(12,6.6),dpi=170); brand(fig,'Average CA by class and subject','Mean CA as % of its maximum (juniors /40, seniors /30). Darker = higher.')
-fig.subplots_adjust(left=0.10,right=0.98,top=0.82,bottom=0.21); ax.set_facecolor(SURF)
-for i,d in enumerate(data):
-    by={s['id']:s for s in d['subs']}
-    for j,sid in enumerate(subs_ca):
-        s=by.get(sid)
-        if not s or s['avg'] is None: continue
-        v=s['avg']; ax.add_patch(FancyBboxPatch((j+0.06,i+0.08),0.88,0.84,boxstyle='round,pad=0,rounding_size=0.12',fc=cmap((v-40)/60),ec='none'))
-        ax.text(j+0.5,i+0.5,f'{v:.0f}',ha='center',va='center',fontsize=8.5,color='#fff' if v>70 else INK)
-ax.set_xlim(0,len(subs_ca)); ax.set_ylim(len(data),0)
-ax.set_xticks([j+0.5 for j in range(len(subs_ca))]); ax.set_xticklabels([subjects[s] for s in subs_ca],rotation=45,ha='right')
-ax.set_yticks([i+0.5 for i in range(len(data))]); ax.set_yticklabels([d['label'] for d in data])
-ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
-fig.savefig(OUT/'3_ca_average_heatmap.png',facecolor=SURF); plt.close(fig)
+gcm=LinearSegmentedColormap.from_list('g',['#efe6d2','#9fc9a8','#1e7a46'])
+def avg_cell(d,t):
+    if not t['res']: return '#f1ebdf','—','none yet',MUTED
+    m,n=t['res']; return gcm(float(max(0.0,min(1.0,(m-35)/50)))),f'{m:.0f}',f'{n} students' if n!=1 else '1 student','#fff' if m>72 else INK
+panels('3_subject_averages.png','Average result per subject','CA + exam out of 100, over students with both scores in · darker green = higher',
+       avg_cell,None,only=lambda d,t:t['res'] is not None)
 # 4 at a glance: every count says out of what, for which department, class and arm
 tot={k:sum(1 for d in data for s in d['subs'] if s['state']==k) for k in ST}; n=sum(tot.values())
 scored=len({r['student_id'] for r in rows}); fields=sum((r['ca'] is not None)+(r['exam'] is not None) for r in rows)

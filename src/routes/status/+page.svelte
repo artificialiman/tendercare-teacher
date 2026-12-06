@@ -14,9 +14,9 @@
 	});
 	const charts = [
 		{ src: '/office/status/0_at_a_glance.png', alt: 'Results status at a glance' },
-		{ src: '/office/status/1_completion_by_class.png', alt: 'Results completion by class' },
-		{ src: '/office/status/2_status_matrix.png', alt: 'Completion status, class by subject' },
-		{ src: '/office/status/3_ca_average_heatmap.png', alt: 'Average CA by class and subject' }
+		{ src: '/office/status/1_completion_by_class.png', alt: 'How far each class arm has got' },
+		{ src: '/office/status/2_status_matrix.png', alt: 'Which subjects are in, class arm by class arm' },
+		{ src: '/office/status/3_subject_averages.png', alt: 'Average result per subject' }
 	];
 	const WORD: Record<SubjectState, string> = {
 		complete: 'Complete',
