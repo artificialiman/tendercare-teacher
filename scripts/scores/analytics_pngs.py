@@ -23,7 +23,8 @@ sc={(r['student_id'],r['subject_id']):r for r in rows}
 SENIOR=lambda c:c.startswith('SS')
 CAMAX=lambda c:30 if SENIOR(c) else 40
 INK='#2a2233'; MUTED='#7a7084'; SURF='#fbf8f2'
-ST={'complete':('#1e7a46','Complete (CA + exam)'),'partial':('#5b2d8e','Exams partly in'),'ca':('#d9a400','CA in, exam to come'),'none':('#ddd5c6','Not in yet')}
+COMPLETE_AT=0.6  # a subject is complete once 60% of the arm have CA and exam in (office rule, 7 Dec 2026)
+ST={'complete':('#1e7a46','Complete (CA + exam for 60%+ of the class)'),'partial':('#5b2d8e','Exams partly in'),'ca':('#d9a400','CA in, exam to come'),'none':('#ddd5c6','Not in yet')}
 data=[]
 for c in classes:
     cid=c['id']; m=members[cid]
@@ -35,7 +36,7 @@ for c in classes:
             r=sc.get((st,s)); hc=r is not None and r['ca'] is not None; he=r is not None and r['exam'] is not None
             ca+=hc; ex+=he; both+=hc and he
             if hc: cav.append(r['ca'])
-        state='none' if ca==0 and ex==0 else 'ca' if ex==0 else 'complete' if both==ca and ex>=ca else 'partial'
+        state='none' if ca==0 and ex==0 else 'ca' if ex==0 else 'complete' if both>=COMPLETE_AT*len(m) else 'partial'
         subs.append(dict(id=s,name=subjects[s],state=state,ca=ca,ex=ex,both=both,avg=(sum(cav)/len(cav)/CAMAX(cid)*100 if cav else None)))
     data.append(dict(id=cid,label=c['label'],size=len(m),subs=subs))
 def brand(fig,title,sub):
@@ -106,7 +107,7 @@ def status_cell(d,t):
     if t['state']=='ca':       return ST['ca'][0],'CA only',f"{t['ca']} of {n}",INK
     return ST['none'][0],'Not in','',MUTED
 panels('2_status_matrix.png','Which subjects are in, class arm by class arm',
-       'Done = CA and exam in · Exams in = some exam scores in · CA only = exam still to come · counts are students with a score',
+       'Done = CA and exam in for 60%+ of the class · Exams in = some exam scores in · CA only = exam still to come · counts are students with a score',
        status_cell,[Patch(color=ST[k][0],label=l) for k,l in [('complete','Done'),('partial','Exams partly in'),('ca','CA only'),('none','Not in yet')]])
 
 # 3 average result (CA + exam out of 100) per subject, students with both scores in

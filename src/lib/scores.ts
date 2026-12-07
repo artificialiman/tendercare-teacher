@@ -171,6 +171,8 @@ export function nigerianGrade(total: number, maxCA: number, maxExam: number): st
 // Results status (read-only): what is in the system for a term, school-wide
 // ---------------------------------------------------------------------------
 
+/** Office rule: a subject is complete once 60% of the class have both CA and exam in. */
+export const COMPLETE_AT = 0.6;
 export type SubjectState = 'complete' | 'exam-partial' | 'ca-only' | 'none';
 
 export interface SubjectStatus {
@@ -212,7 +214,7 @@ export function termStatus(termId: string): ClassStatus[] {
 						if (hasCa && hasEx) both++;
 					}
 					const state: SubjectState =
-						ca === 0 && exam === 0 ? 'none' : exam === 0 ? 'ca-only' : both === ca && exam >= ca ? 'complete' : 'exam-partial';
+						ca === 0 && exam === 0 ? 'none' : exam === 0 ? 'ca-only' : both >= COMPLETE_AT * roster.length ? 'complete' : 'exam-partial';
 					return { subject, state, ca, exam, both };
 				})
 				.sort((a, b) => order[a.state] - order[b.state] || a.subject.name.localeCompare(b.subject.name));
