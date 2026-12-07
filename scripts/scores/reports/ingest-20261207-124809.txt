@@ -1,0 +1,7 @@
+scores ingest 20261207-124809
+files accepted 1, refused 0
+fields applied 464, already present 0, older/ignored 0
+entries rejected 0, warnings 0, conflicts 0
+roster codes skipped (not scores) 0
+
+== tendercare-scores-recordsheets-20261207.json  (CA record sheets (transcribed), 234 entries, exported 2026-12-07T12:00:00.000Z)

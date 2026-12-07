@@ -1,0 +1,20 @@
+scores ingest 20261207-125128
+files accepted 1, refused 0
+fields applied 708, already present 0, older/ignored 0
+entries rejected 0, warnings 0, conflicts 13
+roster codes skipped (not scores) 0
+
+== tendercare-scores-recordsheets-20261207b.json  (CA record sheets (transcribed), 519 entries, exported 2026-12-07T15:00:00.000Z)
+  CONFLICT TCH-2025-006 'Adeoye Ikimot' / PHE / 2026-2027-T1 CA: 39 (typed 2026-12-07T15:00:00.000Z) replaces 40 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-007 'Adeyemo Olamide' / PHE / 2026-2027-T1 CA: 40 (typed 2026-12-07T15:00:00.000Z) replaces 34 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-009 'Ayegba Anthony' / PHE / 2026-2027-T1 CA: 39 (typed 2026-12-07T15:00:00.000Z) replaces 40 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-223 'Olubiyi Olamide' / Biology / 2026-2027-T1 CA: 10.5 (typed 2026-12-07T15:00:00.000Z) replaces 11 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-225 'Oni Ezekiel' / Biology / 2026-2027-T1 CA: 29.5 (typed 2026-12-07T15:00:00.000Z) replaces 30 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-229 'Opeyemi Sultan' / Biology / 2026-2027-T1 CA: 3.5 (typed 2026-12-07T15:00:00.000Z) replaces 4 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2026-077 'Kingsley Wisdom' / Biology / 2026-2027-T1 CA: 27.5 (typed 2026-12-07T15:00:00.000Z) replaces 28 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-233 'Sunday Isaac' / Biology / 2026-2027-T1 CA: 21.5 (typed 2026-12-07T15:00:00.000Z) replaces 22 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-196 'Amos Savior' / Biology / 2026-2027-T1 CA: 2.5 (typed 2026-12-07T15:00:00.000Z) replaces 3 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-224 'Oluwatoyin Eniola' / Biology / 2026-2027-T1 CA: 25.5 (typed 2026-12-07T15:00:00.000Z) replaces 26 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-189 'Ajayi Aminat' / Biology / 2026-2027-T1 CA: 22.5 (typed 2026-12-07T15:00:00.000Z) replaces 23 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-218 'Okebiyi Blessing' / Biology / 2026-2027-T1 CA: 24.5 (typed 2026-12-07T15:00:00.000Z) replaces 25 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json
+  CONFLICT TCH-2025-212 'Lawal Promise' / Biology / 2026-2027-T1 CA: 2.5 (typed 2026-12-07T15:00:00.000Z) replaces 3 (typed 2026-12-07T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207.json

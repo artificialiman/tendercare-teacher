@@ -1,0 +1,235 @@
+class,subject,student_id,name,ca,exam,total
+JSS1A,Yoruba,TCH-2026-027,Oyewole Temiloluwa,10,37,47
+JSS1A,Yoruba,TCH-2026-008,Folorunsho Boluwatife,10,25,35
+JSS1A,Yoruba,TCH-2026-018,Adeboye Imisi,10,27,37
+JSS1A,Yoruba,TCH-2026-007,Benson Ezekiel,10,17,27
+JSS1A,Yoruba,TCH-2026-019,Adeyemo Waliat,15,39,54
+JSS1A,Yoruba,TCH-2026-026,Oyebanji Oluwatobiloba,10,38,48
+JSS1A,Yoruba,TCH-2026-028,Sulaimon Amirat,10,30,40
+JSS1A,Yoruba,TCH-2026-006,Awotoye Anthony,10,33,43
+JSS1A,Yoruba,TCH-2026-010,Mustapha Ibrahim,10,25,35
+JSS1A,Yoruba,TCH-2026-022,James Cherish,10,15,25
+JSS1A,Yoruba,TCH-2026-021,Precious Nehmat,14,35,49
+JSS1A,Yoruba,TCH-2026-020,Adeboye Victoria,10,36,46
+JSS1A,Yoruba,TCH-2026-015,Tiamyu Elijah,10,41,51
+JSS1A,Yoruba,TCH-2026-001,Abraham Babayemi,10,25,35
+JSS1A,Yoruba,TCH-2026-014,Samuel Divine,10,20,30
+JSS1A,Yoruba,TCH-2026-004,Aniebo Onyekachi,10,12,22
+JSS1A,Yoruba,TCH-2026-009,Joseph Matthew,10,20,30
+JSS1A,Yoruba,TCH-2026-003,Afuwape Tomiwa,10,34,44
+JSS1A,Yoruba,TCH-2026-101,Odekoya Subomi,10,34,44
+JSS1A,Yoruba,TCH-2026-089,Bello Sulaimon,10,15,25
+JSS1A,Yoruba,TCH-2026-011,Odusanya Semilore,12,43,55
+JSS1A,Yoruba,TCH-2026-023,Mmaduabuchi Cynthia,11,18,29
+JSS1A,Yoruba,TCH-2026-002,Aduloju Favour,10,43,53
+JSS1A,Yoruba,TCH-2026-017,Amirat Abdulrahman,10,40,50
+JSS1A,Yoruba,TCH-2026-025,Owolewa Seun,10,41,51
+JSS1A,Yoruba,TCH-2026-013,Paulinus Godwin,10,36,46
+JSS1A,Yoruba,TCH-2026-012,Olalere Habeeb,10,31,41
+JSS1A,Yoruba,TCH-2026-024,Ologunore Favour,10,39,49
+JSS1A,Yoruba,TCH-2026-029,Sunny Grace,10,37,47
+JSS1A,Yoruba,TCH-2026-016,Lateef Mubaraq,10,26,36
+JSS1A,Yoruba,TCH-2026-005,Atunde Praise,10,35,45
+JSS1B,Yoruba,TCH-2026-041,Yusuf Abdulwahab,15,15,30
+JSS1B,Yoruba,TCH-2026-030,Abdulmojeed Aliamin,17,50,67
+JSS1B,Yoruba,TCH-2026-056,Shobowalw Faith,17,32,49
+JSS1B,Yoruba,TCH-2026-055,Oyebode Mercy,17,24,41
+JSS1B,Yoruba,TCH-2026-037,Ajayi Inioluwa,16,37,53
+JSS1B,Yoruba,TCH-2026-040,Olowu Faruq,17,30,47
+JSS1B,Yoruba,TCH-2026-044,Bakare Bamidele,15,29,44
+JSS1B,Yoruba,TCH-2026-054,Obaoye Dasola,15,31,46
+JSS1B,Yoruba,TCH-2026-036,Lateef Malik,16,20,36
+JSS1B,Yoruba,TCH-2026-046,Ajibola Aishat,14,22,36
+JSS1B,Yoruba,TCH-2026-051,Law Egbueje Kendra,16,20,36
+JSS1B,Yoruba,TCH-2026-039,Okezuoeze Kamsi,12,14,26
+JSS1B,Yoruba,TCH-2026-035,Idowu Samson,12,18,30
+JSS1B,Yoruba,TCH-2026-033,Amos Owen,14,41,55
+JSS1B,Yoruba,TCH-2026-034,Elumezie Goodluck,16,35,51
+JSS1B,Yoruba,TCH-2026-038,Oluwaseun Samuel,15,36,51
+JSS1B,Yoruba,TCH-2026-048,Famakinwa Hannah,16,,
+JSS1B,Yoruba,TCH-2026-043,Oyesiji Prosper,15,31,46
+JSS1B,Yoruba,TCH-2026-053,Okebiyi Phoebe,18,34,52
+JSS1B,Yoruba,TCH-2026-032,Alexander Chibuzor,16,23,39
+JSS1B,Yoruba,TCH-2026-045,Abdulakeem Aishat,20,37,57
+JSS1B,Yoruba,TCH-2026-047,Abdulganiu Misturah,18,38,56
+JSS1B,Yoruba,TCH-2026-087,Fakunle Eniola,12,29,41
+JSS1B,Yoruba,TCH-2026-052,Olumide Sharon,19,49,68
+JSS1B,Yoruba,TCH-2026-049,Hassan Jazeelat,10,27,37
+JSS1B,Yoruba,TCH-2026-050,Jimoh Abidat,17,46,63
+JSS1B,Yoruba,TCH-2026-058,Toki Abigail,12,34,46
+JSS1B,Yoruba,TCH-2026-042,Olusola James,18,46,64
+JSS1B,Yoruba,TCH-2026-057,Sanni Arafat,12,17,29
+JSS1B,Yoruba,TCH-2026-031,Awodiya David Oluwadamilola,11,27,38
+JSS2A,Yoruba,TCH-2025-005,Ademola Daniel,40,33,73
+JSS2A,Yoruba,TCH-2025-029,Yusuf Al-meen,40,36,76
+JSS2A,Yoruba,TCH-2025-020,Oduwaye Abdul-salam,40,30,70
+JSS2A,Yoruba,TCH-2026-060,Fakunmoju Enoch,40,18,58
+JSS2A,Yoruba,TCH-2025-028,Soyode Emmanuel,40,31,71
+JSS2A,Yoruba,TCH-2025-003,Adebanjo Anjola,40,40,80
+JSS2A,Yoruba,TCH-2026-107,Monday Victory,40,25,65
+JSS2A,Yoruba,TCH-2025-008,Adiukwu Chimuanya,40,30,70
+JSS2A,Yoruba,TCH-2026-105,Olayinka Caleb,25,30,55
+JSS2A,Yoruba,TCH-2025-007,Adeyemo Olamide,40,39,79
+JSS2A,Yoruba,TCH-2025-024,Oni Grace Oluwadarasimi,40,43,83
+JSS2A,Yoruba,TCH-2025-023,Olukoga Akorede,40,35,75
+JSS2A,Yoruba,TCH-2025-012,Enabulele Newton,40,18,58
+JSS2A,Yoruba,TCH-2025-013,Hamzat Alaba,40,36,76
+JSS2A,Yoruba,TCH-2025-009,Ayegba Anthony,40,36,76
+JSS2A,Yoruba,TCH-2025-011,Ehigie Jeffrey,40,24,64
+JSS2A,Yoruba,TCH-2026-109,Ogunleye Joshua,40,31,71
+JSS2A,Yoruba,TCH-2025-002,Abraham Nanmwa,38,35,73
+JSS2A,Yoruba,TCH-2025-004,Adegboye Adam,40,26,66
+JSS2A,Yoruba,TCH-2026-108,Ndubuisi Favour,40,20,60
+JSS2A,Yoruba,TCH-2025-001,Abraham Comfort Princess,40,37,77
+JSS2A,Yoruba,TCH-2025-027,Rafiu Aishat,40,34,74
+JSS2A,Yoruba,TCH-2025-016,Jimoh Sodiq,40,21,61
+JSS2A,Yoruba,TCH-2025-025,Otuole Innocent,40,16,56
+JSS2A,Yoruba,TCH-2025-026,Peter John,40,24,64
+JSS2A,Yoruba,TCH-2025-017,Mohammed Abdul-salam,40,36,76
+JSS2A,Yoruba,TCH-2026-106,Oloyede Oluwatomisin,40,43,83
+JSS2A,Yoruba,TCH-2025-014,Idowu Taiwo,40,29,69
+JSS2A,Yoruba,TCH-2025-019,Obaoye Adeola Ruth,40,43,83
+JSS2A,Yoruba,TCH-2025-006,Adeoye Ikimot,40,37,77
+JSS2A,Yoruba,TCH-2025-015,Jackson Grace,40,38,78
+JSS2A,Yoruba,TCH-2025-021,Ogunlana Aishat,40,47,87
+JSS2A,Yoruba,TCH-2025-022,Okwuabudike Michael,24,20,44
+JSS2B,Yoruba,TCH-2025-045,Jonathan Frednard,38,23,61
+JSS2B,Yoruba,TCH-2025-053,Safiriyu Simisola,40,35,75
+JSS2B,Yoruba,TCH-2025-041,Ikujuni Samuel,38,23,61
+JSS2B,Yoruba,TCH-2025-047,Odulate Boluwatife,38,29,67
+JSS2B,Yoruba,TCH-2025-048,Okezueze Ifechukwu,34,24,58
+JSS2B,Yoruba,TCH-2025-051,Owoade Praise,40,25,65
+JSS2B,Yoruba,TCH-2025-049,Oni Fikayo,40,35,75
+JSS2B,Yoruba,TCH-2025-055,Shokoya Imole,38,32,70
+JSS2B,Yoruba,TCH-2025-043,Ishola Suliat,40,40,80
+JSS2B,Yoruba,TCH-2025-030,Adeniyi Nifemi,38,34,72
+JSS2B,Yoruba,TCH-2025-038,Dada Ayodeji,38,30,68
+JSS2B,Yoruba,TCH-2025-050,Onibodo Quadri,38,14,52
+JSS2B,Yoruba,TCH-2025-032,Adeyemi Modesire,40,32,72
+JSS2B,Yoruba,TCH-2025-044,Jewoola Olamide,40,30,70
+JSS2B,Yoruba,TCH-2025-033,Agbo Wonderful,40,37,77
+JSS2B,Yoruba,TCH-2025-035,Akindutire Michael,40,29,69
+JSS2B,Yoruba,TCH-2025-057,Ubi Richard Victoria,40,25,65
+JSS2B,Yoruba,TCH-2026-102,Oyeniran Rokibat,40,30,70
+JSS2B,Yoruba,TCH-2025-058,Yusuff Salamat Semilore,40,26,66
+JSS2B,Yoruba,TCH-2025-040,Idowu Kehinde,40,33,73
+JSS2B,Yoruba,TCH-2025-042,Irinyemi Halleluyah,40,42,82
+JSS2B,Yoruba,TCH-2026-104,Busari Yusuf,38,43,81
+JSS2B,Yoruba,TCH-2025-037,Babarinde Testimony,30,16,46
+JSS2B,Yoruba,TCH-2025-034,Akeju Emmanuel,38,23,61
+JSS2B,Yoruba,TCH-2026-103,Olushola Esther,34,41,75
+JSS2B,Yoruba,TCH-2025-046,Makinde Tofunmi,35,25,60
+JSS2B,Yoruba,TCH-2025-036,Asuluka Obioma,34,11,45
+JSS2B,Yoruba,TCH-2025-039,Dickson Samson,28,23,51
+JSS2B,Yoruba,TCH-2025-054,Sandy Enoch,35,31,66
+JSS2B,Yoruba,TCH-2025-031,Adeniyi Basit,30,17,47
+JSS3A,Yoruba,TCH-2026-097,Oyelakin Lateefat,16,44,60
+JSS3A,Yoruba,TCH-2025-062,Alaka Faridat,24,59,83
+JSS3A,Yoruba,TCH-2025-078,Ogoyemi Josephine,18,42,60
+JSS3A,Yoruba,TCH-2025-084,Oyeboade Erioluwa,31,54,85
+JSS3A,Yoruba,TCH-2025-069,Boladale Esther,29,57,86
+JSS3A,Yoruba,TCH-2026-096,Adebayo Abdulrahmon,20,47,67
+JSS3A,Yoruba,TCH-2025-086,Oyetunji Adejoke,31,58,89
+JSS3A,Yoruba,TCH-2025-067,Bamiro David,26,44,70
+JSS3A,Yoruba,TCH-2025-071,Falope Kikiope,21,39,60
+JSS3A,Yoruba,TCH-2026-099,Oluwatoyin Pemisire,39,55,94
+JSS3A,Yoruba,TCH-2026-095,Aniebo Munachi,30,51,81
+JSS3A,Yoruba,TCH-2025-079,Olowu Jamal,18,39,57
+JSS3A,Yoruba,TCH-2025-089,Raji Joshua,25,47,72
+JSS3A,Yoruba,TCH-2025-083,Orukpe Daniel,22,25,47
+JSS3A,Yoruba,TCH-2025-074,Muh'awwal Alitorf,23,38,61
+JSS3A,Yoruba,TCH-2025-060,Adeniyi Mubarak,2,23,25
+JSS3A,Yoruba,TCH-2025-085,Oyediji Israel,2,29,31
+JSS3A,Yoruba,TCH-2025-059,Abey Phoebe,32,57,89
+JSS3A,Yoruba,TCH-2025-072,Ida Wisdom,25,43,68
+JSS3A,Yoruba,TCH-2025-077,Obaoye Dorcas,30,58,88
+JSS3A,Yoruba,TCH-2026-098,Muhammed Okiki,16,14,30
+JSS3A,Yoruba,TCH-2025-068,Biobaku Azraa,22,29,51
+JSS3A,Yoruba,TCH-2025-087,Oyewole Daniel,24,45,69
+JSS3A,Yoruba,TCH-2025-076,Neri Testimony,8,31,39
+JSS3A,Yoruba,TCH-2026-091,Adio Daniel Oluwadami,20,14,34
+JSS3A,Yoruba,TCH-2026-094,Babayemi David,29,34,63
+JSS3A,Yoruba,TCH-2025-075,Musa Isaac,28,57,85
+JSS3A,Yoruba,TCH-2025-082,Oriabor Joy,29,18,47
+JSS3A,Yoruba,TCH-2025-088,Rafiu Rofiat,27,44,71
+JSS3A,Yoruba,TCH-2025-099,Fagbola Oladerin Emmanualla,20,41,61
+JSS3A,Yoruba,TCH-2025-064,Aremu Praise,26,51,77
+JSS3A,Yoruba,TCH-2025-063,Aramide Hikimot,26,52,78
+JSS3A,Yoruba,TCH-2025-073,Mudashiru Abidat,25,39,64
+JSS3A,Yoruba,TCH-2025-081,Opeyemi Rosheedat,12,15,27
+JSS3A,Yoruba,TCH-2025-080,Olubiyi Godwin,4,23,27
+JSS3A,Yoruba,TCH-2026-110,Hassan Mariam,21,,
+JSS3B,Yoruba,TCH-2025-097,Alexander Chinaza,31,37,68
+JSS3B,Yoruba,TCH-2026-059,Noragbon Beauty,25,54,79
+JSS3B,Yoruba,TCH-2025-101,Idris Faridat,28,52,80
+JSS3B,Yoruba,TCH-2025-098,Balogun Muminat,31,53,84
+JSS3B,Yoruba,TCH-2025-106,Ojochegbe Linda,31,53,84
+JSS3B,Yoruba,TCH-2025-114,Suli Fridaus,31,55,86
+JSS3B,Yoruba,TCH-2025-109,Ologunre Marvellous,30,54,84
+JSS3B,Yoruba,TCH-2026-100,Adedeji Christianah,32,57,89
+JSS3B,Yoruba,TCH-2026-090,Adedokun Oluwadarasimi,30,55,85
+JSS3B,Yoruba,TCH-2025-094,Adesuyi Ademola,27,49,76
+JSS3B,Yoruba,TCH-2025-107,Olaniyi Mary,30,53,83
+JSS3B,Yoruba,TCH-2025-111,Oseni Idayat,25,44,69
+JSS3B,Yoruba,TCH-2025-092,Adeboyo Taiwo,22,37,59
+JSS3B,Yoruba,TCH-2025-103,Kamilu Saheed,5,24,29
+JSS3B,Yoruba,TCH-2025-096,Akinola Abdulhamid,18,31,49
+JSS3B,Yoruba,TCH-2025-112,Sakiru John,25,46,71
+JSS3B,Yoruba,TCH-2025-095,Akinade Darasimi,21,41,62
+JSS3B,Yoruba,TCH-2025-113,Shofowora Nifemi,10,18,28
+JSS3B,Yoruba,TCH-2025-093,Adeniran Isaac,2,15,17
+JSS3B,Yoruba,TCH-2026-093,Adewale Shedrack,20,55,75
+JSS3B,Yoruba,TCH-2026-111,Ilo David,15,15,30
+JSS3B,Yoruba,TCH-2025-102,Ikechukwu Miracle,20,13,33
+JSS3B,Yoruba,TCH-2025-091,Abolanle Nancy,18,28,46
+JSS3B,Yoruba,TCH-2026-092,Adio Daniel Araoluwa,15,21,36
+SS2 Science,Biology,TCH-2025-223,Olubiyi Olamide,11,15,26
+SS2 Science,Biology,TCH-2025-214,Musa Nimotallahi,15,33,48
+SS2 Science,Biology,TCH-2025-211,Julius-Caleb Okenwan,30,66,96
+SS2 Science,Biology,TCH-2025-225,Oni Ezekiel,30,52,82
+SS2 Science,Biology,TCH-2025-187,Adesalu Kamal,6,,
+SS2 Science,Biology,TCH-2025-207,Folorunsho Elijah,4,17,21
+SS2 Science,Biology,TCH-2025-229,Opeyemi Sultan,4,23,27
+SS2 Science,Biology,TCH-2025-231,Samuel Benjamin,4,16,20
+SS2 Science,Biology,TCH-2025-186,Adebayo Ayomide,6,29,35
+SS2 Science,Biology,TCH-2025-219,Okebugwu Michael,18,40,58
+SS2 Science,Biology,TCH-2025-185,Abimbola Israel,10,20,30
+SS2 Science,Biology,TCH-2025-205,Emmanuel Godiva,28,69,97
+SS2 Science,Biology,TCH-2026-079,Inaku Elizabeth,20,38,58
+SS2 Science,Biology,TCH-2025-194,Akpoveta Daniel,9,31,40
+SS2 Science,Biology,TCH-2025-216,Ogbonna Joshua,19,,
+SS2 Science,Biology,TCH-2025-226,Onwuegbule Wisdom,8,22,30
+SS2 Science,Biology,TCH-2025-217,Ojo Precious,10,33,43
+SS2 Science,Biology,TCH-2025-206,Fatai Muinat,13,40,53
+SS2 Science,Biology,TCH-2025-227,Opaje Teniola,13,25,38
+SS2 Science,Biology,TCH-2025-204,Durosimi Abdullateef,5,26,31
+SS2 Science,Biology,TCH-2025-184,Abdullateef Abdulsalam,12,37,49
+SS2 Science,Biology,TCH-2025-197,Ashaye Damilola,18,49,67
+SS2 Science,Biology,TCH-2025-201,Balogun Momeen,9,21,30
+SS2 Science,Biology,TCH-2026-077,Kingsley Wisdom,28,66,94
+SS2 Science,Biology,TCH-2025-200,Bakare Nifemi,7,22,29
+SS2 Science,Biology,TCH-2025-233,Sunday Isaac,22,38,60
+SS2 Science,Biology,TCH-2026-080,Babayemi Favour,5,17,22
+SS2 Science,Biology,TCH-2025-195,Alexander Chukwu,25,41,66
+SS2 Science,Biology,TCH-2026-081,Olugbode Tajudeen,15,54,69
+SS2 Science,Biology,TCH-2025-208,Ramos Hassanat,13,44,57
+SS2 Science,Biology,TCH-2025-191,Ajibola Rodiat,10,32,42
+SS2 Science,Biology,TCH-2026-078,Akeredolu Abigail,8,22,30
+SS2 Science,Biology,TCH-2025-203,Chukwuemeka Favour,20,36,56
+SS2 Science,Biology,TCH-2025-190,Ajewole Darasimi,5,28,33
+SS2 Science,Biology,TCH-2025-210,Jimoh Yewande,2,23,25
+SS2 Science,Biology,TCH-2025-198,Ayangbola Damola,13,29,42
+SS2 Science,Biology,TCH-2025-209,Hilary Favour,3,39,42
+SS2 Science,Biology,TCH-2025-196,Amos Savior,3,39,42
+SS2 Science,Biology,TCH-2025-220,Oladipo Oluwabukola,11,31,42
+SS2 Science,Biology,TCH-2025-221,Olalere Halim,14,30,44
+SS2 Science,Biology,TCH-2025-224,Oluwatoyin Eniola,26,33,59
+SS2 Science,Biology,TCH-2025-192,Akinyugha Taiwo,26,62,88
+SS2 Science,Biology,TCH-2025-189,Ajayi Aminat,23,23,46
+SS2 Science,Biology,TCH-2025-222,Olaniyan Emmanuel,10,22,32
+SS2 Science,Biology,TCH-2025-218,Okebiyi Blessing,25,25,50
+SS2 Science,Biology,TCH-2025-215,Ogbueje Nannette,16,65,81
+SS2 Science,Biology,TCH-2025-228,Opeyemi Michael,4,20,24
+SS2 Science,Biology,TCH-2025-212,Lawal Promise,3,30,33
+SS2 Science,Biology,TCH-2025-193,Akoshile Hameedah,23,33,56
+SS2 Science,Biology,TCH-2026-076,Yusuf Farida Iye,20,63,83
