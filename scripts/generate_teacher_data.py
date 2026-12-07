@@ -72,6 +72,9 @@ for cid, label, arm, order in re.findall(
 subject_names = re.findall(r"^\('([^']+)'\)", block(roster_sql, 'insert into subjects', 'on conflict'), re.M)
 def sid(name: str) -> str:
     return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+# Subjects taught this session that 001 does not list (Intermediate Science: confirmed 7 Dec 2026, all JSS).
+EXTRA_SUBJECTS = ['Intermediate Science']
+subject_names += [n for n in EXTRA_SUBJECTS if n not in subject_names]
 subjects = [dict(id=sid(n), name=n) for n in subject_names]
 by_exact = {n: sid(n) for n in subject_names}
 by_fold = {re.sub(r'\s+', ' ', n.strip().lower()): sid(n) for n in subject_names}
@@ -83,7 +86,7 @@ class_subjects = [
         block(roster_sql, 'insert into class_subjects', 'on conflict'))
 ]
 # Taught this session but missing from 001 (seen on the 2026/2027 first-term CA sheets).
-EXTRA_CLASS_SUBJECTS = [[c, 'nve'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B')] + [[c, 'dt'] for c in ('JSS3A', 'JSS3B')]
+EXTRA_CLASS_SUBJECTS = [[c, 'nve'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B')] + [[c, 'dt'] for c in ('JSS3A', 'JSS3B')] + [[c, 'intermediate-science'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B', 'JSS3A', 'JSS3B')]
 class_subjects += [x for x in EXTRA_CLASS_SUBJECTS if x not in class_subjects]
 # Not in the junior curriculum any more (confirmed 6 Dec 2026). Score entry keeps every subject in the
 # seed; only the read-only and analytics sides (broadsheet, status, charts, register) leave these out.
