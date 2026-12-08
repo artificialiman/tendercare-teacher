@@ -1,6 +1,6 @@
 {
  "_about": "CANONICAL roster. Edit only via scripts/roster/apply_changes.py; regenerate every hardcoded copy with scripts/roster/publish.py. status: active | graduated | left. Legacy students (before the 2026/27 session) have null admission fields on purpose -- never inferred.",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-08",
  "session": "2026/2027",
  "students": [
   {
@@ -85,9 +85,11 @@
    "id": "TCH-2025-010",
    "full_name": "Chris Ukpah Rejoice",
    "class_id": "JSS2A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-011",
@@ -149,9 +151,11 @@
    "id": "TCH-2025-018",
    "full_name": "Muritala Farhan",
    "class_id": "JSS2A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-019",
@@ -421,9 +425,11 @@
    "id": "TCH-2025-052",
    "full_name": "Oyeniran Michelle",
    "class_id": "JSS2B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-053",
@@ -453,9 +459,11 @@
    "id": "TCH-2025-056",
    "full_name": "Tijani Anjolaoluwa",
    "class_id": "JSS2B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-057",
@@ -493,9 +501,11 @@
    "id": "TCH-2025-061",
    "full_name": "Agbabiaka Ella",
    "class_id": "JSS3A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-062",
@@ -525,17 +535,21 @@
    "id": "TCH-2025-065",
    "full_name": "Ayoade Flourish",
    "class_id": "JSS3A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-066",
    "full_name": "Bakare Gabriel",
    "class_id": "JSS3A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-067",
@@ -565,9 +579,11 @@
    "id": "TCH-2025-070",
    "full_name": "Edeniyi Ukharia",
    "class_id": "JSS3A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-071",
@@ -725,9 +741,11 @@
    "id": "TCH-2025-090",
    "full_name": "Tijani Olamiposi",
    "class_id": "JSS3A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-091",
@@ -805,9 +823,11 @@
    "id": "TCH-2025-100",
    "full_name": "Ganiu Aliyat",
    "class_id": "JSS3B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-101",
@@ -837,17 +857,21 @@
    "id": "TCH-2025-104",
    "full_name": "Muritala Rokibat",
    "class_id": "JSS3B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-105",
    "full_name": "Ochege Rhoda",
    "class_id": "JSS3B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-106",
@@ -869,9 +893,11 @@
    "id": "TCH-2025-108",
    "full_name": "Olatunbosun Daniel",
    "class_id": "JSS3B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-109",
@@ -885,9 +911,11 @@
    "id": "TCH-2025-110",
    "full_name": "Onifade Ayomide",
    "class_id": "JSS3B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-111",
@@ -925,17 +953,21 @@
    "id": "TCH-2025-115",
    "full_name": "Yakubu Moses",
    "class_id": "JSS3B",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-116",
    "full_name": "Abdul Rasheed Rodiat",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-117",
@@ -989,17 +1021,21 @@
    "id": "TCH-2025-123",
    "full_name": "Amusat Khalilulahi O",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-124",
    "full_name": "Faruk Aransiola",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-125",
@@ -1013,9 +1049,11 @@
    "id": "TCH-2025-126",
    "full_name": "Emmanuel Ayowole",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-127",
@@ -1193,9 +1231,11 @@
    "id": "TCH-2025-147",
    "full_name": "Salawudeen Fawas",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-148",
@@ -1317,25 +1357,31 @@
    "id": "TCH-2025-161",
    "full_name": "Ambrose Emmanuella",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-162",
    "full_name": "Ariyo Moses",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-163",
    "full_name": "Ayoade Doris",
    "class_id": "SS1 Unassigned",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-164",
@@ -1663,9 +1709,11 @@
    "id": "TCH-2025-202",
    "full_name": "Bamidele Goodluck",
    "class_id": "SS2 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-203",
@@ -1899,9 +1947,11 @@
    "id": "TCH-2025-230",
    "full_name": "Oyesanya Israel",
    "class_id": "SS2 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-231",
@@ -1953,9 +2003,11 @@
    "id": "TCH-2025-236",
    "full_name": "Ekum honesty",
    "class_id": "SS2 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-237",
@@ -2001,33 +2053,41 @@
    "id": "TCH-2025-242",
    "full_name": "Rafiu kehinde",
    "class_id": "SS2 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-243",
    "full_name": "Rafiu taiwo",
    "class_id": "SS2 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-244",
    "full_name": "Kolawole rereoluwa",
    "class_id": "SS2 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-245",
    "full_name": "James goodluck",
    "class_id": "SS2 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-246",
@@ -2281,17 +2341,21 @@
    "id": "TCH-2025-277",
    "full_name": "Babalola Rodiat",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-278",
    "full_name": "Bakare Aliyat",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-279",
@@ -2329,9 +2393,11 @@
    "id": "TCH-2025-283",
    "full_name": "Igbenedion Folabomi",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-284",
@@ -2361,17 +2427,21 @@
    "id": "TCH-2025-287",
    "full_name": "Mudashiru Usman",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-288",
    "full_name": "Nelson Victor",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-289",
@@ -2409,9 +2479,11 @@
    "id": "TCH-2025-293",
    "full_name": "Olushesi Basit",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-294",
@@ -2441,9 +2513,11 @@
    "id": "TCH-2025-297",
    "full_name": "Quadri Oluwadarasimi",
    "class_id": "SS3 Science",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-298",
@@ -2495,17 +2569,21 @@
    "id": "TCH-2025-303",
    "full_name": "Abdulrazak Abdulrahman",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-304",
    "full_name": "Abdusalam Timileyin",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-305",
@@ -2575,9 +2653,11 @@
    "id": "TCH-2025-313",
    "full_name": "Ebere Larry",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-314",
@@ -2613,17 +2693,21 @@
    "id": "TCH-2025-317",
    "full_name": "Ipadeola Idris",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-318",
    "full_name": "Ipadeola Quadri",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-319",
@@ -2669,9 +2753,11 @@
    "id": "TCH-2025-324",
    "full_name": "Ochege Sunday",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-325",
@@ -2685,9 +2771,11 @@
    "id": "TCH-2025-326",
    "full_name": "Oladeji Ala-meen",
    "class_id": "SS3 Actuarial",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2025-327",
@@ -3863,9 +3951,11 @@
    "id": "TCH-2026-088",
    "full_name": "Odekoya Sulaimon",
    "class_id": "JSS1A",
-   "status": "active",
+   "status": "left",
    "admitted_academic_year": "2026/2027",
-   "admission_type": "intake"
+   "admission_type": "intake",
+   "exit_reason": "withdrawn",
+   "left_on": "2026-12-08"
   },
   {
    "id": "TCH-2026-089",

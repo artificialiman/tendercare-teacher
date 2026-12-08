@@ -11,11 +11,13 @@ class-subject links, roster and terms are compiled into the app by
 
 - **Roster:** `scripts/roster/students.json` -- the one canonical roster (edited only
   through `scripts/roster/apply_changes.py`, published everywhere by
-  `scripts/roster/publish.py`). The app bundles the 444 active students of the
+  `scripts/roster/publish.py`). The app bundles the 408 active students of the
   2026/27 session: promotion applied, the 62-student JSS1 intake (58 from the
   intake list, 4 late: TCH-2026-087..089, 101), one late joiner, and 47 transfer-ins
-  (TCH-2026-059..086, 090..100, 102..109). 8 JSS3 leavers still sit in
-  **SS1 New** until a teacher assigns their department.
+  (TCH-2026-059..086, 090..100, 102..109). On 8 Dec 2026, 45 students with
+  neither a CA nor an exam score in 2026/27 First Term were marked as left
+  (`applied/2026-12-08_018.json`, seed 022), including the 8 who were waiting
+  in **SS1 Unassigned** for a department.
   Name corrections use `{"action": "rename", ...}` and keep the student's id;
   the replaced spelling is kept in that student's `former_names`.
 - **Terms:** `scripts/snapshot/live_admin_snapshot.json` -- 2026/2027 Term 1 is current.
