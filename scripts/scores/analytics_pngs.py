@@ -40,7 +40,7 @@ for c in classes:
             ca+=hc; ex+=he; both+=hc and he
             if hc: cav.append(r['ca'])
         takers=len(m)
-        if s in ELECTIVE or (s=='economics' and 'Actuarial' in cid): takers=sum(1 for st in m if sc.get((st,s)) is not None and (sc[(st,s)]['ca'] is not None or sc[(st,s)]['exam'] is not None))
+        if s in ELECTIVE or (s in ('economics','history') and 'Actuarial' in cid): takers=sum(1 for st in m if sc.get((st,s)) is not None and (sc[(st,s)]['ca'] is not None or sc[(st,s)]['exam'] is not None))
         elif s=='crs': takers=len(m)-sum(1 for st in m if sc.get((st,'irs')) is not None and (sc[(st,'irs')]['ca'] is not None or sc[(st,'irs')]['exam'] is not None))
         state='none' if ca==0 and ex==0 else 'ca' if ex==0 else 'complete' if both>=COMPLETE_AT*takers else 'partial'
         subs.append(dict(id=s,name=subjects[s],state=state,ca=ca,ex=ex,both=both,avg=(sum(cav)/len(cav)/CAMAX(cid)*100 if cav else None)))

@@ -216,7 +216,7 @@ export function termStatus(termId: string): ClassStatus[] {
 						if (hasCa && hasEx) both++;
 					}
 					const took = (sid: string) => roster.filter((st) => { const r = byKey.get(`${st.id}:${sid}`); return r?.ca != null || r?.exam != null; }).length;
-					const takers = ELECTIVE.has(subject.id) || (subject.id === 'economics' && c.id.includes('Actuarial')) ? took(subject.id) : subject.id === 'crs' ? roster.length - took('irs') : roster.length;
+					const takers = ELECTIVE.has(subject.id) || (['economics', 'history'].includes(subject.id) && c.id.includes('Actuarial')) ? took(subject.id) : subject.id === 'crs' ? roster.length - took('irs') : roster.length;
 					const state: SubjectState =
 						ca === 0 && exam === 0 ? 'none' : exam === 0 ? 'ca-only' : both >= COMPLETE_AT * takers ? 'complete' : 'exam-partial';
 					return { subject, state, ca, exam, both };
