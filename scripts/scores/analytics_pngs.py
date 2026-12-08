@@ -23,6 +23,9 @@ sc={(r['student_id'],r['subject_id']):r for r in rows}
 SENIOR=lambda c:c.startswith('SS')
 CAMAX=lambda c:30 if SENIOR(c) else 40
 INK='#2a2233'; MUTED='#7a7084'; SURF='#fbf8f2'
+# Electives are judged against the students who take them (those on the subject's sheet);
+# CRS against the class minus IRS students (office rule, 8 Dec 2026).
+ELECTIVE={'irs','commerce','marketing','accounting','further-math'}
 COMPLETE_AT=0.67  # a subject is complete once 67% of the arm have CA and exam in (office rule, 8 Dec 2026)
 ST={'complete':('#1e7a46','Complete (CA + exam for 67%+ of the class)'),'partial':('#5b2d8e','Exams partly in'),'ca':('#d9a400','CA in, exam to come'),'none':('#ddd5c6','Not in yet')}
 data=[]
@@ -36,7 +39,10 @@ for c in classes:
             r=sc.get((st,s)); hc=r is not None and r['ca'] is not None; he=r is not None and r['exam'] is not None
             ca+=hc; ex+=he; both+=hc and he
             if hc: cav.append(r['ca'])
-        state='none' if ca==0 and ex==0 else 'ca' if ex==0 else 'complete' if both>=COMPLETE_AT*len(m) else 'partial'
+        takers=len(m)
+        if s in ELECTIVE or (s=='economics' and 'Actuarial' in cid): takers=sum(1 for st in m if sc.get((st,s)) is not None and (sc[(st,s)]['ca'] is not None or sc[(st,s)]['exam'] is not None))
+        elif s=='crs': takers=len(m)-sum(1 for st in m if sc.get((st,'irs')) is not None and (sc[(st,'irs')]['ca'] is not None or sc[(st,'irs')]['exam'] is not None))
+        state='none' if ca==0 and ex==0 else 'ca' if ex==0 else 'complete' if both>=COMPLETE_AT*takers else 'partial'
         subs.append(dict(id=s,name=subjects[s],state=state,ca=ca,ex=ex,both=both,avg=(sum(cav)/len(cav)/CAMAX(cid)*100 if cav else None)))
     data.append(dict(id=cid,label=c['label'],size=len(m),subs=subs))
 def brand(fig,title,sub):

@@ -1,0 +1,109 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-08T22:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "c1bbca88a6aca921aca1ba1a37d0577bf92781641c086006ac2dcf4861c124c2",
+ "edits": [
+  {
+   "student_id": "TCH-2025-234",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 27,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 53,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Abdulmojeed Saheed",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-253",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 27,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 46,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Bello opeyemi",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-264",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 27,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 50,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Nosiru halimat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-251",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 27,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 59,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Adeyemo ikimat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-256",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 22,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 39,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Idowu Amidat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-261",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 22,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 54,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Tijani Aishat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-188",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 55,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Adeshina Fawaz",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-250",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-08T22:00:00.000Z",
+   "exam": 55,
+   "exam_at": "2026-12-08T22:00:00.000Z",
+   "student_name": "Mohammed fayade",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "IRS"
+  }
+ ]
+}

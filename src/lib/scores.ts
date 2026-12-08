@@ -173,6 +173,8 @@ export function nigerianGrade(total: number, maxCA: number, maxExam: number): st
 
 /** Office rule: a subject is complete once 67% of the class have both CA and exam in. */
 export const COMPLETE_AT = 0.67;
+/** Electives are judged against the students on their own sheet; CRS against the class minus IRS students. */
+const ELECTIVE = new Set(['irs', 'commerce', 'marketing', 'accounting', 'further-math']);
 export type SubjectState = 'complete' | 'exam-partial' | 'ca-only' | 'none';
 
 export interface SubjectStatus {
@@ -213,8 +215,10 @@ export function termStatus(termId: string): ClassStatus[] {
 						if (hasEx) exam++;
 						if (hasCa && hasEx) both++;
 					}
+					const took = (sid: string) => roster.filter((st) => { const r = byKey.get(`${st.id}:${sid}`); return r?.ca != null || r?.exam != null; }).length;
+					const takers = ELECTIVE.has(subject.id) || (subject.id === 'economics' && c.id.includes('Actuarial')) ? took(subject.id) : subject.id === 'crs' ? roster.length - took('irs') : roster.length;
 					const state: SubjectState =
-						ca === 0 && exam === 0 ? 'none' : exam === 0 ? 'ca-only' : both >= COMPLETE_AT * roster.length ? 'complete' : 'exam-partial';
+						ca === 0 && exam === 0 ? 'none' : exam === 0 ? 'ca-only' : both >= COMPLETE_AT * takers ? 'complete' : 'exam-partial';
 					return { subject, state, ca, exam, both };
 				})
 				.sort((a, b) => order[a.state] - order[b.state] || a.subject.name.localeCompare(b.subject.name));
