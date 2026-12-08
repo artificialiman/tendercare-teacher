@@ -1,0 +1,365 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-08T23:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "dec91bf02eaa04b90a1e63110cdb1b847c1c21f3e78db4db8b626e3d0bab1e62",
+ "edits": [
+  {
+   "student_id": "TCH-2025-062",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 52,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Alaka Faridat",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-063",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 25,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Aramide Hikimot",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-064",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 51,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Aremu Praise",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-059",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Abey Phoebe",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-069",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 48,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Boladale Esther",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-068",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 16,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Biobaku Azraa",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-099",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 16,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Fagbola Oladerin Emmanualla",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-098",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 6,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Muhammed Okiki",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-073",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 20,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Mudashiru Abidat",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-078",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 25,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Ogoyemi Josephine",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-077",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 31,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Obaoye Dorcas",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-082",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 29,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oriabor Joy",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-084",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 15,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oyeboade Erioluwa",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-086",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 38,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oyetunji Adejoke",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-099",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oluwatoyin Pemisire",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-081",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 18,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Opeyemi Rosheedat",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-097",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 18,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oyelakin Lateefat",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-088",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Rafiu Rofiat",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-091",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 31,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Adio Daniel Oluwadami",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-095",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 28,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Aniebo Munachi",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-096",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 13,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Adebayo Abdulrahmon",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-060",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 11,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Adeniyi Mubarak",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-067",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Bamiro David",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-072",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 40,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Ida Wisdom",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-071",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 17,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Falope Kikiope",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-074",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Muh'awwal Alitorf",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-075",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "ca": 39,
+   "ca_at": "2026-12-08T23:00:00.000Z",
+   "exam": 49,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Musa Isaac",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-079",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 14,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Olowu Jamal",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-085",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 20,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oyediji Israel",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-083",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Orukpe Daniel",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-087",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Oyewole Daniel",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-080",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 12,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Olubiyi Godwin",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-089",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Raji Joshua",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2025-076",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 10,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Neri Testimony",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  },
+  {
+   "student_id": "TCH-2026-094",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 21,
+   "exam_at": "2026-12-08T23:00:00.000Z",
+   "student_name": "Babayemi David",
+   "class_id": "JSS3A",
+   "subject_name": "CCA"
+  }
+ ]
+}

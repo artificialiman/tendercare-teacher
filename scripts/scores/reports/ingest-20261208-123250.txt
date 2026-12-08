@@ -1,0 +1,8 @@
+scores ingest 20261208-123250
+files accepted 1, refused 0
+fields applied 36, already present 0, older/ignored 0
+entries rejected 0, warnings 0, conflicts 1
+roster codes skipped (not scores) 0
+
+== tendercare-scores-recordsheets-20261208g.json  (CA record sheets (transcribed), 35 entries, exported 2026-12-08T23:00:00.000Z)
+  CONFLICT TCH-2025-075 'Musa Isaac' / CCA / 2026-2027-T1 CA: 39 (typed 2026-12-08T23:00:00.000Z) replaces 29 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
