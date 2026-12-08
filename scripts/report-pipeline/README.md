@@ -150,3 +150,14 @@ Comments come from `comments.py`, which holds the comment guide:
   subjects) and, for those below average, the subject that needs more work.
 
 Edit the wording in `comments.py` and re-run both commands to apply it.
+
+## Term grade and class teacher's initials
+
+The summary band shows the term grade, A to E, from the term average:
+A 75 and up, B 65–74, C 50–64, D 45–49, E below 45 (the same floors as the
+subject grades: A1, B2/B3, C4–C6, D7, E8 and below).
+
+The Class Teacher's signature line prints the class teacher's initials from
+`schema/class_teachers.json` (one entry per arm, e.g. `"JSS1A": "A.O"`), on the
+current session's reports only. An arm left as `null` keeps the blank line. The
+Principal's signature line stays blank until the signature is supplied.

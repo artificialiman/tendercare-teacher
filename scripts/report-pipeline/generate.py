@@ -64,6 +64,26 @@ REMARKS = {
 
 CLASS_PUBLISH_THRESHOLD = 0.40
 
+# Overall term grade shown in the summary band, from the term average.
+# Same floors as the subject grades: A = A1, B = B2/B3, C = C4-C6, D = D7, E = E8 and below.
+OVERALL_GRADES = [(75, "A"), (65, "B"), (50, "C"), (45, "D"), (0, "E")]
+
+# Class teachers' initials, signed on every report of their arm (schema/class_teachers.json).
+CLASS_TEACHERS_FILE = ROOT / "schema" / "class_teachers.json"
+
+
+def overall_grade(avg):
+    for floor, g in OVERALL_GRADES:
+        if avg >= floor:
+            return g
+    return "E"
+
+
+def class_teacher_initials(class_arm):
+    if not CLASS_TEACHERS_FILE.exists():
+        return None
+    return (json.loads(CLASS_TEACHERS_FILE.read_text()).get(class_arm) or None)
+
 
 from shared_code import shared_access_code
 
@@ -173,6 +193,7 @@ def compute_term(term, gate_key, class_stats, warnings):
     term["total_score"] = total_score
     term["max_score"] = graded_count * 100
     term["average"] = round(total_score / graded_count, 2) if graded_count else 0
+    term["overall_grade"] = overall_grade(term["average"]) if graded_count else None
     return term
 
 
@@ -210,6 +231,7 @@ def render_student(data: dict, class_stats: dict, warnings: list) -> str:
     # per-student access_code_hint in the JSON is deliberately ignored.
     context["access_code_hint"] = shared_access_code()
     context["current_term_id"] = find_current_term_id(data["years"])
+    context["teacher_initials"] = class_teacher_initials(class_arm)
     return template.render(**context)
 
 
