@@ -1,0 +1,445 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-09T12:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "84cc9cc5fb93d9222d3fa89de254115de49e2ebfc6a58aea90ddea0ea996becd",
+ "edits": [
+  {
+   "student_id": "TCH-2026-026",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 56,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Oyebanji Oluwatobiloba",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-019",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Adeyemo Waliat",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-020",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 48,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Adeboye Victoria",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-018",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 41,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Adeboye Imisi",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-006",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 51,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Awotoye Anthony",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-101",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Odekoya Subomi",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-028",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 23,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Sulaimon Amirat",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-008",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 53,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Folorunsho Boluwatife",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-010",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 55,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Mustapha Ibrahim",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-013",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Paulinus Godwin",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-025",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 54,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Owolewa Seun",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-029",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Sunny Grace",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-012",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 54,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Olalere Habeeb",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-023",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 40,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Mmaduabuchi Cynthia",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-003",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Afuwape Tomiwa",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-014",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Samuel Divine",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-027",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Oyewole Temiloluwa",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-021",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 51,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Precious Nehmat",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-005",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 58,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Atunde Praise",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-007",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Benson Ezekiel",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-009",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 42,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Joseph Matthew",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-089",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 55,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Bello Sulaimon",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-017",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Amirat Abdulrahman",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-016",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Lateef Mubaraq",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-015",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 48,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Tiamyu Elijah",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-024",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Ologunore Favour",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-011",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Odusanya Semilore",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-001",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Abraham Babayemi",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-002",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Aduloju Favour",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2026-004",
+   "subject_id": "bt",
+   "term_id": "2026-2027-T1",
+   "exam": 51,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Aniebo Onyekachi",
+   "class_id": "JSS1A",
+   "subject_name": "Basic_Tech"
+  },
+  {
+   "student_id": "TCH-2025-062",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 40,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 55,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Alaka Faridat",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-074",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 15,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 37,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Muh'awwal Alitorf",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-086",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 15,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 54,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Oyetunji Adejoke",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-088",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 15,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 39,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Rafiu Rofiat",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2026-097",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 34,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Oyelakin Lateefat",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-079",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 15,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 38,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Olowu Jamal",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-073",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 37,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Mudashiru Abidat",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-081",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 22,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 28,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Opeyemi Rosheedat",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2025-063",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 38,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Aramide Hikimot",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2026-110",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 28,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Hassan Mariam",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  },
+  {
+   "student_id": "TCH-2026-096",
+   "subject_id": "irs",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-09T12:00:00.000Z",
+   "exam": 30,
+   "exam_at": "2026-12-09T12:00:00.000Z",
+   "student_name": "Adebayo Abdulrahmon",
+   "class_id": "JSS3A",
+   "subject_name": "IRS"
+  }
+ ]
+}
