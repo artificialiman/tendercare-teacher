@@ -111,12 +111,17 @@
             {
               "name": "English Language",
               "ca": 28,
-              "exam": null
+              "exam": 60
             },
             {
-              "name": "Civic Education",
-              "ca": 30,
-              "exam": 66
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 54
+            },
+            {
+              "name": "Biology",
+              "ca": 23,
+              "exam": 60
             },
             {
               "name": "Agricultural Science",
@@ -127,10 +132,16 @@
               "name": "Livestock",
               "ca": 22,
               "exam": 53
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": 66
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 2nd of 31 in the class, among the best this term. Strong points: Civic Education and English Language.",
+          "principal_remark": "Term average 82.0, GPA 4.83 of 5. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

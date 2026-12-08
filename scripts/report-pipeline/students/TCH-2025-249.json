@@ -75,18 +75,51 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Civic Education",
-              "ca": 12,
-              "exam": 48
+              "name": "English Language",
+              "ca": 14,
+              "exam": 28
+            },
+            {
+              "name": "Mathematics",
+              "ca": 14,
+              "exam": 43
             },
             {
               "name": "Livestock",
               "ca": 15,
               "exam": 43
+            },
+            {
+              "name": "History",
+              "ca": 21,
+              "exam": 24
+            },
+            {
+              "name": "Civic Education",
+              "ca": 12,
+              "exam": 48
+            },
+            {
+              "name": "Yoruba",
+              "ca": 16,
+              "exam": 19
+            },
+            {
+              "name": "CRS",
+              "ca": 14,
+              "exam": 34
+            },
+            {
+              "name": "Literature in English",
+              "ca": 24,
+              "exam": 33
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Government"
+          ],
+          "teacher_remark": "Placed 30th of 35 in the class, below the class average of 60.3. Strong points: Civic Education and Livestock. Yoruba needs more work.",
+          "principal_remark": "Term average 50.2. Cumulative GPA 2.00 of 5, up from 1.83. Fair; work harder next term."
         },
         {
           "term_name": "Second",

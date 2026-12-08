@@ -102,61 +102,57 @@
             {
               "name": "English Language",
               "ca": 24,
-              "exam": null
+              "exam": 29
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 23,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 26,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 29,
-              "exam": null
+              "exam": 20
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 23,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "CRS",
               "ca": 22,
-              "exam": null
+              "exam": 19
             },
             {
               "name": "Basic Technology",
               "ca": 16,
-              "exam": null
+              "exam": 25
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 23,
+              "exam": 20
+            },
+            {
+              "name": "Yoruba",
+              "ca": 38,
+              "exam": 23
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 35
+            },
+            {
+              "name": "National Values Education",
+              "ca": 26,
+              "exam": 28
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 26th of 30 in the class, below the class average of 60.2. Strong points: Yoruba and French. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Term average 46.4. Cumulative GPA 2.09 of 5, down from 2.31. Fair; work harder next term."
         },
         {
           "term_name": "Second",

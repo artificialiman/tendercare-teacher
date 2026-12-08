@@ -35,7 +35,22 @@
             {
               "name": "English Language",
               "ca": 14,
-              "exam": null
+              "exam": 37
+            },
+            {
+              "name": "Mathematics",
+              "ca": 16,
+              "exam": 22
+            },
+            {
+              "name": "Livestock",
+              "ca": 8,
+              "exam": 43
+            },
+            {
+              "name": "History",
+              "ca": 20,
+              "exam": 19
             },
             {
               "name": "Civic Education",
@@ -43,13 +58,24 @@
               "exam": 28
             },
             {
-              "name": "Livestock",
-              "ca": 8,
-              "exam": 43
+              "name": "Government",
+              "ca": 16,
+              "exam": 31
+            },
+            {
+              "name": "Yoruba",
+              "ca": 19,
+              "exam": 42
+            },
+            {
+              "name": "Literature in English",
+              "ca": 26,
+              "exam": 24
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 21st of 30 in the class, below the class average of 55.3. Strong points: Yoruba and English Language. Mathematics needs more work.",
+          "principal_remark": "Term average 48.1, GPA 2.00 of 5. Fair; work harder next term."
         },
         {
           "term_name": "Second",

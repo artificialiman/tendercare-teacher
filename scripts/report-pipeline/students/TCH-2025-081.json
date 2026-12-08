@@ -163,46 +163,51 @@
             {
               "name": "English Language",
               "ca": 20,
-              "exam": null
+              "exam": 25
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 31,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 24,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 22,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 17,
-              "exam": null
+              "exam": 18
             },
             {
               "name": "Basic Technology",
               "ca": 15,
-              "exam": null
+              "exam": 11
+            },
+            {
+              "name": "National Values Education",
+              "ca": 25,
+              "exam": 22
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 11,
+              "exam": 18
+            },
+            {
+              "name": "IRS",
+              "ca": 22,
+              "exam": 28
+            },
+            {
+              "name": "Yoruba",
+              "ca": 12,
+              "exam": 15
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 33rd of 36 in the class, below the class average of 62.1. Strong points: IRS and National Values Education. Basic Technology needs more work.",
+          "principal_remark": "Term average 36.8. Cumulative GPA 1.65 of 5, down from 2.08. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

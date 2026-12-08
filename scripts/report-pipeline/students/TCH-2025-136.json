@@ -35,7 +35,17 @@
             {
               "name": "English Language",
               "ca": 15,
-              "exam": null
+              "exam": 49
+            },
+            {
+              "name": "Mathematics",
+              "ca": 22,
+              "exam": 41
+            },
+            {
+              "name": "Biology",
+              "ca": 22,
+              "exam": 46
             },
             {
               "name": "Civic Education",
@@ -43,8 +53,9 @@
               "exam": 63
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 16th of 47 in the class, above the class average of 61.7. Strong points: Civic Education and Biology; keep building on them.",
+          "principal_remark": "Term average 69.8, GPA 3.75 of 5. Very good; aim higher."
         },
         {
           "term_name": "Second",

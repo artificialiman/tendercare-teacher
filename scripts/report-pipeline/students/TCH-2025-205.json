@@ -77,21 +77,32 @@
             {
               "name": "English Language",
               "ca": 28,
-              "exam": null
+              "exam": 56
             },
             {
-              "name": "Civic Education",
+              "name": "Mathematics",
               "ca": 30,
-              "exam": 70
+              "exam": 66
+            },
+            {
+              "name": "Biology",
+              "ca": 28,
+              "exam": 69
             },
             {
               "name": "Agricultural Science",
               "ca": 28,
               "exam": 64
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": 70
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 1st of 52 in the class, among the best this term. Strong points: Civic Education and Biology.",
+          "principal_remark": "Term average 93.8. Cumulative GPA 4.92 of 5, holding at 4.86. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

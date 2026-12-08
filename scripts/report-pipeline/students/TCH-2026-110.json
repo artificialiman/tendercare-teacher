@@ -52,43 +52,24 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "English Language",
-              "ca": 26,
-              "exam": null
-            },
-            {
-              "name": "Mathematics",
+              "name": "IRS",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 18,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 31,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "Cultural & Creative Arts",
-              "ca": 23,
-              "exam": null
-            },
-            {
-              "name": "Basic Technology",
-              "ca": 23,
-              "exam": null
+              "exam": 28
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language",
+            "Mathematics",
+            "Cultural & Creative Arts",
+            "Business Studies",
+            "Basic Technology",
+            "National Values Education",
+            "Physical & Health Education",
+            "Yoruba",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 27th of 36 in the class, below the class average of 62.1. Strong points: IRS.",
+          "principal_remark": "Term average 48.0, GPA 2.00 of 5. Fair; work harder next term."
         },
         {
           "term_name": "Second",

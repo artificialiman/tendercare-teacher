@@ -54,51 +54,52 @@
             {
               "name": "English Language",
               "ca": 31,
-              "exam": null
+              "exam": 27
             },
             {
               "name": "Mathematics",
               "ca": 23,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 32,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 37,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 35,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 32,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 34,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 23,
-              "exam": null
+              "exam": 14
             },
             {
               "name": "Basic Technology",
               "ca": 19,
-              "exam": null
+              "exam": 49
+            },
+            {
+              "name": "National Values Education",
+              "ca": 37,
+              "exam": 23
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": 17
+            },
+            {
+              "name": "IRS",
+              "ca": 15,
+              "exam": 38
+            },
+            {
+              "name": "Yoruba",
+              "ca": 18,
+              "exam": 39
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 25th of 36 in the class, below the class average of 62.1. Strong points: Basic Technology and National Values Education. Mathematics needs more work.",
+          "principal_remark": "Term average 52.8, GPA 2.50 of 5. Fair; work harder next term."
         },
         {
           "term_name": "Second",

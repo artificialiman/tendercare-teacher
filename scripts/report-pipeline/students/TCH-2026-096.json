@@ -54,46 +54,51 @@
             {
               "name": "English Language",
               "ca": 30,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "Mathematics",
               "ca": 29,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 28,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 19,
-              "exam": null
+              "exam": 20
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 23,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 19,
-              "exam": null
+              "exam": 13
             },
             {
               "name": "Basic Technology",
               "ca": 19,
-              "exam": null
+              "exam": 54
+            },
+            {
+              "name": "National Values Education",
+              "ca": 28,
+              "exam": 24
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 15,
+              "exam": 27
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
+            },
+            {
+              "name": "Yoruba",
+              "ca": 20,
+              "exam": 47
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 26th of 36 in the class, below the class average of 62.1. Strong points: Basic Technology and Yoruba. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Term average 51.1, GPA 2.25 of 5. Fair; work harder next term."
         },
         {
           "term_name": "Second",

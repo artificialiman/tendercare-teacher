@@ -33,18 +33,29 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Civic Education",
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": 32
+            },
+            {
+              "name": "Biology",
               "ca": 10,
-              "exam": 22
+              "exam": 41
             },
             {
               "name": "Livestock",
               "ca": 7,
               "exam": 23
+            },
+            {
+              "name": "Civic Education",
+              "ca": 10,
+              "exam": 22
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 41st of 47 in the class, below the class average of 61.7. Strong points: Mathematics and Biology. Livestock needs more work.",
+          "principal_remark": "Term average 41.2, GPA 1.50 of 5. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

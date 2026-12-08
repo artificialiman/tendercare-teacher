@@ -54,46 +54,47 @@
             {
               "name": "English Language",
               "ca": 15,
-              "exam": null
+              "exam": 7
             },
             {
-              "name": "Business Studies",
-              "ca": 16,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
+              "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 27,
-              "exam": null
+              "exam": 12
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 20,
-              "exam": null
+              "exam": 6
             },
             {
               "name": "CRS",
               "ca": 20,
-              "exam": null
+              "exam": 8
             },
             {
               "name": "Basic Technology",
               "ca": 14,
-              "exam": null
+              "exam": 6
+            },
+            {
+              "name": "National Values Education",
+              "ca": 20,
+              "exam": 23
+            },
+            {
+              "name": "Yoruba",
+              "ca": 16,
+              "exam": 14
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Physical & Health Education",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 36th of 36 in the class, below the class average of 62.1. Strong points: National Values Education and Mathematics. Basic Technology needs more work.",
+          "principal_remark": "Term average 28.7, GPA 0.14 of 5. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

@@ -178,46 +178,51 @@
             {
               "name": "English Language",
               "ca": 25,
-              "exam": null
+              "exam": 31
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 27,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 33,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 35,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 35,
-              "exam": null
+              "exam": 24
             },
             {
               "name": "Basic Technology",
               "ca": 30,
-              "exam": null
+              "exam": 29
+            },
+            {
+              "name": "National Values Education",
+              "ca": 33,
+              "exam": 50
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 34,
+              "exam": 32
+            },
+            {
+              "name": "IRS",
+              "ca": 15,
+              "exam": 39
+            },
+            {
+              "name": "Yoruba",
+              "ca": 27,
+              "exam": 44
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 22nd of 36 in the class, below the class average of 62.1. Strong points: National Values Education and Yoruba. Mathematics needs more work.",
+          "principal_remark": "Term average 59.8. Cumulative GPA 3.14 of 5, holding at 3.15. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

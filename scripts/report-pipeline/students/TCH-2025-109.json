@@ -95,28 +95,56 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Digital Technology",
+              "name": "English Language",
               "ca": 40,
-              "exam": null
+              "exam": 54
             },
             {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 36,
+              "exam": 51
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 40,
-              "exam": null
+              "exam": 48
+            },
+            {
+              "name": "CRS",
+              "ca": 39,
+              "exam": 47
             },
             {
               "name": "Basic Technology",
               "ca": 40,
-              "exam": null
+              "exam": 59
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 58
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 39,
+              "exam": 60
+            },
+            {
+              "name": "Yoruba",
+              "ca": 30,
+              "exam": 54
+            },
+            {
+              "name": "French",
+              "ca": 40,
+              "exam": 60
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 1st of 24 in the class, among the best this term. Strong points: French and Basic Technology.",
+          "principal_remark": "Term average 92.8. Cumulative GPA 5.00 of 5, holding at 5.00. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

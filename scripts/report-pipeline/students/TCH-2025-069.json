@@ -188,56 +188,52 @@
             {
               "name": "English Language",
               "ca": 40,
-              "exam": null
+              "exam": 51
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 36,
-              "exam": null
+              "exam": 51
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 35,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 28,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 32,
-              "exam": null
+              "exam": 48
             },
             {
               "name": "CRS",
               "ca": 40,
-              "exam": null
+              "exam": 42
             },
             {
               "name": "Basic Technology",
               "ca": 37,
-              "exam": null
+              "exam": 58
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 57
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 39,
+              "exam": 59
+            },
+            {
+              "name": "Yoruba",
+              "ca": 29,
+              "exam": 57
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 2nd of 36 in the class, among the best this term. Strong points: Physical & Health Education and National Values Education.",
+          "principal_remark": "Term average 87.9. Cumulative GPA 4.95 of 5, holding at 5.00. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

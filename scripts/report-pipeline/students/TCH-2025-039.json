@@ -102,51 +102,55 @@
             {
               "name": "English Language",
               "ca": 20,
-              "exam": null
+              "exam": 23
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 24,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 20,
-              "exam": null
+              "exam": 20
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 23,
-              "exam": null
+              "exam": 19
             },
             {
               "name": "CRS",
               "ca": 24,
-              "exam": null
+              "exam": 40
             },
             {
               "name": "Basic Technology",
               "ca": 29,
-              "exam": null
+              "exam": 39
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 23,
+              "exam": 25
+            },
+            {
+              "name": "Yoruba",
+              "ca": 28,
+              "exam": 23
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 30
+            },
+            {
+              "name": "National Values Education",
+              "ca": 24,
+              "exam": 33
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 22nd of 30 in the class, below the class average of 60.2. Strong points: Basic Technology and CRS. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Term average 51.1. Cumulative GPA 2.09 of 5, holding at 2.00. Fair; work harder next term."
         },
         {
           "term_name": "Second",

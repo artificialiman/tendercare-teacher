@@ -35,7 +35,22 @@
             {
               "name": "English Language",
               "ca": 4,
-              "exam": null
+              "exam": 7
+            },
+            {
+              "name": "Mathematics",
+              "ca": 14,
+              "exam": 22
+            },
+            {
+              "name": "Livestock",
+              "ca": 10,
+              "exam": 27
+            },
+            {
+              "name": "History",
+              "ca": 15,
+              "exam": 15
             },
             {
               "name": "Civic Education",
@@ -43,13 +58,24 @@
               "exam": 30
             },
             {
-              "name": "Livestock",
-              "ca": 10,
-              "exam": 27
+              "name": "Government",
+              "ca": 8,
+              "exam": 17
+            },
+            {
+              "name": "Yoruba",
+              "ca": 13,
+              "exam": 16
+            },
+            {
+              "name": "Literature in English",
+              "ca": 26,
+              "exam": 24
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 29th of 30 in the class, below the class average of 55.3. Strong points: Literature in English and Civic Education. English Language needs more work.",
+          "principal_remark": "Term average 32.8, GPA 0.50 of 5. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

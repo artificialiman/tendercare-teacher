@@ -73,7 +73,32 @@
             {
               "name": "English Language",
               "ca": 4,
-              "exam": null
+              "exam": 7
+            },
+            {
+              "name": "Mathematics",
+              "ca": 13,
+              "exam": 22
+            },
+            {
+              "name": "Commerce",
+              "ca": 10,
+              "exam": 22
+            },
+            {
+              "name": "Marketing",
+              "ca": 9,
+              "exam": 29
+            },
+            {
+              "name": "Livestock",
+              "ca": 10,
+              "exam": 40
+            },
+            {
+              "name": "Economics",
+              "ca": 22,
+              "exam": 33
             },
             {
               "name": "Civic Education",
@@ -81,13 +106,14 @@
               "exam": 29
             },
             {
-              "name": "Livestock",
-              "ca": 10,
-              "exam": 40
+              "name": "Accounting",
+              "ca": 3,
+              "exam": 21
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 28th of 30 in the class, below the class average of 55.3. Strong points: Economics and Livestock. English Language needs more work.",
+          "principal_remark": "Term average 35.8, GPA 0.88 of 5. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

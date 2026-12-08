@@ -100,28 +100,47 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Digital Technology",
-              "ca": 29,
-              "exam": null
+              "name": "English Language",
+              "ca": 38,
+              "exam": 31
             },
             {
-              "name": "National Values Education",
-              "ca": 30,
-              "exam": null
-            },
-            {
-              "name": "Cultural & Creative Arts",
-              "ca": 30,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": 22
             },
             {
               "name": "Basic Technology",
               "ca": 33,
-              "exam": null
+              "exam": 36
+            },
+            {
+              "name": "National Values Education",
+              "ca": 30,
+              "exam": 43
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 21,
+              "exam": 29
+            },
+            {
+              "name": "Yoruba",
+              "ca": 18,
+              "exam": 31
+            },
+            {
+              "name": "French",
+              "ca": 25,
+              "exam": 30
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Cultural & Creative Arts",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 15th of 24 in the class, below the class average of 64.0. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
+          "principal_remark": "Term average 58.1. Cumulative GPA 3.40 of 5, down from 3.62. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

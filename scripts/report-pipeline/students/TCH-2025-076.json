@@ -163,51 +163,51 @@
             {
               "name": "English Language",
               "ca": 12,
-              "exam": null
+              "exam": 12
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 27,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 27,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 23,
-              "exam": null
+              "exam": 15
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 18,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "CRS",
               "ca": 20,
-              "exam": null
+              "exam": 6
             },
             {
               "name": "Basic Technology",
               "ca": 19,
-              "exam": null
+              "exam": 20
+            },
+            {
+              "name": "National Values Education",
+              "ca": 27,
+              "exam": 19
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 12,
+              "exam": 13
+            },
+            {
+              "name": "Yoruba",
+              "ca": 8,
+              "exam": 31
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 35th of 36 in the class, below the class average of 62.1. Strong points: National Values Education and Basic Technology. English Language needs more work.",
+          "principal_remark": "Term average 33.0. Cumulative GPA 1.00 of 5, down from 1.50. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

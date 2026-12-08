@@ -168,51 +168,52 @@
             {
               "name": "English Language",
               "ca": 40,
-              "exam": null
+              "exam": 56
             },
             {
               "name": "Mathematics",
               "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 40,
-              "exam": null
+              "exam": 51
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 39,
-              "exam": null
+              "exam": 52
             },
             {
               "name": "Basic Technology",
               "ca": 40,
-              "exam": null
+              "exam": 59
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 58
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 40,
+              "exam": 57
+            },
+            {
+              "name": "IRS",
+              "ca": 40,
+              "exam": 55
+            },
+            {
+              "name": "Yoruba",
+              "ca": 24,
+              "exam": 59
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 1st of 36 in the class, among the best this term. Strong points: Basic Technology and National Values Education.",
+          "principal_remark": "Term average 93.9. Cumulative GPA 5.00 of 5, holding at 5.00. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

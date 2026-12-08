@@ -33,18 +33,51 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Civic Education",
-              "ca": 22,
-              "exam": 27
+              "name": "English Language",
+              "ca": 18,
+              "exam": 38
+            },
+            {
+              "name": "Mathematics",
+              "ca": 16,
+              "exam": 34
             },
             {
               "name": "Livestock",
               "ca": 15,
               "exam": 49
+            },
+            {
+              "name": "History",
+              "ca": 28,
+              "exam": 21
+            },
+            {
+              "name": "Civic Education",
+              "ca": 22,
+              "exam": 27
+            },
+            {
+              "name": "Yoruba",
+              "ca": 14,
+              "exam": 36
+            },
+            {
+              "name": "IRS",
+              "ca": 27,
+              "exam": 59
+            },
+            {
+              "name": "Literature in English",
+              "ca": 26,
+              "exam": 36
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Government"
+          ],
+          "teacher_remark": "Placed 16th of 35 in the class, below the class average of 60.3. Strong points: IRS and Livestock. History needs more work.",
+          "principal_remark": "Term average 58.2, GPA 3.00 of 5. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

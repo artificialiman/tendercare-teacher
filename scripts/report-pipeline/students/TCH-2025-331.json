@@ -80,9 +80,29 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "English Language",
-              "ca": 20,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 21,
+              "exam": 59
+            },
+            {
+              "name": "Commerce",
+              "ca": 21,
+              "exam": 40
+            },
+            {
+              "name": "Marketing",
+              "ca": 25,
+              "exam": 67
+            },
+            {
+              "name": "Livestock",
+              "ca": 23,
+              "exam": 50
+            },
+            {
+              "name": "Economics",
+              "ca": 30,
+              "exam": 50
             },
             {
               "name": "Civic Education",
@@ -90,13 +110,16 @@
               "exam": 69
             },
             {
-              "name": "Livestock",
-              "ca": 23,
-              "exam": 50
+              "name": "Accounting",
+              "ca": 28,
+              "exam": 60
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language"
+          ],
+          "teacher_remark": "Placed 1st of 22 in the class, among the best this term. Strong points: Civic Education and Marketing.",
+          "principal_remark": "Term average 81.6. Cumulative GPA 4.44 of 5, up from 4.33. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

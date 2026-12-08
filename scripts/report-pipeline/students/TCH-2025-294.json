@@ -200,26 +200,34 @@
             {
               "name": "English Language",
               "ca": 14,
-              "exam": null
+              "exam": 35
             },
             {
-              "name": "Civic Education",
-              "ca": 27,
-              "exam": 43
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 52
             },
             {
-              "name": "Agricultural Science",
+              "name": "Biology",
               "ca": 20,
-              "exam": null
+              "exam": 21
             },
             {
               "name": "Livestock",
               "ca": 23,
               "exam": 39
+            },
+            {
+              "name": "Civic Education",
+              "ca": 27,
+              "exam": 43
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Agricultural Science"
+          ],
+          "teacher_remark": "Placed 26th of 31 in the class, below the class average of 65.6. Strong points: Mathematics and Civic Education. Biology needs more work.",
+          "principal_remark": "Term average 58.6. Cumulative GPA 2.93 of 5, holding at 3.00. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

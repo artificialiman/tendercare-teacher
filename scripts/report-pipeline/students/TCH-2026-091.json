@@ -54,51 +54,51 @@
             {
               "name": "English Language",
               "ca": 17,
-              "exam": null
+              "exam": 15
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 22,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 29,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 20,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 35,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 24,
-              "exam": null
+              "exam": 31
             },
             {
               "name": "CRS",
               "ca": 26,
-              "exam": null
+              "exam": 24
             },
             {
               "name": "Basic Technology",
               "ca": 14,
-              "exam": null
+              "exam": 22
+            },
+            {
+              "name": "National Values Education",
+              "ca": 29,
+              "exam": 30
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 11,
+              "exam": 20
+            },
+            {
+              "name": "Yoruba",
+              "ca": 20,
+              "exam": 14
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 31st of 36 in the class, below the class average of 62.1. Strong points: Cultural & Creative Arts and National Values Education. Mathematics needs more work.",
+          "principal_remark": "Term average 42.2, GPA 1.25 of 5. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

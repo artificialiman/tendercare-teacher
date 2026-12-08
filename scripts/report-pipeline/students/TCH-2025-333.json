@@ -85,9 +85,19 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "English Language",
-              "ca": 21,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 65
+            },
+            {
+              "name": "Livestock",
+              "ca": 23,
+              "exam": 43
+            },
+            {
+              "name": "History",
+              "ca": 30,
+              "exam": 35
             },
             {
               "name": "Civic Education",
@@ -95,13 +105,22 @@
               "exam": 58
             },
             {
-              "name": "Livestock",
-              "ca": 23,
-              "exam": 43
+              "name": "Yoruba",
+              "ca": 29,
+              "exam": 56
+            },
+            {
+              "name": "Literature in English",
+              "ca": 24,
+              "exam": 48
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language",
+            "Government"
+          ],
+          "teacher_remark": "Placed 3rd of 22 in the class, among the best this term. Strong points: Yoruba and Mathematics.",
+          "principal_remark": "Term average 75.8. Cumulative GPA 4.38 of 5, holding at 4.30. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

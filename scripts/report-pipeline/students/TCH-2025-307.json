@@ -80,9 +80,29 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "English Language",
-              "ca": 10,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 19,
+              "exam": 29
+            },
+            {
+              "name": "Commerce",
+              "ca": 7,
+              "exam": 11
+            },
+            {
+              "name": "Marketing",
+              "ca": 12,
+              "exam": 19
+            },
+            {
+              "name": "Livestock",
+              "ca": 9,
+              "exam": 14
+            },
+            {
+              "name": "Economics",
+              "ca": 16,
+              "exam": 18
             },
             {
               "name": "Civic Education",
@@ -90,13 +110,16 @@
               "exam": 19
             },
             {
-              "name": "Livestock",
-              "ca": 9,
-              "exam": 14
+              "name": "Accounting",
+              "ca": 13,
+              "exam": 13
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language"
+          ],
+          "teacher_remark": "Placed 22nd of 22 in the class, below the class average of 60.9. Strong points: Mathematics and Civic Education. Commerce needs more work.",
+          "principal_remark": "Term average 30.9. Cumulative GPA 1.19 of 5, down from 1.89. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

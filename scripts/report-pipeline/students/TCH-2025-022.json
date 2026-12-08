@@ -100,33 +100,49 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Business Studies",
-              "ca": 28,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": 15
             },
             {
-              "name": "National Values Education",
-              "ca": 22,
-              "exam": null
+              "name": "Cultural & Creative Arts",
+              "ca": 20,
+              "exam": 7
             },
             {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 25,
-              "exam": null
+              "name": "Basic Technology",
+              "ca": 32,
+              "exam": 27
             },
             {
               "name": "Physical & Health Education",
               "ca": 21,
-              "exam": null
+              "exam": 13
+            },
+            {
+              "name": "Yoruba",
+              "ca": 24,
+              "exam": 20
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 41
+            },
+            {
+              "name": "National Values Education",
+              "ca": 22,
+              "exam": 24
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 33rd of 33 in the class, below the class average of 70.1. Strong points: French and Basic Technology. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Term average 43.7, GPA 1.29 of 5. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

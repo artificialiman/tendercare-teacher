@@ -200,21 +200,32 @@
             {
               "name": "English Language",
               "ca": 24,
-              "exam": null
+              "exam": 43
             },
             {
-              "name": "Civic Education",
-              "ca": 29,
-              "exam": 60
+              "name": "Mathematics",
+              "ca": 26,
+              "exam": 66
+            },
+            {
+              "name": "Biology",
+              "ca": 26,
+              "exam": 47
             },
             {
               "name": "Livestock",
               "ca": 20,
               "exam": 40
+            },
+            {
+              "name": "Civic Education",
+              "ca": 29,
+              "exam": 60
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 5th of 31 in the class, above the class average of 65.6. Strong points: Mathematics and Civic Education; keep building on them.",
+          "principal_remark": "Term average 76.2. Cumulative GPA 4.07 of 5, holding at 4.00. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

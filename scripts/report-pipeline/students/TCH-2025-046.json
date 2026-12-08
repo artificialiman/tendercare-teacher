@@ -35,56 +35,52 @@
             {
               "name": "English Language",
               "ca": 29,
-              "exam": null
+              "exam": 15
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 31,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 40,
-              "exam": null
+              "exam": 16
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 38,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 38,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 30,
-              "exam": null
+              "exam": 20
             },
             {
               "name": "Basic Technology",
               "ca": 31,
-              "exam": null
+              "exam": 33
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": 19
+            },
+            {
+              "name": "Yoruba",
+              "ca": 35,
+              "exam": 25
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 30
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 48
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 19th of 30 in the class, below the class average of 60.2. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
+          "principal_remark": "Term average 55.1, GPA 2.25 of 5. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

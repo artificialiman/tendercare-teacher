@@ -35,21 +35,32 @@
             {
               "name": "English Language",
               "ca": 9,
-              "exam": null
+              "exam": 17
             },
             {
-              "name": "Civic Education",
-              "ca": 16,
-              "exam": 39
+              "name": "Mathematics",
+              "ca": 18,
+              "exam": 19
+            },
+            {
+              "name": "Biology",
+              "ca": 21,
+              "exam": 27
             },
             {
               "name": "Livestock",
               "ca": 7,
               "exam": 23
+            },
+            {
+              "name": "Civic Education",
+              "ca": 16,
+              "exam": 39
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 43rd of 47 in the class, below the class average of 61.7. Strong points: Civic Education and Biology. English Language needs more work.",
+          "principal_remark": "Term average 39.2, GPA 1.00 of 5. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

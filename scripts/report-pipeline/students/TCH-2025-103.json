@@ -100,28 +100,51 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Digital Technology",
-              "ca": 21,
-              "exam": null
+              "name": "English Language",
+              "ca": 25,
+              "exam": 30
             },
             {
-              "name": "National Values Education",
-              "ca": 33,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 30,
-              "exam": null
+              "exam": 13
             },
             {
               "name": "Basic Technology",
               "ca": 29,
-              "exam": null
+              "exam": 9
+            },
+            {
+              "name": "National Values Education",
+              "ca": 33,
+              "exam": 18
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 25,
+              "exam": 13
+            },
+            {
+              "name": "Yoruba",
+              "ca": 5,
+              "exam": 24
+            },
+            {
+              "name": "French",
+              "ca": 15,
+              "exam": 20
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 22nd of 24 in the class, below the class average of 64.0. Strong points: English Language and National Values Education. Yoruba needs more work.",
+          "principal_remark": "Term average 39.9. Cumulative GPA 2.24 of 5, down from 3.08. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

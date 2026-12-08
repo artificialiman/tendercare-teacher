@@ -33,18 +33,41 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Civic Education",
-              "ca": 22,
-              "exam": 37
+              "name": "English Language",
+              "ca": 20,
+              "exam": 41
+            },
+            {
+              "name": "Mathematics",
+              "ca": 17,
+              "exam": 28
+            },
+            {
+              "name": "Commerce",
+              "ca": 17,
+              "exam": 36
+            },
+            {
+              "name": "Marketing",
+              "ca": 17,
+              "exam": 38
             },
             {
               "name": "Livestock",
               "ca": 18,
               "exam": 46
+            },
+            {
+              "name": "Civic Education",
+              "ca": 22,
+              "exam": 37
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Accounting"
+          ],
+          "teacher_remark": "Placed 22nd of 35 in the class, below the class average of 60.3. Strong points: Livestock and English Language. Mathematics needs more work.",
+          "principal_remark": "Term average 56.2, GPA 2.83 of 5. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

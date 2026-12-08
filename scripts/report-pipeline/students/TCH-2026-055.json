@@ -15,63 +15,47 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "English Language",
-              "ca": 33,
-              "exam": null
-            },
-            {
               "name": "Mathematics",
               "ca": 26,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 36,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 37,
-              "exam": null
-            },
-            {
-              "name": "Cultural & Creative Arts",
-              "ca": 36,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 34,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 37,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 28,
-              "exam": null
+              "exam": 43
             },
             {
               "name": "CRS",
               "ca": 34,
-              "exam": null
+              "exam": 38
             },
             {
               "name": "Basic Technology",
               "ca": 33,
-              "exam": null
+              "exam": 51
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 28,
+              "exam": 21
+            },
+            {
+              "name": "Yoruba",
+              "ca": 17,
+              "exam": 24
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 40
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language",
+            "Cultural & Creative Arts",
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology",
+            "National Values Education"
+          ],
+          "teacher_remark": "Placed 20th of 29 in the class, below the class average of 68.2. Strong points: Basic Technology and CRS. Yoruba needs more work.",
+          "principal_remark": "A good start at Tendercare: term average 64.2, GPA 3.33 of 5. More effort will bring better grades."
         },
         {
           "term_name": "Second",

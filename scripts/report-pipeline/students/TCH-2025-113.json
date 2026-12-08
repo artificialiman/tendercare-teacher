@@ -75,28 +75,56 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
+              "name": "English Language",
+              "ca": 16,
+              "exam": 26
             },
             {
-              "name": "National Values Education",
-              "ca": 32,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
+              "exam": 8
+            },
+            {
+              "name": "CRS",
+              "ca": 20,
+              "exam": 4
             },
             {
               "name": "Basic Technology",
               "ca": 19,
-              "exam": null
+              "exam": 19
+            },
+            {
+              "name": "National Values Education",
+              "ca": 32,
+              "exam": 40
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 26,
+              "exam": 27
+            },
+            {
+              "name": "Yoruba",
+              "ca": 10,
+              "exam": 18
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 30
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 21st of 24 in the class, below the class average of 64.0. Strong points: National Values Education and Physical & Health Education. CRS needs more work.",
+          "principal_remark": "Term average 40.6. Cumulative GPA 2.27 of 5, down from 3.83. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

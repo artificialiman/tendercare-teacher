@@ -173,51 +173,51 @@
             {
               "name": "English Language",
               "ca": 17,
-              "exam": null
+              "exam": 11
             },
             {
               "name": "Mathematics",
               "ca": 25,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 19,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 28,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 29,
-              "exam": null
+              "exam": 25
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 14,
-              "exam": null
+              "exam": 11
             },
             {
               "name": "CRS",
               "ca": 20,
-              "exam": null
+              "exam": 15
             },
             {
               "name": "Basic Technology",
               "ca": 28,
-              "exam": null
+              "exam": 15
+            },
+            {
+              "name": "National Values Education",
+              "ca": 28,
+              "exam": 28
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 22,
+              "exam": 21
+            },
+            {
+              "name": "Yoruba",
+              "ca": 2,
+              "exam": 23
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 32nd of 36 in the class, below the class average of 62.1. Strong points: National Values Education and Mathematics. Yoruba needs more work.",
+          "principal_remark": "Term average 38.9. Cumulative GPA 2.05 of 5, down from 2.69. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

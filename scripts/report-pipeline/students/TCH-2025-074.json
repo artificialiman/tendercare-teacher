@@ -188,51 +188,52 @@
             {
               "name": "English Language",
               "ca": 35,
-              "exam": null
+              "exam": 34
             },
             {
               "name": "Mathematics",
               "ca": 23,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 32,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 36,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 29,
-              "exam": null
+              "exam": 30
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 33,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 38,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 30,
-              "exam": null
+              "exam": 24
             },
             {
               "name": "Basic Technology",
               "ca": 28,
-              "exam": null
+              "exam": 33
+            },
+            {
+              "name": "National Values Education",
+              "ca": 36,
+              "exam": 40
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 33,
+              "exam": 30
+            },
+            {
+              "name": "IRS",
+              "ca": 15,
+              "exam": 37
+            },
+            {
+              "name": "Yoruba",
+              "ca": 23,
+              "exam": 38
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 21st of 36 in the class, below the class average of 62.1. Strong points: National Values Education and English Language. IRS needs more work.",
+          "principal_remark": "Term average 61.5. Cumulative GPA 4.14 of 5, down from 4.62. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

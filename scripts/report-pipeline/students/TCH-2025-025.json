@@ -35,51 +35,55 @@
             {
               "name": "English Language",
               "ca": 30,
-              "exam": null
+              "exam": 23
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 28,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 27,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 13,
-              "exam": null
+              "exam": 25
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 20,
-              "exam": null
+              "exam": 16
             },
             {
               "name": "CRS",
               "ca": 26,
-              "exam": null
+              "exam": 51
             },
             {
               "name": "Basic Technology",
               "ca": 32,
-              "exam": null
+              "exam": 32
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 20,
+              "exam": 18
+            },
+            {
+              "name": "Yoruba",
+              "ca": 40,
+              "exam": 16
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 40
+            },
+            {
+              "name": "National Values Education",
+              "ca": 27,
+              "exam": 46
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Business Studies",
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 25th of 33 in the class, below the class average of 70.1. Strong points: CRS and National Values Education. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Term average 56.9, GPA 2.67 of 5. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

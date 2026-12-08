@@ -35,7 +35,22 @@
             {
               "name": "English Language",
               "ca": 24,
-              "exam": null
+              "exam": 65
+            },
+            {
+              "name": "Mathematics",
+              "ca": 21,
+              "exam": 38
+            },
+            {
+              "name": "Livestock",
+              "ca": 20,
+              "exam": 45
+            },
+            {
+              "name": "History",
+              "ca": 30,
+              "exam": 37
             },
             {
               "name": "Civic Education",
@@ -43,13 +58,29 @@
               "exam": 68
             },
             {
-              "name": "Livestock",
+              "name": "Government",
+              "ca": 25,
+              "exam": 35
+            },
+            {
+              "name": "Yoruba",
               "ca": 20,
-              "exam": 45
+              "exam": 46
+            },
+            {
+              "name": "CRS",
+              "ca": 28,
+              "exam": 54
+            },
+            {
+              "name": "Literature in English",
+              "ca": 27,
+              "exam": 60
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 3rd of 30 in the class, among the best this term. Strong points: Civic Education and English Language.",
+          "principal_remark": "Term average 74.3, GPA 4.22 of 5. Very good; aim higher."
         },
         {
           "term_name": "Second",

@@ -72,21 +72,32 @@
             {
               "name": "English Language",
               "ca": 21,
-              "exam": null
+              "exam": 47
             },
             {
-              "name": "Civic Education",
+              "name": "Mathematics",
               "ca": 24,
-              "exam": 46
+              "exam": 40
+            },
+            {
+              "name": "Biology",
+              "ca": 14,
+              "exam": 30
             },
             {
               "name": "Livestock",
               "ca": 17,
               "exam": 44
+            },
+            {
+              "name": "Civic Education",
+              "ca": 24,
+              "exam": 46
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 26th of 52 in the class, below the class average of 63.7. Strong points: Civic Education and English Language. Biology needs more work.",
+          "principal_remark": "Term average 61.4. Cumulative GPA 2.92 of 5, holding at 2.86. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

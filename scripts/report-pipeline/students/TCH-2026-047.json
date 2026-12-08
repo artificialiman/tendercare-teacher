@@ -15,58 +15,47 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "English Language",
-              "ca": 40,
-              "exam": null
-            },
-            {
               "name": "Mathematics",
               "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 39,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 36,
-              "exam": null
-            },
-            {
-              "name": "Cultural & Creative Arts",
-              "ca": 32,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 38,
-              "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 40,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 31,
-              "exam": null
+              "exam": 48
             },
             {
               "name": "Basic Technology",
               "ca": 40,
-              "exam": null
+              "exam": 59
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 31,
+              "exam": 32
+            },
+            {
+              "name": "IRS",
+              "ca": 25,
+              "exam": 60
+            },
+            {
+              "name": "Yoruba",
+              "ca": 18,
+              "exam": 38
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 44
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "English Language",
+            "Cultural & Creative Arts",
+            "History",
+            "Horticulture",
+            "Business Studies",
+            "Digital Technology",
+            "National Values Education"
+          ],
+          "teacher_remark": "Placed 6th of 29 in the class, above the class average of 68.2. Strong points: Basic Technology and Mathematics; keep building on them.",
+          "principal_remark": "An excellent start at Tendercare: term average 77.5, GPA 4.17 of 5. Keep it up."
         },
         {
           "term_name": "Second",

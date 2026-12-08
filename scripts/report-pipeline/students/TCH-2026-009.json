@@ -17,51 +17,47 @@
             {
               "name": "English Language",
               "ca": 28,
-              "exam": null
+              "exam": 35
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 38,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 38,
-              "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
+              "exam": 20
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 26,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 30,
-              "exam": null
-            },
-            {
-              "name": "CRS",
-              "ca": 29,
-              "exam": null
+              "exam": 17
             },
             {
               "name": "Basic Technology",
               "ca": 20,
-              "exam": null
+              "exam": 42
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": 21
+            },
+            {
+              "name": "Yoruba",
+              "ca": 10,
+              "exam": 20
+            },
+            {
+              "name": "French",
+              "ca": 34,
+              "exam": 26
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "CRS",
+            "Business Studies",
+            "Digital Technology",
+            "National Values Education"
+          ],
+          "teacher_remark": "Placed 29th of 31 in the class, below the class average of 66.1. Strong points: English Language and Basic Technology. Yoruba needs more work.",
+          "principal_remark": "A fair start at Tendercare: term average 49.9, GPA 2.00 of 5. Steady work will raise this next term."
         },
         {
           "term_name": "Second",

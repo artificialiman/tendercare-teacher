@@ -52,28 +52,56 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Digital Technology",
-              "ca": 37,
-              "exam": null
+              "name": "English Language",
+              "ca": 39,
+              "exam": 55
             },
             {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 31,
+              "exam": 43
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 38,
-              "exam": null
+              "exam": 39
+            },
+            {
+              "name": "CRS",
+              "ca": 34,
+              "exam": 41
             },
             {
               "name": "Basic Technology",
               "ca": 40,
-              "exam": null
+              "exam": 52
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 58
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 38,
+              "exam": 59
+            },
+            {
+              "name": "Yoruba",
+              "ca": 25,
+              "exam": 54
+            },
+            {
+              "name": "French",
+              "ca": 40,
+              "exam": 58
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 2nd of 24 in the class, among the best this term. Strong points: French and National Values Education.",
+          "principal_remark": "Term average 87.1, GPA 4.89 of 5. Excellent work; keep it up."
         },
         {
           "term_name": "Second",

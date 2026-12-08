@@ -33,28 +33,56 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Digital Technology",
-              "ca": 19,
-              "exam": null
+              "name": "English Language",
+              "ca": 26,
+              "exam": 26
             },
             {
-              "name": "National Values Education",
+              "name": "Mathematics",
               "ca": 20,
-              "exam": null
+              "exam": 10
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 20,
-              "exam": null
+              "exam": 8
+            },
+            {
+              "name": "CRS",
+              "ca": 30,
+              "exam": 8
             },
             {
               "name": "Basic Technology",
               "ca": 29,
-              "exam": null
+              "exam": 25
+            },
+            {
+              "name": "National Values Education",
+              "ca": 20,
+              "exam": 38
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": 20
+            },
+            {
+              "name": "Yoruba",
+              "ca": 20,
+              "exam": 13
+            },
+            {
+              "name": "French",
+              "ca": 20,
+              "exam": 35
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Digital Technology"
+          ],
+          "teacher_remark": "Placed 19th of 24 in the class, below the class average of 64.0. Strong points: National Values Education and French. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Term average 44.2, GPA 1.67 of 5. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

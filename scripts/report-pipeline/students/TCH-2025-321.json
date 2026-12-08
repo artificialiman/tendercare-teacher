@@ -82,21 +82,7 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": true,
-          "subjects": [
-            {
-              "name": "English Language",
-              "ca": 22,
-              "exam": null
-            },
-            {
-              "name": "Civic Education",
-              "ca": 21,
-              "exam": null
-            }
-          ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "digitized": false
         },
         {
           "term_name": "Second",

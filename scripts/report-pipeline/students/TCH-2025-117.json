@@ -35,7 +35,32 @@
             {
               "name": "English Language",
               "ca": 11,
-              "exam": null
+              "exam": 46
+            },
+            {
+              "name": "Mathematics",
+              "ca": 21,
+              "exam": 42
+            },
+            {
+              "name": "Commerce",
+              "ca": 22,
+              "exam": 32
+            },
+            {
+              "name": "Marketing",
+              "ca": 12,
+              "exam": 47
+            },
+            {
+              "name": "Livestock",
+              "ca": 13,
+              "exam": 35
+            },
+            {
+              "name": "Economics",
+              "ca": 22,
+              "exam": 63
             },
             {
               "name": "Civic Education",
@@ -43,13 +68,14 @@
               "exam": 48
             },
             {
-              "name": "Livestock",
-              "ca": 13,
-              "exam": 35
+              "name": "Accounting",
+              "ca": 14,
+              "exam": 38
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 12th of 30 in the class, above the class average of 55.3. Strong points: Economics and Civic Education; keep building on them.",
+          "principal_remark": "Term average 61.1, GPA 3.25 of 5. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

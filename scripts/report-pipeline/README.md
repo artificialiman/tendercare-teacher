@@ -119,3 +119,35 @@ STUDENT_PASSWORD_FILE=~/school/student-password.txt python3 generate.py --all
 
 After changing the code, regenerate (`--all`) and republish the pages -- a page
 already generated keeps the code it was made with.
+
+## Filling a term from the office scores, with comments
+
+```
+python3 fill_term.py --term 2026-2027-T1   # writes the term into every students/*.json
+python3 generate.py --all                  # renders output/*.html
+```
+
+`fill_term.py` takes the office's record-sheet scores
+(`scripts/scores/term_scores/<term>.json`). On each sheet:
+
+- subjects with both CA and exam are listed, totalled, graded and averaged;
+- subjects with a CA but no exam yet are listed as "Awaiting exam score" and
+  not counted;
+- subjects with no score are left off (not taken by the department, or not
+  done yet);
+- a student with no completed subject keeps the term as not yet digitized.
+
+Comments come from `comments.py`, which holds the comment guide:
+
+- **Principal's comment:** the student's academics over time. It gives the term
+  average and the cumulative GPA out of 5 across every published term (A1 = 5,
+  B2/B3 = 4, C4–C6 = 3, D7 = 2, E8 = 1, F9 = 0), and says whether the GPA rose,
+  fell or held. New students (entry year is this session) get an encouraging
+  comment on their start at Tendercare.
+- **Class Teacher's comment:** the student against the class. It gives the
+  class position by term average out of the students in the arm with a result,
+  compares the student with the class average, and names the strong points
+  (best one or two subjects). The weakest subject is named only for students
+  below the class average.
+
+Edit the wording in `comments.py` and re-run both commands to apply it.

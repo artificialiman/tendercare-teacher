@@ -109,23 +109,36 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Civic Education",
-              "ca": 17,
-              "exam": 27
+              "name": "English Language",
+              "ca": 7,
+              "exam": 8
             },
             {
-              "name": "Agricultural Science",
-              "ca": 8,
-              "exam": null
+              "name": "Mathematics",
+              "ca": 11,
+              "exam": 33
+            },
+            {
+              "name": "Biology",
+              "ca": 6,
+              "exam": 28
             },
             {
               "name": "Livestock",
               "ca": 8,
               "exam": 32
+            },
+            {
+              "name": "Civic Education",
+              "ca": 17,
+              "exam": 27
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Agricultural Science"
+          ],
+          "teacher_remark": "Placed 31st of 31 in the class, below the class average of 65.6. Strong points: Civic Education and Mathematics. English Language needs more work.",
+          "principal_remark": "Term average 35.4, GPA 0.60 of 5. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

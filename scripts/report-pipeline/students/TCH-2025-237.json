@@ -80,18 +80,51 @@
           "digitized": true,
           "subjects": [
             {
-              "name": "Civic Education",
+              "name": "English Language",
               "ca": 17,
-              "exam": 34
+              "exam": 37
+            },
+            {
+              "name": "Mathematics",
+              "ca": 15,
+              "exam": 44
             },
             {
               "name": "Livestock",
               "ca": 17,
               "exam": 48
+            },
+            {
+              "name": "History",
+              "ca": 23,
+              "exam": 26
+            },
+            {
+              "name": "Civic Education",
+              "ca": 17,
+              "exam": 34
+            },
+            {
+              "name": "Yoruba",
+              "ca": 19,
+              "exam": 43
+            },
+            {
+              "name": "CRS",
+              "ca": 22,
+              "exam": 30
+            },
+            {
+              "name": "Literature in English",
+              "ca": 23,
+              "exam": 31
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "Government"
+          ],
+          "teacher_remark": "Placed 23rd of 35 in the class, below the class average of 60.3. Strong points: Livestock and Yoruba. History needs more work.",
+          "principal_remark": "Term average 55.8. Cumulative GPA 3.41 of 5, down from 3.78. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

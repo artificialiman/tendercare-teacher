@@ -35,12 +35,17 @@
             {
               "name": "English Language",
               "ca": 16,
-              "exam": null
+              "exam": 33
             },
             {
-              "name": "Civic Education",
+              "name": "Mathematics",
               "ca": 20,
-              "exam": 52
+              "exam": 25
+            },
+            {
+              "name": "Biology",
+              "ca": 22,
+              "exam": 31
             },
             {
               "name": "Agricultural Science",
@@ -51,10 +56,16 @@
               "name": "Livestock",
               "ca": 18,
               "exam": 38
+            },
+            {
+              "name": "Civic Education",
+              "ca": 20,
+              "exam": 52
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Placed 33rd of 47 in the class, below the class average of 61.7. Strong points: Civic Education and Livestock. Mathematics needs more work.",
+          "principal_remark": "Term average 53.3, GPA 2.67 of 5. Fair; work harder next term."
         },
         {
           "term_name": "Second",

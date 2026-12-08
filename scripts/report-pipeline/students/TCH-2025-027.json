@@ -97,46 +97,50 @@
             {
               "name": "English Language",
               "ca": 28,
-              "exam": null
+              "exam": 22
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
-            },
-            {
-              "name": "Business Studies",
-              "ca": 33,
-              "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 35,
-              "exam": null
+              "exam": 21
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 34,
-              "exam": null
-            },
-            {
-              "name": "History",
-              "ca": 28,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": 30,
-              "exam": null
+              "exam": 7
             },
             {
               "name": "Basic Technology",
               "ca": 33,
-              "exam": null
+              "exam": 26
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 30,
+              "exam": 12
+            },
+            {
+              "name": "Yoruba",
+              "ca": 40,
+              "exam": 34
+            },
+            {
+              "name": "French",
+              "ca": 30,
+              "exam": 25
+            },
+            {
+              "name": "National Values Education",
+              "ca": 35,
+              "exam": 19
             }
           ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [
+            "History",
+            "Business Studies"
+          ],
+          "teacher_remark": "Placed 30th of 33 in the class, below the class average of 70.1. Strong points: Yoruba and Basic Technology. Mathematics needs more work.",
+          "principal_remark": "Term average 52.0, GPA 2.38 of 5. Fair; work harder next term."
         },
         {
           "term_name": "Second",
