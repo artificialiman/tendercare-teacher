@@ -24,7 +24,7 @@
 		{ src: '/office/status/8_best_per_subject.png', alt: 'Best students per subject' }
 	];
 	const WORD: Record<SubjectState, string> = {
-		complete: 'Complete (67%+ of class)',
+		complete: 'Complete (67%+ of students on the sheet)',
 		'exam-partial': 'Exams partly in',
 		'ca-only': 'CA in, exam to come',
 		none: 'Not in yet'
