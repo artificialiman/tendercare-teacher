@@ -21732,6 +21732,106 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208f.json"
   },
   {
+   "student_id": "TCH-2026-030",
+   "subject_id": "irs",
+   "ca": 35,
+   "exam": 47,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-036",
+   "subject_id": "irs",
+   "ca": 19,
+   "exam": 50,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-040",
+   "subject_id": "irs",
+   "ca": 11,
+   "exam": 36,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-041",
+   "subject_id": "irs",
+   "ca": 22,
+   "exam": 47,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-045",
+   "subject_id": "irs",
+   "ca": 35,
+   "exam": 60,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-046",
+   "subject_id": "irs",
+   "ca": 22,
+   "exam": 24,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-047",
+   "subject_id": "irs",
+   "ca": 25,
+   "exam": 60,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-049",
+   "subject_id": "irs",
+   "ca": 12,
+   "exam": 31,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-050",
+   "subject_id": "irs",
+   "ca": 35,
+   "exam": 52,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
+   "student_id": "TCH-2026-057",
+   "subject_id": "irs",
+   "ca": 15,
+   "exam": 35,
+   "ca_at": "2026-12-09T09:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json",
+   "exam_at": "2026-12-09T09:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209b.json"
+  },
+  {
    "student_id": "TCH-2025-118",
    "subject_id": "literature",
    "ca": 27,
@@ -33808,5 +33908,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-08T12:36:15+00:00"
+ "updated": "2026-12-08T12:40:01+00:00"
 }
