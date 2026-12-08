@@ -139,15 +139,14 @@ python3 generate.py --all                  # renders output/*.html
 
 Comments come from `comments.py`, which holds the comment guide:
 
-- **Principal's comment:** the student's academics over time. It gives the term
-  average and the cumulative GPA out of 5 across every published term (A1 = 5,
-  B2/B3 = 4, C4–C6 = 3, D7 = 2, E8 = 1, F9 = 0), and says whether the GPA rose,
-  fell or held. New students (entry year is this session) get an encouraging
+- **Principal's comment:** academics over time, in plain words, no grade
+  points. For a returning student it says "Improved from 62% to 70%",
+  "Dropped from …" or "Steady at …", then one line of advice ("Very good; aim
+  higher."). New students (entry year is this session) get an encouraging
   comment on their start at Tendercare.
-- **Class Teacher's comment:** the student against the class. It gives the
-  class position by term average out of the students in the arm with a result,
-  compares the student with the class average, and names the strong points
-  (best one or two subjects). The weakest subject is named only for students
-  below the class average.
+- **Class Teacher's comment:** the student against the class, never a position
+  or rank: top performer, above the class average, average, below the class
+  average, or needs to improve a lot, with the strong points (best one or two
+  subjects) and, for those below average, the subject that needs more work.
 
 Edit the wording in `comments.py` and re-run both commands to apply it.
