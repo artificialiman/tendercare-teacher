@@ -48,14 +48,18 @@
               "name": "French",
               "ca": 38,
               "exam": 47
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 43
             }
           ],
           "pending_subjects": [
             "History",
             "Horticulture",
             "Business Studies",
-            "Digital Technology",
-            "National Values Education"
+            "Digital Technology"
           ],
           "teacher_remark": "Above the class average this term. Strong points: English Language and Basic Technology; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."

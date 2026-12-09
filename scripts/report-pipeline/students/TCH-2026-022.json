@@ -30,6 +30,11 @@
               "exam": 44
             },
             {
+              "name": "CRS",
+              "ca": 33,
+              "exam": 38
+            },
+            {
               "name": "Physical & Health Education",
               "ca": 37,
               "exam": 41
@@ -43,18 +48,21 @@
               "name": "French",
               "ca": 34,
               "exam": 54
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 58
             }
           ],
           "pending_subjects": [
-            "CRS",
             "History",
             "Horticulture",
             "Business Studies",
             "Digital Technology",
-            "Basic Technology",
-            "National Values Education"
+            "Basic Technology"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: French and Cultural & Creative Arts; more effort will lift the result.",
+          "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and French; more effort will lift the result.",
           "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {

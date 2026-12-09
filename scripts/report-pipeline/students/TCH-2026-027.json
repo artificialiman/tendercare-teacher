@@ -30,6 +30,11 @@
               "exam": 26
             },
             {
+              "name": "CRS",
+              "ca": 40,
+              "exam": 50
+            },
+            {
               "name": "Basic Technology",
               "ca": 36,
               "exam": 59
@@ -43,16 +48,19 @@
               "name": "French",
               "ca": 38,
               "exam": 59
+            },
+            {
+              "name": "National Values Education",
+              "ca": 28,
+              "exam": 57
             }
           ],
           "pending_subjects": [
-            "CRS",
             "History",
             "Horticulture",
             "Business Studies",
             "Digital Technology",
-            "Physical & Health Education",
-            "National Values Education"
+            "Physical & Health Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: French and Basic Technology; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."

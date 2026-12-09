@@ -30,6 +30,11 @@
               "exam": 17
             },
             {
+              "name": "CRS",
+              "ca": 30,
+              "exam": 41
+            },
+            {
               "name": "Basic Technology",
               "ca": 26,
               "exam": 48
@@ -48,17 +53,20 @@
               "name": "French",
               "ca": 32,
               "exam": 40
+            },
+            {
+              "name": "National Values Education",
+              "ca": 31,
+              "exam": 14
             }
           ],
           "pending_subjects": [
-            "CRS",
             "History",
             "Horticulture",
             "Business Studies",
-            "Digital Technology",
-            "National Values Education"
+            "Digital Technology"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: English Language and Basic Technology. Mathematics needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: English Language and Basic Technology. Mathematics needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

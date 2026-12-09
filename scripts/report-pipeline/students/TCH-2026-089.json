@@ -47,17 +47,21 @@
               "name": "French",
               "ca": 32,
               "exam": 40
+            },
+            {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 51
             }
           ],
           "pending_subjects": [
             "History",
             "Horticulture",
             "Business Studies",
-            "Digital Technology",
-            "National Values Education"
+            "Digital Technology"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and Physical & Health Education. Yoruba needs more work.",
-          "principal_remark": "A good start at Tendercare. More effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and National Values Education. Yoruba needs more work.",
+          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {
           "term_name": "Second",

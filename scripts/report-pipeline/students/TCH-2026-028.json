@@ -48,16 +48,20 @@
               "name": "French",
               "ca": 36,
               "exam": 35
+            },
+            {
+              "name": "National Values Education",
+              "ca": 35,
+              "exam": 27
             }
           ],
           "pending_subjects": [
             "History",
             "Horticulture",
             "Business Studies",
-            "Digital Technology",
-            "National Values Education"
+            "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and English Language. Cultural & Creative Arts needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Cultural & Creative Arts needs more work.",
           "principal_remark": "Welcome to Tendercare. A slow start; regular study will improve it."
         },
         {
