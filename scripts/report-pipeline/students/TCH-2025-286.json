@@ -223,7 +223,9 @@
               "exam": 28
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Chemistry"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. English Language needs more work.",
           "principal_remark": "Dropped from 45% to 40%. Poor; parents are invited to see the Principal."
         },

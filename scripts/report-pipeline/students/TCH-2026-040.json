@@ -25,6 +25,11 @@
               "exam": 30
             },
             {
+              "name": "Cultural & Creative Arts",
+              "ca": 28,
+              "exam": 12
+            },
+            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": 38
@@ -48,17 +53,21 @@
               "name": "French",
               "ca": 30,
               "exam": 44
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 13,
+              "exam": 33
             }
           ],
           "pending_subjects": [
-            "Cultural & Creative Arts",
             "History",
             "Horticulture",
             "Business Studies",
             "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and French. Yoruba needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and French. Cultural & Creative Arts needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

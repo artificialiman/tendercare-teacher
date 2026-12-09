@@ -25,6 +25,11 @@
               "exam": 46
             },
             {
+              "name": "Cultural & Creative Arts",
+              "ca": 31,
+              "exam": 30
+            },
+            {
               "name": "CRS",
               "ca": 38,
               "exam": 59
@@ -48,10 +53,14 @@
               "name": "French",
               "ca": 30,
               "exam": 50
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 37,
+              "exam": 46
             }
           ],
           "pending_subjects": [
-            "Cultural & Creative Arts",
             "History",
             "Horticulture",
             "Business Studies",
@@ -59,7 +68,7 @@
             "National Values Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: CRS and Basic Technology; keep building on them.",
-          "principal_remark": "An excellent start at Tendercare. Keep it up."
+          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {
           "term_name": "Second",

@@ -1,0 +1,151 @@
+class,subject,student_id,name,ca,exam,total
+JSS1B,French,TCH-2026-030,Abdulmojeed Aliamin,31,39,70
+JSS1B,French,TCH-2026-031,Awodiya David Oluwadamilola,30,56,86
+JSS1B,French,TCH-2026-032,Alexander Chibuzor,30,50,80
+JSS1B,French,TCH-2026-033,Amos Owen,30,40,70
+JSS1B,French,TCH-2026-034,Elumezie Goodluck,30,43,73
+JSS1B,French,TCH-2026-035,Idowu Samson,30,46,76
+JSS1B,French,TCH-2026-036,Lateef Malik,25,58,83
+JSS1B,French,TCH-2026-037,Ajayi Inioluwa,30,49,79
+JSS1B,French,TCH-2026-038,Oluwaseun Samuel,25,40,65
+JSS1B,French,TCH-2026-039,Okezuoeze Kamsi,30,35,65
+JSS1B,French,TCH-2026-040,Olowu Faruq,30,44,74
+JSS1B,French,TCH-2026-041,Yusuf Abdulwahab,31,40,71
+JSS1B,French,TCH-2026-042,Olusola James,31,42,73
+JSS1B,French,TCH-2026-043,Oyesiji Prosper,30,25,55
+JSS1B,French,TCH-2026-044,Bakare Bamidele,30,30,60
+JSS1B,French,TCH-2026-045,Abdulakeem Aishat,38,40,78
+JSS1B,French,TCH-2026-052,Olumide Sharon,30,40,70
+JSS1B,French,TCH-2026-050,Jimoh Abidat,30,46,76
+JSS1B,French,TCH-2026-056,Shobowalw Faith,31,52,83
+JSS1B,French,TCH-2026-057,Sanni Arafat,30,20,50
+JSS1B,French,TCH-2026-049,Hassan Jazeelat,31,25,56
+JSS1B,French,TCH-2026-051,Law Egbueje Kendra,30,30,60
+JSS1B,French,TCH-2026-046,Ajibola Aishat,25,35,60
+JSS1B,French,TCH-2026-053,Okebiyi Phoebe,30,40,70
+JSS1B,French,TCH-2026-054,Obaoye Dasola,30,35,65
+JSS1B,French,TCH-2026-047,Abdulganiu Misturah,30,44,74
+JSS1B,French,TCH-2026-058,Toki Abigail,31,43,74
+JSS1B,French,TCH-2026-055,Oyebode Mercy,30,40,70
+JSS1B,French,TCH-2026-048,Famakinwa Hannah,25,,
+JSS1B,French,TCH-2026-087,Fakunle Eniola,30,40,70
+JSS1B,CCA,TCH-2026-030,Abdulmojeed Aliamin,32,23,55
+JSS1B,CCA,TCH-2026-031,Awodiya David Oluwadamilola,30,15,45
+JSS1B,CCA,TCH-2026-032,Alexander Chibuzor,31,30,61
+JSS1B,CCA,TCH-2026-033,Amos Owen,30,23,53
+JSS1B,CCA,TCH-2026-034,Elumezie Goodluck,33,16,49
+JSS1B,CCA,TCH-2026-035,Idowu Samson,24,10,34
+JSS1B,CCA,TCH-2026-036,Lateef Malik,34,28,62
+JSS1B,CCA,TCH-2026-037,Ajayi Inioluwa,36,36,72
+JSS1B,CCA,TCH-2026-038,Oluwaseun Samuel,36,16,52
+JSS1B,CCA,TCH-2026-039,Okezuoeze Kamsi,28,25,53
+JSS1B,CCA,TCH-2026-040,Olowu Faruq,28,12,40
+JSS1B,CCA,TCH-2026-041,Yusuf Abdulwahab,28,20,48
+JSS1B,CCA,TCH-2026-042,Olusola James,36,42,78
+JSS1B,CCA,TCH-2026-043,Oyesiji Prosper,28,19,47
+JSS1B,CCA,TCH-2026-044,Bakare Bamidele,34,33,67
+JSS1B,CCA,TCH-2026-045,Abdulakeem Aishat,35,28,63
+JSS1B,CCA,TCH-2026-052,Olumide Sharon,32,32,64
+JSS1B,CCA,TCH-2026-050,Jimoh Abidat,35,36,71
+JSS1B,CCA,TCH-2026-056,Shobowalw Faith,36,38,74
+JSS1B,CCA,TCH-2026-057,Sanni Arafat,27,26,53
+JSS1B,CCA,TCH-2026-049,Hassan Jazeelat,25,10,35
+JSS1B,CCA,TCH-2026-051,Law Egbueje Kendra,26,16,42
+JSS1B,CCA,TCH-2026-046,Ajibola Aishat,25,25,50
+JSS1B,CCA,TCH-2026-053,Okebiyi Phoebe,34,29,63
+JSS1B,CCA,TCH-2026-054,Obaoye Dasola,33,27,60
+JSS1B,CCA,TCH-2026-047,Abdulganiu Misturah,32,42,74
+JSS1B,CCA,TCH-2026-058,Toki Abigail,29,19,48
+JSS1B,CCA,TCH-2026-055,Oyebode Mercy,36,19,55
+JSS1B,CCA,TCH-2026-048,Famakinwa Hannah,31,,
+JSS1B,CCA,TCH-2026-087,Fakunle Eniola,27,35,62
+JSS1B,Intermediate_Science,TCH-2026-053,Okebiyi Phoebe,38,33,71
+JSS1B,Intermediate_Science,TCH-2026-035,Idowu Samson,32,19,51
+JSS1B,Intermediate_Science,TCH-2026-044,Bakare Bamidele,35,48,83
+JSS1B,Intermediate_Science,TCH-2026-040,Olowu Faruq,13,33,46
+JSS1B,Intermediate_Science,TCH-2026-033,Amos Owen,30,41,71
+JSS1B,Intermediate_Science,TCH-2026-032,Alexander Chibuzor,37,46,83
+JSS1B,Intermediate_Science,TCH-2026-051,Law Egbueje Kendra,38,33,71
+JSS1B,Intermediate_Science,TCH-2026-058,Toki Abigail,27,34,61
+JSS1B,Intermediate_Science,TCH-2026-036,Lateef Malik,33,27,60
+JSS1B,Intermediate_Science,TCH-2026-037,Ajayi Inioluwa,36,53,89
+JSS1B,Intermediate_Science,TCH-2026-047,Abdulganiu Misturah,36,48,84
+JSS1B,Intermediate_Science,TCH-2026-056,Shobowalw Faith,38,49,87
+JSS1B,Intermediate_Science,TCH-2026-045,Abdulakeem Aishat,38,55,93
+JSS1B,Intermediate_Science,TCH-2026-030,Abdulmojeed Aliamin,36,42,78
+JSS1B,Intermediate_Science,TCH-2026-039,Okezuoeze Kamsi,37,54,91
+JSS1B,Intermediate_Science,TCH-2026-046,Ajibola Aishat,26,44,70
+JSS1B,Intermediate_Science,TCH-2026-041,Yusuf Abdulwahab,25,36,61
+JSS1B,Intermediate_Science,TCH-2026-042,Olusola James,39,55,94
+JSS1B,Intermediate_Science,TCH-2026-050,Jimoh Abidat,39,42,81
+JSS1B,Intermediate_Science,TCH-2026-043,Oyesiji Prosper,14,28,42
+JSS1B,Intermediate_Science,TCH-2026-049,Hassan Jazeelat,27,22,49
+JSS1B,Intermediate_Science,TCH-2026-087,Fakunle Eniola,35,48,83
+JSS1B,Intermediate_Science,TCH-2026-031,Awodiya David Oluwadamilola,20,25,45
+JSS1B,Intermediate_Science,TCH-2026-038,Oluwaseun Samuel,25,32,57
+JSS1B,Intermediate_Science,TCH-2026-054,Obaoye Dasola,25,41,66
+JSS1B,Intermediate_Science,TCH-2026-034,Elumezie Goodluck,36,34,70
+JSS1B,Intermediate_Science,TCH-2026-052,Olumide Sharon,35,51,86
+JSS1B,Intermediate_Science,TCH-2026-057,Sanni Arafat,23,35,58
+JSS1B,Intermediate_Science,TCH-2026-055,Oyebode Mercy,25,49,74
+JSS1A,Intermediate_Science,TCH-2026-013,Paulinus Godwin,26,18,44
+JSS1A,Intermediate_Science,TCH-2026-025,Owolewa Seun,32,42,74
+JSS1A,Intermediate_Science,TCH-2026-012,Olalere Habeeb,33,46,79
+JSS1A,Intermediate_Science,TCH-2026-029,Sunny Grace,38,54,92
+JSS1A,Intermediate_Science,TCH-2026-024,Ologunore Favour,38,56,94
+JSS1A,Intermediate_Science,TCH-2026-022,James Cherish,31,44,75
+JSS1A,Intermediate_Science,TCH-2026-002,Aduloju Favour,35,54,89
+JSS1A,Intermediate_Science,TCH-2026-011,Odusanya Semilore,34,54,88
+JSS1A,Intermediate_Science,TCH-2026-001,Abraham Babayemi,18,46,64
+JSS1A,Intermediate_Science,TCH-2026-020,Adeboye Victoria,32,34,66
+JSS1A,Intermediate_Science,TCH-2026-009,Joseph Matthew,32,20,52
+JSS1A,Intermediate_Science,TCH-2026-027,Oyewole Temiloluwa,34,52,86
+JSS1A,Intermediate_Science,TCH-2026-028,Sulaimon Amirat,20,24,44
+JSS1A,Intermediate_Science,TCH-2026-017,Amirat Abdulrahman,39,51,90
+JSS1A,Intermediate_Science,TCH-2026-004,Aniebo Onyekachi,34,39,73
+JSS1A,Intermediate_Science,TCH-2026-026,Oyebanji Oluwatobiloba,36,53,89
+JSS1A,Intermediate_Science,TCH-2026-019,Adeyemo Waliat,36,52,88
+JSS1A,Intermediate_Science,TCH-2026-006,Awotoye Anthony,30,34,64
+JSS1A,Intermediate_Science,TCH-2026-101,Odekoya Subomi,29,51,80
+JSS1A,Intermediate_Science,TCH-2026-003,Afuwape Tomiwa,30,46,76
+JSS1A,Intermediate_Science,TCH-2026-016,Lateef Mubaraq,26,51,77
+JSS1A,Intermediate_Science,TCH-2026-023,Mmaduabuchi Cynthia,31,37,68
+JSS1A,Intermediate_Science,TCH-2026-018,Adeboye Imisi,24,27,51
+JSS1A,Intermediate_Science,TCH-2026-007,Benson Ezekiel,28,45,73
+JSS1A,Intermediate_Science,TCH-2026-014,Samuel Divine,28,36,64
+JSS1A,Intermediate_Science,TCH-2026-089,Bello Sulaimon,25,49,74
+JSS1A,Intermediate_Science,TCH-2026-021,Precious Nehmat,25,42,67
+JSS1A,Intermediate_Science,TCH-2026-010,Mustapha Ibrahim,31,42,73
+JSS1A,Intermediate_Science,TCH-2026-005,Atunde Praise,30,53,83
+JSS1A,Intermediate_Science,TCH-2026-008,Folorunsho Boluwatife,30,48,78
+JSS1A,Intermediate_Science,TCH-2026-015,Tiamyu Elijah,30,47,77
+SS3 Science,Chemistry,TCH-2025-289,Oduola Olamide,18,62,80
+SS3 Science,Chemistry,TCH-2025-298,Sandy Karenapuch,23,60,83
+SS3 Science,Chemistry,TCH-2026-117,Alaka Fawas,22,57,79
+SS3 Science,Chemistry,TCH-2025-291,Olagbo Susan,20,42,62
+SS3 Science,Chemistry,TCH-2026-115,Orukpe Glory,25,65,90
+SS3 Science,Chemistry,TCH-2026-116,Fowowe Isabella Abiola,15,53,68
+SS3 Science,Chemistry,TCH-2026-113,Audu Vanessa,21,53,74
+SS3 Science,Chemistry,TCH-2025-281,Enabulele Itohan,25,63,88
+SS3 Science,Chemistry,TCH-2025-272,Adeyemi Adesewa,26,51,77
+SS3 Science,Chemistry,TCH-2025-294,Omotosho Faith,22,44,66
+SS3 Science,Chemistry,TCH-2025-274,Agbo Queen,28,67,95
+SS3 Science,Chemistry,TCH-2025-301,Sulaimon Alimoh,18,39,57
+SS3 Science,Chemistry,TCH-2025-295,Oyebanji Victoria,18,54,72
+SS3 Science,Chemistry,TCH-2025-290,Okwabudike Mercy,23,54,77
+SS3 Science,Chemistry,TCH-2025-299,Sanyaolu Kehinde,30,64,94
+SS3 Science,Chemistry,TCH-2025-292,Olaniyi David,22,62,84
+SS3 Science,Chemistry,TCH-2025-273,Adeyemi Emmanuel,21,55,76
+SS3 Science,Chemistry,TCH-2025-284,Itama Daniel,23,35,58
+SS3 Science,Chemistry,TCH-2025-282,Friday Godspower,,51,
+SS3 Science,Chemistry,TCH-2026-114,Neri Raphael,18,52,70
+SS3 Science,Chemistry,TCH-2025-276,Alejo Samuel,21,66,87
+SS3 Science,Chemistry,TCH-2025-280,Emmanuel Annabel,21,63,84
+SS3 Science,Chemistry,TCH-2025-285,Jimoh Ganiyat,18,40,58
+SS3 Science,Chemistry,TCH-2025-279,Eke Erica,21,59,80
+SS3 Science,Chemistry,TCH-2025-270,Abdullahi Malik,18,40,58
+SS3 Science,Chemistry,TCH-2025-275,Akindutire Iretiola,20,56,76
+SS3 Science,Chemistry,TCH-2025-300,Sanyaolu Taiwo,25,49,74
+SS3 Science,Chemistry,TCH-2025-302,Sunny Mary,26,58,84
+SS3 Science,Chemistry,TCH-2025-286,Mohammed Awwal,,34,
+SS3 Science,Chemistry,TCH-2026-112,Ndubuisi Peter,,48,

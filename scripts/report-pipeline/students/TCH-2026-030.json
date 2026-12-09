@@ -25,6 +25,11 @@
               "exam": 38
             },
             {
+              "name": "Cultural & Creative Arts",
+              "ca": 32,
+              "exam": 23
+            },
+            {
               "name": "Basic Technology",
               "ca": 36,
               "exam": 53
@@ -47,11 +52,15 @@
             {
               "name": "French",
               "ca": 31,
-              "exam": 40
+              "exam": 39
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 36,
+              "exam": 42
             }
           ],
           "pending_subjects": [
-            "Cultural & Creative Arts",
             "History",
             "Horticulture",
             "Business Studies",

@@ -134,7 +134,9 @@
               "exam": 53
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Chemistry"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Livestock. Mathematics needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },

@@ -119,6 +119,11 @@
               "exam": 69
             },
             {
+              "name": "Chemistry",
+              "ca": 30,
+              "exam": 64
+            },
+            {
               "name": "Biology",
               "ca": 28,
               "exam": 63
@@ -137,7 +142,7 @@
           "pending_subjects": [
             "Livestock"
           ],
-          "teacher_remark": "A top performer in the class this term. Strong points: Mathematics and Biology.",
+          "teacher_remark": "A top performer in the class this term. Strong points: Mathematics and Chemistry.",
           "principal_remark": "Excellent; keep it up."
         },
         {

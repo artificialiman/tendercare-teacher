@@ -119,6 +119,11 @@
               "exam": 42
             },
             {
+              "name": "Chemistry",
+              "ca": 15,
+              "exam": 53
+            },
+            {
               "name": "Biology",
               "ca": 13,
               "exam": 27
@@ -137,7 +142,7 @@
           "pending_subjects": [
             "Agricultural Science"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Civic Education and English Language. Biology needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Chemistry. Biology needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

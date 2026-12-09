@@ -58,6 +58,11 @@
               "name": "National Values Education",
               "ca": 33,
               "exam": 51
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 30,
+              "exam": 53
             }
           ],
           "pending_subjects": [

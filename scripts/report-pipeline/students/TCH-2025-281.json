@@ -203,6 +203,11 @@
               "exam": 43
             },
             {
+              "name": "Chemistry",
+              "ca": 25,
+              "exam": 63
+            },
+            {
               "name": "Biology",
               "ca": 23,
               "exam": 39
@@ -224,8 +229,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Livestock; keep building on them.",
-          "principal_remark": "Improved from 68% to 71%. Very good; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Chemistry; keep building on them.",
+          "principal_remark": "Improved from 68% to 73%. Very good; aim higher."
         },
         {
           "term_name": "Second",
