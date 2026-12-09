@@ -15,6 +15,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 40,
+              "exam": 28
+            },
+            {
               "name": "Mathematics",
               "ca": 35,
               "exam": 38
@@ -46,7 +51,6 @@
             }
           ],
           "pending_subjects": [
-            "English Language",
             "Cultural & Creative Arts",
             "History",
             "Horticulture",

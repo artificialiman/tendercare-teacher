@@ -85,6 +85,11 @@
               "exam": 25
             },
             {
+              "name": "Physics",
+              "ca": 17,
+              "exam": 23
+            },
+            {
               "name": "Biology",
               "ca": 2,
               "exam": 23
@@ -107,7 +112,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Livestock and Agricultural Science. Biology needs more work.",
-          "principal_remark": "Dropped from 68% to 50%. Fair; work harder next term."
+          "principal_remark": "Dropped from 68% to 49%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

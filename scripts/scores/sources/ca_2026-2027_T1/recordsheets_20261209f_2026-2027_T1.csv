@@ -1,0 +1,83 @@
+class,subject,student_id,name,ca,exam,total
+JSS1B,English,TCH-2026-030,Abdulmojeed Aliamin,39,27,66
+JSS1B,English,TCH-2026-037,Ajayi Inioluwa,40,36,76
+JSS1B,English,TCH-2026-032,Alexander Chibuzor,39,32,71
+JSS1B,English,TCH-2026-033,Amos Owen,40,32,72
+JSS1B,English,TCH-2026-034,Elumezie Goodluck,40,28,68
+JSS1B,English,TCH-2026-035,Idowu Samson,38,17,55
+JSS1B,English,TCH-2026-036,Lateef Malik,36,24,60
+JSS1B,English,TCH-2026-040,Olowu Faruq,37,25,62
+JSS1B,English,TCH-2026-038,Oluwaseun Samuel,40,22,62
+JSS1B,English,TCH-2026-042,Olusola James,37,46,83
+JSS1B,English,TCH-2026-039,Okezuoeze Kamsi,38,38,76
+JSS1B,English,TCH-2026-043,Oyesiji Prosper,39,,
+JSS1B,English,TCH-2026-041,Yusuf Abdulwahab,39,30,69
+JSS1B,English,TCH-2026-031,Awodiya David Oluwadamilola,39,17,56
+JSS1B,English,TCH-2026-044,Bakare Bamidele,40,32,72
+JSS1B,English,TCH-2026-047,Abdulganiu Misturah,40,46,86
+JSS1B,English,TCH-2026-046,Ajibola Aishat,37,26,63
+JSS1B,English,TCH-2026-045,Abdulakeem Aishat,40,47,87
+JSS1B,English,TCH-2026-049,Hassan Jazeelat,39,26,65
+JSS1B,English,TCH-2026-050,Jimoh Abidat,40,35,75
+JSS1B,English,TCH-2026-051,Law Egbueje Kendra,38,30,68
+JSS1B,English,TCH-2026-054,Obaoye Dasola,38,22,60
+JSS1B,English,TCH-2026-053,Okebiyi Phoebe,37,37,74
+JSS1B,English,TCH-2026-052,Olumide Sharon,38,53,91
+JSS1B,English,TCH-2026-055,Oyebode Mercy,33,24,57
+JSS1B,English,TCH-2026-057,Sanni Arafat,37,29,66
+JSS1B,English,TCH-2026-058,Toki Abigail,37,16,53
+JSS1B,English,TCH-2026-087,Fakunle Eniola,33,31,64
+JSS1B,English,TCH-2026-056,Shobowalw Faith,40,42,82
+SS2 Science,Physics,TCH-2025-197,Ashaye Damilola,29,47,76
+SS2 Science,Physics,TCH-2025-205,Emmanuel Godiva,29,60,89
+SS2 Science,Physics,TCH-2025-233,Sunday Isaac,26,54,80
+SS2 Science,Physics,TCH-2025-225,Oni Ezekiel,27,50,77
+SS2 Science,Physics,TCH-2025-211,Julius-Caleb Okenwan,29,57,86
+SS2 Science,Physics,TCH-2025-195,Alexander Chukwu,22,25,47
+SS2 Science,Physics,TCH-2025-219,Okebugwu Michael,23,42,65
+SS2 Science,Physics,TCH-2025-185,Abimbola Israel,12,36,48
+SS2 Science,Physics,TCH-2025-231,Samuel Benjamin,13,14,27
+SS2 Science,Physics,TCH-2025-201,Balogun Momeen,15,20,35
+SS2 Science,Physics,TCH-2025-198,Ayangbola Damola,19,42,61
+SS2 Science,Physics,TCH-2025-226,Onwuegbule Wisdom,15,31,46
+SS2 Science,Physics,TCH-2025-204,Durosimi Abdullateef,24,35,59
+SS2 Science,Physics,TCH-2025-228,Opeyemi Michael,17,26,43
+SS2 Science,Physics,TCH-2026-078,Akeredolu Abigail,18,23,41
+SS2 Science,Physics,TCH-2025-192,Akinyugha Taiwo,29,57,86
+SS2 Science,Physics,TCH-2025-214,Musa Nimotallahi,27,33,60
+SS2 Science,Physics,TCH-2026-077,Kingsley Wisdom,26,65,91
+SS2 Science,Physics,TCH-2025-218,Okebiyi Blessing,28,36,64
+SS2 Science,Physics,TCH-2025-220,Oladipo Oluwabukola,28,47,75
+SS2 Science,Physics,TCH-2025-208,Ramos Hassanat,22,31,53
+SS2 Science,Physics,TCH-2025-209,Hilary Favour,23,36,59
+SS2 Science,Physics,TCH-2025-217,Ojo Precious,17,27,44
+SS2 Science,Physics,TCH-2026-076,Yusuf Farida Iye,23,33,56
+SS2 Science,Physics,TCH-2025-224,Oluwatoyin Eniola,22,36,58
+SS2 Science,Physics,TCH-2025-227,Opaje Teniola,23,24,47
+SS2 Science,Physics,TCH-2025-189,Ajayi Aminat,19,29,48
+SS2 Science,Physics,TCH-2025-215,Ogbueje Nannette,23,51,74
+SS2 Science,Physics,TCH-2025-187,Adesalu Kamal,17,,
+SS2 Science,Physics,TCH-2025-193,Akoshile Hameedah,26,36,62
+SS2 Science,Physics,TCH-2025-213,Edwin Divine,20,31,51
+SS2 Science,Physics,TCH-2025-223,Olubiyi Olamide,21,27,48
+SS2 Science,Physics,TCH-2025-186,Adebayo Ayomide,21,34,55
+SS2 Science,Physics,TCH-2025-212,Lawal Promise,18,25,43
+SS2 Science,Physics,TCH-2025-199,Bakare Amirat,15,40,55
+SS2 Science,Physics,TCH-2025-206,Fatai Muinat,26,61,87
+SS2 Science,Physics,TCH-2026-079,Inaku Elizabeth,25,43,68
+SS2 Science,Physics,TCH-2025-196,Amos Savior,19,53,72
+SS2 Science,Physics,TCH-2025-190,Ajewole Darasimi,22,27,49
+SS2 Science,Physics,TCH-2025-191,Ajibola Rodiat,19,32,51
+SS2 Science,Physics,TCH-2025-232,Sanusi Farahat,28,55,83
+SS2 Science,Physics,TCH-2025-184,Abdullateef Abdulsalam,23,46,69
+SS2 Science,Physics,TCH-2025-229,Opeyemi Sultan,14,19,33
+SS2 Science,Physics,TCH-2025-221,Olalere Halim,26,32,58
+SS2 Science,Physics,TCH-2025-194,Akpoveta Daniel,22,26,48
+SS2 Science,Physics,TCH-2025-222,Olaniyan Emmanuel,23,31,54
+SS2 Science,Physics,TCH-2025-203,Chukwuemeka Favour,29,46,75
+SS2 Science,Physics,TCH-2025-210,Jimoh Yewande,17,23,40
+SS2 Science,Physics,TCH-2025-200,Bakare Nifemi,16,22,38
+SS2 Science,Physics,TCH-2025-207,Folorunsho Elijah,17,33,50
+SS2 Science,Physics,TCH-2026-080,Babayemi Favour,20,32,52
+SS2 Science,Physics,TCH-2026-081,Olugbode Tajudeen,26,41,67
+SS2 Science,Physics,TCH-2025-216,Ogbonna Joshua,22,,

@@ -80,6 +80,11 @@
               "exam": 33
             },
             {
+              "name": "Physics",
+              "ca": 19,
+              "exam": 29
+            },
+            {
               "name": "Biology",
               "ca": 22.5,
               "exam": 23
@@ -101,8 +106,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Livestock and Agricultural Science; more effort will lift the result.",
-          "principal_remark": "Dropped from 74% to 61%. Good; more effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and Agricultural Science. Biology needs more work.",
+          "principal_remark": "Dropped from 74% to 59%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

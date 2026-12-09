@@ -15,6 +15,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 40,
+              "exam": 42
+            },
+            {
               "name": "Mathematics",
               "ca": 40,
               "exam": 46
@@ -46,7 +51,6 @@
             }
           ],
           "pending_subjects": [
-            "English Language",
             "Cultural & Creative Arts",
             "History",
             "Horticulture",
@@ -54,7 +58,7 @@
             "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "A top performer in the class this term. Strong points: CRS and Basic Technology.",
+          "teacher_remark": "Above the class average this term. Strong points: CRS and Basic Technology; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {

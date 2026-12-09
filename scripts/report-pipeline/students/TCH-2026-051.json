@@ -15,6 +15,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 38,
+              "exam": 30
+            },
+            {
               "name": "Mathematics",
               "ca": 23,
               "exam": 20
@@ -46,7 +51,6 @@
             }
           ],
           "pending_subjects": [
-            "English Language",
             "Cultural & Creative Arts",
             "History",
             "Horticulture",
@@ -54,7 +58,7 @@
             "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Physical & Health Education. Yoruba needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: CRS and English Language. Yoruba needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

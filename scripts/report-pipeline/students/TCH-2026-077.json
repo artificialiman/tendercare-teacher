@@ -100,6 +100,11 @@
               "exam": 55
             },
             {
+              "name": "Physics",
+              "ca": 26,
+              "exam": 65
+            },
+            {
               "name": "Biology",
               "ca": 27.5,
               "exam": 66
@@ -116,7 +121,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Above the class average this term. Strong points: Biology and Mathematics; keep building on them.",
+          "teacher_remark": "A top performer in the class this term. Strong points: Biology and Physics.",
           "principal_remark": "Excellent; keep it up."
         },
         {

@@ -100,6 +100,11 @@
               "exam": 40
             },
             {
+              "name": "Physics",
+              "ca": 18,
+              "exam": 23
+            },
+            {
               "name": "Biology",
               "ca": 8,
               "exam": 22

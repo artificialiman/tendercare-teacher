@@ -43,6 +43,11 @@
               "exam": 35
             },
             {
+              "name": "Physics",
+              "ca": 24,
+              "exam": 35
+            },
+            {
               "name": "Biology",
               "ca": 5,
               "exam": 26
@@ -64,7 +69,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Below the class average this term. Strong points: Livestock and Civic Education. Biology needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and Physics. Biology needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

@@ -80,6 +80,11 @@
               "exam": 37
             },
             {
+              "name": "Physics",
+              "ca": 28,
+              "exam": 47
+            },
+            {
               "name": "Biology",
               "ca": 11,
               "exam": 31
@@ -101,8 +106,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Below the class average this term. Strong points: English Language and Mathematics. Biology needs more work.",
-          "principal_remark": "Dropped from 73% to 59%. Good; more effort will bring better grades."
+          "teacher_remark": "Currently an average performer in the class. Strong points: Physics and English Language; more effort will lift the result.",
+          "principal_remark": "Dropped from 73% to 61%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

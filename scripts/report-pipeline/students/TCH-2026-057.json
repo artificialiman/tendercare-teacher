@@ -15,6 +15,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 37,
+              "exam": 29
+            },
+            {
               "name": "Mathematics",
               "ca": 20,
               "exam": 15
@@ -46,7 +51,6 @@
             }
           ],
           "pending_subjects": [
-            "English Language",
             "Cultural & Creative Arts",
             "History",
             "Horticulture",
@@ -54,7 +58,7 @@
             "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Physical & Health Education. Yoruba needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and English Language. Yoruba needs more work.",
           "principal_remark": "A fair start at Tendercare. Steady work will raise this next term."
         },
         {

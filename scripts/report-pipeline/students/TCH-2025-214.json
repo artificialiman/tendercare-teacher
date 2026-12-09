@@ -73,6 +73,11 @@
               "exam": 55
             },
             {
+              "name": "Physics",
+              "ca": 27,
+              "exam": 33
+            },
+            {
               "name": "Biology",
               "ca": 15,
               "exam": 33
@@ -95,7 +100,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and English Language; keep building on them.",
-          "principal_remark": "Steady at 76%. Excellent; keep it up."
+          "principal_remark": "Dropped from 76% to 73%. Very good; aim higher."
         },
         {
           "term_name": "Second",
