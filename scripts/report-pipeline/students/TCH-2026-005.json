@@ -35,6 +35,11 @@
               "exam": 56
             },
             {
+              "name": "Horticulture",
+              "ca": 37,
+              "exam": 54
+            },
+            {
               "name": "Basic Technology",
               "ca": 24,
               "exam": 58
@@ -67,11 +72,10 @@
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: CRS and English Language; keep building on them.",
+          "teacher_remark": "Above the class average this term. Strong points: CRS and Horticulture; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {

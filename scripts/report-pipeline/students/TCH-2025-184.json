@@ -85,6 +85,11 @@
               "exam": 46
             },
             {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": 47
+            },
+            {
               "name": "Biology",
               "ca": 12,
               "exam": 37
@@ -97,7 +102,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and English Language; more effort will lift the result.",
-          "principal_remark": "Dropped from 73% to 65%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 73% to 65%. Very good; aim higher."
         },
         {
           "term_name": "Second",

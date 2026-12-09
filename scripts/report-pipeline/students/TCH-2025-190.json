@@ -85,6 +85,11 @@
               "exam": 27
             },
             {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": 40
+            },
+            {
               "name": "Biology",
               "ca": 5,
               "exam": 28
@@ -107,7 +112,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: English Language and Livestock. Biology needs more work.",
-          "principal_remark": "Dropped from 67% to 52%. Fair; work harder next term."
+          "principal_remark": "Dropped from 67% to 53%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

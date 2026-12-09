@@ -90,6 +90,11 @@
               "exam": 23
             },
             {
+              "name": "Chemistry",
+              "ca": 12,
+              "exam": 30
+            },
+            {
               "name": "Biology",
               "ca": 2,
               "exam": 23
@@ -112,7 +117,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Livestock and Agricultural Science. Biology needs more work.",
-          "principal_remark": "Dropped from 68% to 49%. Fair; work harder next term."
+          "principal_remark": "Dropped from 68% to 48%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

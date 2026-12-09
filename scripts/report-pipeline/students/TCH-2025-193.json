@@ -70,6 +70,11 @@
               "exam": 36
             },
             {
+              "name": "Chemistry",
+              "ca": 21,
+              "exam": 38
+            },
+            {
               "name": "Biology",
               "ca": 23,
               "exam": 33
@@ -92,7 +97,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: English Language and Livestock; keep building on them.",
-          "principal_remark": "Dropped from 85% to 69%. Very good; aim higher."
+          "principal_remark": "Dropped from 85% to 68%. Very good; aim higher."
         },
         {
           "term_name": "Second",

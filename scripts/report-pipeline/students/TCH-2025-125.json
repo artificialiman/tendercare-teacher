@@ -43,6 +43,11 @@
               "exam": 55
             },
             {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": 66
+            },
+            {
               "name": "Biology",
               "ca": 30,
               "exam": 55
@@ -64,7 +69,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Biology.",
+          "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Chemistry.",
           "principal_remark": "Excellent; keep it up."
         },
         {

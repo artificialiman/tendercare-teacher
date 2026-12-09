@@ -105,6 +105,11 @@
               "exam": 23
             },
             {
+              "name": "Chemistry",
+              "ca": 16,
+              "exam": 24
+            },
+            {
               "name": "Biology",
               "ca": 8,
               "exam": 22
@@ -122,7 +127,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Biology needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "principal_remark": "Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

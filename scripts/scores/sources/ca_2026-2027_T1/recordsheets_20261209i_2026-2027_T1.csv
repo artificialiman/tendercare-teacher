@@ -1,0 +1,131 @@
+class,subject,student_id,name,ca,exam,total
+JSS1A,Horticulture,TCH-2026-001,Abraham Babayemi,33,42,75
+JSS1A,Horticulture,TCH-2026-002,Aduloju Favour,39,52,91
+JSS1A,Horticulture,TCH-2026-003,Afuwape Tomiwa,25,33,58
+JSS1A,Horticulture,TCH-2026-004,Aniebo Onyekachi,29,34,63
+JSS1A,Horticulture,TCH-2026-005,Atunde Praise,37,54,91
+JSS1A,Horticulture,TCH-2026-006,Awotoye Anthony,25,31,56
+JSS1A,Horticulture,TCH-2026-007,Benson Ezekiel,25,27,52
+JSS1A,Horticulture,TCH-2026-008,Folorunsho Boluwatife,30,35,65
+JSS1A,Horticulture,TCH-2026-009,Joseph Matthew,15,27,42
+JSS1A,Horticulture,TCH-2026-010,Mustapha Ibrahim,36,40,76
+JSS1A,Horticulture,TCH-2026-011,Odusanya Semilore,40,49,89
+JSS1A,Horticulture,TCH-2026-012,Olalere Habeeb,32,42,74
+JSS1A,Horticulture,TCH-2026-013,Paulinus Godwin,30,18,48
+JSS1A,Horticulture,TCH-2026-014,Samuel Divine,26,35,61
+JSS1A,Horticulture,TCH-2026-016,Lateef Mubaraq,30,44,74
+JSS1A,Horticulture,TCH-2026-015,Tiamyu Elijah,22,46,68
+JSS1A,Horticulture,TCH-2026-089,Bello Sulaimon,31,41,72
+JSS1A,Horticulture,TCH-2026-101,Odekoya Subomi,31,45,76
+JSS1A,Horticulture,TCH-2026-017,Amirat Abdulrahman,40,50,90
+JSS1A,Horticulture,TCH-2026-018,Adeboye Imisi,25,36,61
+JSS1A,Horticulture,TCH-2026-020,Adeboye Victoria,22,35,57
+JSS1A,Horticulture,TCH-2026-019,Adeyemo Waliat,40,47,87
+JSS1A,Horticulture,TCH-2026-021,Precious Nehmat,32,31,63
+JSS1A,Horticulture,TCH-2026-022,James Cherish,32,57,89
+JSS1A,Horticulture,TCH-2026-023,Mmaduabuchi Cynthia,33,42,75
+JSS1A,Horticulture,TCH-2026-024,Ologunore Favour,40,48,88
+JSS1A,Horticulture,TCH-2026-025,Owolewa Seun,35,36,71
+JSS1A,Horticulture,TCH-2026-026,Oyebanji Oluwatobiloba,38,45,83
+JSS1A,Horticulture,TCH-2026-027,Oyewole Temiloluwa,36,53,89
+JSS1A,Horticulture,TCH-2026-028,Sulaimon Amirat,28,18,46
+JSS1A,Horticulture,TCH-2026-029,Sunny Grace,40,52,92
+SS1 Science,Chemistry,TCH-2025-127,Emmanuel Maxwell,18,43,61
+SS1 Science,Chemistry,TCH-2025-169,Lawal Esther,18,59,77
+SS1 Science,Chemistry,TCH-2025-134,Kolade Idera,18,51,69
+SS1 Science,Chemistry,TCH-2025-160,Akinfe Christianah,28,60,88
+SS1 Science,Chemistry,TCH-2025-142,Olowu Faosiyat,20,43,63
+SS1 Science,Chemistry,TCH-2025-183,Uduakhomo Peace,23,51,74
+SS1 Science,Chemistry,TCH-2025-158,Adewunmi Oluwademilade,23,65,88
+SS1 Science,Chemistry,TCH-2026-072,Dominion Nekabari,20,56,76
+SS1 Science,Chemistry,TCH-2025-141,Olatunji Al-ameen,20,57,77
+SS1 Science,Chemistry,TCH-2025-154,Adebisi Aishat,21,39,60
+SS1 Science,Chemistry,TCH-2025-167,Folorunsho Alexander,10,34,44
+SS1 Science,Chemistry,TCH-2025-173,Olasunkanmi Ayobami,18,36,54
+SS1 Science,Chemistry,TCH-2025-181,Samuel Zainab,18,46,64
+SS1 Science,Chemistry,TCH-2025-182,Soyode Emmanuella,18,32,50
+SS1 Science,Chemistry,TCH-2025-144,Oseni Abdulsamod,25,38,63
+SS1 Science,Chemistry,TCH-2025-177,Oyeniyi David,18,51,69
+SS1 Science,Chemistry,TCH-2025-153,Abdul-Rasaq Somod,13,27,40
+SS1 Science,Chemistry,TCH-2025-152,Yusuff Abdul Sattar,12,26,38
+SS1 Science,Chemistry,TCH-2025-146,Oyewole Israel,10,33,43
+SS1 Science,Chemistry,TCH-2025-179,Rotimi Eniola,5,27,32
+SS1 Science,Chemistry,TCH-2025-172,Olajesu Kayode,12,22,34
+SS1 Science,Chemistry,TCH-2025-150,Wisdom Donald,22,61,83
+SS1 Science,Chemistry,TCH-2025-128,Emmanuel Priscilla,20,36,56
+SS1 Science,Chemistry,TCH-2025-137,Nelson Sonia C.C,25,41,66
+SS1 Science,Chemistry,TCH-2025-180,Samson Loveth,17,57,74
+SS1 Science,Chemistry,TCH-2025-130,Folorunsho Precious,20,38,58
+SS1 Science,Chemistry,TCH-2025-157,Adeniyi Korede,11,42,53
+SS1 Science,Chemistry,TCH-2026-071,Oladeji Abdul-Ganiyu,5,30,35
+SS1 Science,Chemistry,TCH-2026-070,Salimonu Maimuna,15,43,58
+SS1 Science,Chemistry,TCH-2025-129,Fatuki Oluwanifemi,6,23,29
+SS1 Science,Chemistry,TCH-2025-145,Owoyele Ramadan,20,43,63
+SS1 Science,Chemistry,TCH-2025-156,Adebisi Yusuf,18,28,46
+SS1 Science,Chemistry,TCH-2025-125,Balogun Jomiloju,20,66,86
+SS1 Science,Chemistry,TCH-2026-069,Hassan Haniff,8,20,28
+SS1 Science,Chemistry,TCH-2025-159,Agbo Favour,20,56,76
+SS1 Science,Chemistry,TCH-2025-136,Nathaniel David,20,54,74
+SS1 Science,Chemistry,TCH-2025-178,Popoola Aduragbemi,22,40,62
+SS1 Science,Chemistry,TCH-2026-068,Omotosho Elisha,20,60,80
+SS1 Science,Chemistry,TCH-2025-174,Olukotun Feranmi,13,22,35
+SS1 Science,Chemistry,TCH-2026-075,Obaoye Daniel,20,50,70
+SS1 Science,Chemistry,TCH-2025-139,Ogunlana Abdullahi,15,22,37
+SS1 Science,Chemistry,TCH-2026-085,Adamolekun Delight,20,35,55
+SS1 Science,Chemistry,TCH-2026-074,Odunsi Oluwadarasimi,24,56,80
+SS1 Science,Chemistry,TCH-2026-073,Ajayi Toluwase,20,47,67
+SS1 Science,Chemistry,TCH-2025-119,Adeniyi Darasimi,16,32,48
+SS1 Science,Chemistry,TCH-2025-168,Gabriel Peace,16,33,49
+SS2 Science,Chemistry,TCH-2026-081,Olugbode Tajudeen,21,62,83
+SS2 Science,Chemistry,TCH-2025-198,Ayangbola Damola,15,41,56
+SS2 Science,Chemistry,TCH-2025-200,Bakare Nifemi,20,36,56
+SS2 Science,Chemistry,TCH-2025-221,Olalere Halim,18,43,61
+SS2 Science,Chemistry,TCH-2025-216,Ogbonna Joshua,20,,
+SS2 Science,Chemistry,TCH-2025-227,Opaje Teniola,20,,
+SS2 Science,Chemistry,TCH-2025-229,Opeyemi Sultan,20,37,57
+SS2 Science,Chemistry,TCH-2025-184,Abdullateef Abdulsalam,20,47,67
+SS2 Science,Chemistry,TCH-2025-219,Okebugwu Michael,20,48,68
+SS2 Science,Chemistry,TCH-2025-228,Opeyemi Michael,18,43,61
+SS2 Science,Chemistry,TCH-2025-196,Amos Savior,17,44,61
+SS2 Science,Chemistry,TCH-2025-185,Abimbola Israel,18,47,65
+SS2 Science,Chemistry,TCH-2025-195,Alexander Chukwu,18,35,53
+SS2 Science,Chemistry,TCH-2025-190,Ajewole Darasimi,20,40,60
+SS2 Science,Chemistry,TCH-2025-217,Ojo Precious,26,35,61
+SS2 Science,Chemistry,TCH-2025-192,Akinyugha Taiwo,21,59,80
+SS2 Science,Chemistry,TCH-2025-220,Oladipo Oluwabukola,21,49,70
+SS2 Science,Chemistry,TCH-2025-223,Olubiyi Olamide,15,37,52
+SS2 Science,Chemistry,TCH-2025-232,Sanusi Farahat,23,60,83
+SS2 Science,Chemistry,TCH-2025-211,Julius-Caleb Okenwan,26,61,87
+SS2 Science,Chemistry,TCH-2025-209,Hilary Favour,20,39,59
+SS2 Science,Chemistry,TCH-2025-233,Sunday Isaac,20,46,66
+SS2 Science,Chemistry,TCH-2025-193,Akoshile Hameedah,21,38,59
+SS2 Science,Chemistry,TCH-2025-203,Chukwuemeka Favour,26,57,83
+SS2 Science,Chemistry,TCH-2025-215,Ogbueje Nannette,23,44,67
+SS2 Science,Chemistry,TCH-2025-218,Okebiyi Blessing,23,46,69
+SS2 Science,Chemistry,TCH-2025-214,Musa Nimotallahi,25,45,70
+SS2 Science,Chemistry,TCH-2025-231,Samuel Benjamin,13,35,48
+SS2 Science,Chemistry,TCH-2025-204,Durosimi Abdullateef,22,38,60
+SS2 Science,Chemistry,TCH-2026-077,Kingsley Wisdom,18,60,78
+SS2 Science,Chemistry,TCH-2025-208,Ramos Hassanat,20,37,57
+SS2 Science,Chemistry,TCH-2025-222,Olaniyan Emmanuel,12,46,58
+SS2 Science,Chemistry,TCH-2025-225,Oni Ezekiel,20,59,79
+SS2 Science,Chemistry,TCH-2025-213,Edwin Divine,18,41,59
+SS2 Science,Chemistry,TCH-2025-226,Onwuegbule Wisdom,18,45,63
+SS2 Science,Chemistry,TCH-2025-210,Jimoh Yewande,12,30,42
+SS2 Science,Chemistry,TCH-2026-080,Babayemi Favour,13,29,42
+SS2 Science,Chemistry,TCH-2026-079,Inaku Elizabeth,23,50,73
+SS2 Science,Chemistry,TCH-2025-212,Lawal Promise,15,37,52
+SS2 Science,Chemistry,TCH-2026-076,Yusuf Farida Iye,15,50,65
+SS2 Science,Chemistry,TCH-2025-189,Ajayi Aminat,25,39,64
+SS2 Science,Chemistry,TCH-2025-191,Ajibola Rodiat,12,34,46
+SS2 Science,Chemistry,TCH-2025-186,Adebayo Ayomide,15,38,53
+SS2 Science,Chemistry,TCH-2026-078,Akeredolu Abigail,16,24,40
+SS2 Science,Chemistry,TCH-2025-194,Akpoveta Daniel,16,54,70
+SS2 Science,Chemistry,TCH-2025-224,Oluwatoyin Eniola,22,47,69
+SS2 Science,Chemistry,TCH-2025-201,Balogun Momeen,20,39,59
+SS2 Science,Chemistry,TCH-2025-207,Folorunsho Elijah,18,48,66
+SS2 Science,Chemistry,TCH-2025-205,Emmanuel Godiva,28,60,88
+SS2 Science,Chemistry,TCH-2025-197,Ashaye Damilola,25,58,83
+SS2 Science,Chemistry,TCH-2025-206,Fatai Muinat,22,59,81
+SS2 Science,Chemistry,TCH-2025-187,Adesalu Kamal,18,,
+SS2 Science,Chemistry,TCH-2025-199,Bakare Amirat,18,42,60

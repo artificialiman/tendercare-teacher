@@ -90,6 +90,11 @@
               "exam": 36
             },
             {
+              "name": "Chemistry",
+              "ca": 22,
+              "exam": 47
+            },
+            {
               "name": "Biology",
               "ca": 25.5,
               "exam": 33

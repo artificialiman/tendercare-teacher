@@ -85,6 +85,11 @@
               "exam": 29
             },
             {
+              "name": "Chemistry",
+              "ca": 25,
+              "exam": 39
+            },
+            {
               "name": "Biology",
               "ca": 22.5,
               "exam": 23
@@ -107,7 +112,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and Agricultural Science. Biology needs more work.",
-          "principal_remark": "Dropped from 74% to 59%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 74% to 60%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

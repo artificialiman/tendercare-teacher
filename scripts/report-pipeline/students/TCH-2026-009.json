@@ -35,6 +35,11 @@
               "exam": 35
             },
             {
+              "name": "Horticulture",
+              "ca": 15,
+              "exam": 27
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 42

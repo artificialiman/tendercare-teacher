@@ -38,6 +38,11 @@
               "exam": 32
             },
             {
+              "name": "Chemistry",
+              "ca": 12,
+              "exam": 22
+            },
+            {
               "name": "Biology",
               "ca": 10,
               "exam": 41
@@ -55,7 +60,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Biology. Livestock needs more work.",
-          "principal_remark": "Below average; parents should monitor study at home."
+          "principal_remark": "Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

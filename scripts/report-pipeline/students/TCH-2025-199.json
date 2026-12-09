@@ -75,6 +75,11 @@
               "exam": 40
             },
             {
+              "name": "Chemistry",
+              "ca": 18,
+              "exam": 42
+            },
+            {
               "name": "Agricultural Science",
               "ca": 20,
               "exam": 45
@@ -92,7 +97,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: English Language and Livestock; more effort will lift the result.",
-          "principal_remark": "Dropped from 68% to 65%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 68% to 64%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

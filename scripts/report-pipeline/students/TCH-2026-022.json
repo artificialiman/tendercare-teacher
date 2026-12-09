@@ -35,6 +35,11 @@
               "exam": 38
             },
             {
+              "name": "Horticulture",
+              "ca": 32,
+              "exam": 57
+            },
+            {
               "name": "Physical & Health Education",
               "ca": 37,
               "exam": 41
@@ -62,12 +67,11 @@
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
             "Business Studies",
             "Digital Technology",
             "Basic Technology"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and French; more effort will lift the result.",
+          "teacher_remark": "Above the class average this term. Strong points: National Values Education and Horticulture; keep building on them.",
           "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {

@@ -48,6 +48,11 @@
               "exam": 20
             },
             {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": 39
+            },
+            {
               "name": "Biology",
               "ca": 9,
               "exam": 21
@@ -69,7 +74,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Biology needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Chemistry. Biology needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

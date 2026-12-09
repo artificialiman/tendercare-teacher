@@ -48,6 +48,11 @@
               "exam": 55
             },
             {
+              "name": "Chemistry",
+              "ca": 23,
+              "exam": 60
+            },
+            {
               "name": "Agricultural Science",
               "ca": 28,
               "exam": 55

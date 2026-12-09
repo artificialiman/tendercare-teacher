@@ -7286,6 +7286,840 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207b.json"
   },
   {
+   "student_id": "TCH-2025-119",
+   "subject_id": "chemistry",
+   "ca": 16,
+   "exam": 32,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-125",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 66,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-127",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 43,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-128",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 36,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-129",
+   "subject_id": "chemistry",
+   "ca": 6,
+   "exam": 23,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-130",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 38,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-134",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 51,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-136",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 54,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-137",
+   "subject_id": "chemistry",
+   "ca": 25,
+   "exam": 41,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-139",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 22,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-141",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 57,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-142",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 43,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-144",
+   "subject_id": "chemistry",
+   "ca": 25,
+   "exam": 38,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-145",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 43,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-146",
+   "subject_id": "chemistry",
+   "ca": 10,
+   "exam": 33,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-150",
+   "subject_id": "chemistry",
+   "ca": 22,
+   "exam": 61,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-152",
+   "subject_id": "chemistry",
+   "ca": 12,
+   "exam": 26,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-153",
+   "subject_id": "chemistry",
+   "ca": 13,
+   "exam": 27,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-154",
+   "subject_id": "chemistry",
+   "ca": 21,
+   "exam": 39,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-156",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 28,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-157",
+   "subject_id": "chemistry",
+   "ca": 11,
+   "exam": 42,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-158",
+   "subject_id": "chemistry",
+   "ca": 23,
+   "exam": 65,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-159",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 56,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-160",
+   "subject_id": "chemistry",
+   "ca": 28,
+   "exam": 60,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-167",
+   "subject_id": "chemistry",
+   "ca": 10,
+   "exam": 34,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-168",
+   "subject_id": "chemistry",
+   "ca": 16,
+   "exam": 33,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-169",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 59,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-172",
+   "subject_id": "chemistry",
+   "ca": 12,
+   "exam": 22,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-173",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 36,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-174",
+   "subject_id": "chemistry",
+   "ca": 13,
+   "exam": 22,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-177",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 51,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-178",
+   "subject_id": "chemistry",
+   "ca": 22,
+   "exam": 40,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-179",
+   "subject_id": "chemistry",
+   "ca": 5,
+   "exam": 27,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-180",
+   "subject_id": "chemistry",
+   "ca": 17,
+   "exam": 57,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-181",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 46,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-182",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 32,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-183",
+   "subject_id": "chemistry",
+   "ca": 23,
+   "exam": 51,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-184",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 47,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-185",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 47,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-186",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 38,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-187",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": null,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-189",
+   "subject_id": "chemistry",
+   "ca": 25,
+   "exam": 39,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-190",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 40,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-191",
+   "subject_id": "chemistry",
+   "ca": 12,
+   "exam": 34,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-192",
+   "subject_id": "chemistry",
+   "ca": 21,
+   "exam": 59,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-193",
+   "subject_id": "chemistry",
+   "ca": 21,
+   "exam": 38,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-194",
+   "subject_id": "chemistry",
+   "ca": 16,
+   "exam": 54,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-195",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 35,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-196",
+   "subject_id": "chemistry",
+   "ca": 17,
+   "exam": 44,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-197",
+   "subject_id": "chemistry",
+   "ca": 25,
+   "exam": 58,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-198",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 41,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-199",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 42,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-200",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 36,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-201",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 39,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-203",
+   "subject_id": "chemistry",
+   "ca": 26,
+   "exam": 57,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-204",
+   "subject_id": "chemistry",
+   "ca": 22,
+   "exam": 38,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-205",
+   "subject_id": "chemistry",
+   "ca": 28,
+   "exam": 60,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-206",
+   "subject_id": "chemistry",
+   "ca": 22,
+   "exam": 59,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-207",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 48,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-208",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 37,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-209",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 39,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-210",
+   "subject_id": "chemistry",
+   "ca": 12,
+   "exam": 30,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-211",
+   "subject_id": "chemistry",
+   "ca": 26,
+   "exam": 61,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-212",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 37,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-213",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 41,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-214",
+   "subject_id": "chemistry",
+   "ca": 25,
+   "exam": 45,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-215",
+   "subject_id": "chemistry",
+   "ca": 23,
+   "exam": 44,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-216",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": null,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-217",
+   "subject_id": "chemistry",
+   "ca": 26,
+   "exam": 35,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-218",
+   "subject_id": "chemistry",
+   "ca": 23,
+   "exam": 46,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-219",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 48,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-220",
+   "subject_id": "chemistry",
+   "ca": 21,
+   "exam": 49,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-221",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 43,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-222",
+   "subject_id": "chemistry",
+   "ca": 12,
+   "exam": 46,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-223",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 37,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-224",
+   "subject_id": "chemistry",
+   "ca": 22,
+   "exam": 47,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-225",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 59,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-226",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 45,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-227",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": null,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-228",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 43,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-229",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 37,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-231",
+   "subject_id": "chemistry",
+   "ca": 13,
+   "exam": 35,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-232",
+   "subject_id": "chemistry",
+   "ca": 23,
+   "exam": 60,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2025-233",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 46,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
    "student_id": "TCH-2025-270",
    "subject_id": "chemistry",
    "ca": 18,
@@ -7520,6 +8354,156 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209h.json",
    "exam_at": "2026-12-09T16:00:00.000Z",
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209h.json"
+  },
+  {
+   "student_id": "TCH-2026-068",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 60,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-069",
+   "subject_id": "chemistry",
+   "ca": 8,
+   "exam": 20,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-070",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 43,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-071",
+   "subject_id": "chemistry",
+   "ca": 5,
+   "exam": 30,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-072",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 56,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-073",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 47,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-074",
+   "subject_id": "chemistry",
+   "ca": 24,
+   "exam": 56,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-075",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 50,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-076",
+   "subject_id": "chemistry",
+   "ca": 15,
+   "exam": 50,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-077",
+   "subject_id": "chemistry",
+   "ca": 18,
+   "exam": 60,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-078",
+   "subject_id": "chemistry",
+   "ca": 16,
+   "exam": 24,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-079",
+   "subject_id": "chemistry",
+   "ca": 23,
+   "exam": 50,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-080",
+   "subject_id": "chemistry",
+   "ca": 13,
+   "exam": 29,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-081",
+   "subject_id": "chemistry",
+   "ca": 21,
+   "exam": 62,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-085",
+   "subject_id": "chemistry",
+   "ca": 20,
+   "exam": 35,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-112",
@@ -21843,225 +22827,291 @@
    "student_id": "TCH-2026-001",
    "subject_id": "horticulture",
    "ca": 33,
-   "exam": null,
+   "exam": 42,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-002",
    "subject_id": "horticulture",
    "ca": 39,
-   "exam": null,
+   "exam": 52,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-003",
    "subject_id": "horticulture",
    "ca": 25,
-   "exam": null,
+   "exam": 33,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-004",
    "subject_id": "horticulture",
    "ca": 29,
-   "exam": null,
+   "exam": 34,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-005",
    "subject_id": "horticulture",
    "ca": 37,
-   "exam": null,
+   "exam": 54,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-006",
    "subject_id": "horticulture",
    "ca": 25,
-   "exam": null,
+   "exam": 31,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-007",
    "subject_id": "horticulture",
    "ca": 25,
-   "exam": null,
+   "exam": 27,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-008",
    "subject_id": "horticulture",
    "ca": 30,
-   "exam": null,
+   "exam": 35,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
+  },
+  {
+   "student_id": "TCH-2026-009",
+   "subject_id": "horticulture",
+   "ca": 15,
+   "exam": 27,
+   "ca_at": "2026-12-09T17:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-010",
    "subject_id": "horticulture",
    "ca": 36,
-   "exam": null,
+   "exam": 40,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-011",
    "subject_id": "horticulture",
    "ca": 40,
-   "exam": null,
+   "exam": 49,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-012",
    "subject_id": "horticulture",
    "ca": 32,
-   "exam": null,
+   "exam": 42,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-013",
    "subject_id": "horticulture",
    "ca": 30,
-   "exam": null,
+   "exam": 18,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-014",
    "subject_id": "horticulture",
    "ca": 26,
-   "exam": null,
+   "exam": 35,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-015",
    "subject_id": "horticulture",
    "ca": 22,
-   "exam": null,
+   "exam": 46,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-016",
    "subject_id": "horticulture",
    "ca": 30,
-   "exam": null,
+   "exam": 44,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-017",
    "subject_id": "horticulture",
    "ca": 40,
-   "exam": null,
+   "exam": 50,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-018",
    "subject_id": "horticulture",
    "ca": 25,
-   "exam": null,
+   "exam": 36,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-019",
    "subject_id": "horticulture",
    "ca": 40,
-   "exam": null,
+   "exam": 47,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-020",
    "subject_id": "horticulture",
    "ca": 22,
-   "exam": null,
+   "exam": 35,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-021",
    "subject_id": "horticulture",
    "ca": 32,
-   "exam": null,
+   "exam": 31,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-022",
    "subject_id": "horticulture",
    "ca": 32,
-   "exam": null,
+   "exam": 57,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-023",
    "subject_id": "horticulture",
    "ca": 33,
-   "exam": null,
+   "exam": 42,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-024",
    "subject_id": "horticulture",
    "ca": 40,
-   "exam": null,
+   "exam": 48,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-025",
    "subject_id": "horticulture",
    "ca": 35,
-   "exam": null,
+   "exam": 36,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-026",
    "subject_id": "horticulture",
    "ca": 38,
-   "exam": null,
+   "exam": 45,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-027",
    "subject_id": "horticulture",
    "ca": 36,
-   "exam": null,
+   "exam": 53,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-028",
    "subject_id": "horticulture",
    "ca": 28,
-   "exam": null,
+   "exam": 18,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-029",
    "subject_id": "horticulture",
    "ca": 40,
-   "exam": null,
+   "exam": 52,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-030",
@@ -22307,9 +23357,11 @@
    "student_id": "TCH-2026-089",
    "subject_id": "horticulture",
    "ca": 31,
-   "exam": null,
+   "exam": 41,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-094",
@@ -22339,9 +23391,11 @@
    "student_id": "TCH-2026-101",
    "subject_id": "horticulture",
    "ca": 31,
-   "exam": null,
+   "exam": 45,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-09T17:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
    "student_id": "TCH-2026-102",
@@ -36990,5 +38044,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-09T12:50:04+00:00"
+ "updated": "2026-12-09T13:03:37+00:00"
 }

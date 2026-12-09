@@ -75,6 +75,11 @@
               "exam": 31
             },
             {
+              "name": "Chemistry",
+              "ca": 18,
+              "exam": 41
+            },
+            {
               "name": "Agricultural Science",
               "ca": 18,
               "exam": 42
