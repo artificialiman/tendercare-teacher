@@ -35,9 +35,19 @@
               "exam": 41
             },
             {
+              "name": "History",
+              "ca": 25,
+              "exam": 28
+            },
+            {
               "name": "Horticulture",
               "ca": 22,
               "exam": 35
+            },
+            {
+              "name": "Business Studies",
+              "ca": 34,
+              "exam": 52
             },
             {
               "name": "Basic Technology",
@@ -71,11 +81,9 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: English Language and Basic Technology. Mathematics needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and English Language. Mathematics needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

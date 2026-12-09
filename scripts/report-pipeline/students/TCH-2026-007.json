@@ -35,9 +35,19 @@
               "exam": 30
             },
             {
+              "name": "History",
+              "ca": 31,
+              "exam": 18
+            },
+            {
               "name": "Horticulture",
               "ca": 25,
               "exam": 27
+            },
+            {
+              "name": "Business Studies",
+              "ca": 33,
+              "exam": 42
             },
             {
               "name": "Basic Technology",
@@ -71,11 +81,9 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Intermediate Science. Yoruba needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Business Studies. Yoruba needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

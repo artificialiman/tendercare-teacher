@@ -35,9 +35,19 @@
               "exam": 41
             },
             {
+              "name": "History",
+              "ca": 25,
+              "exam": 9
+            },
+            {
               "name": "Horticulture",
               "ca": 30,
               "exam": 18
+            },
+            {
+              "name": "Business Studies",
+              "ca": 33,
+              "exam": 23
             },
             {
               "name": "Basic Technology",
@@ -71,8 +81,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and CRS. Mathematics needs more work.",

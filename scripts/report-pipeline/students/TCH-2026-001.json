@@ -35,9 +35,19 @@
               "exam": 55
             },
             {
+              "name": "History",
+              "ca": 35,
+              "exam": 39
+            },
+            {
               "name": "Horticulture",
               "ca": 33,
               "exam": 42
+            },
+            {
+              "name": "Business Studies",
+              "ca": 36,
+              "exam": 45
             },
             {
               "name": "Basic Technology",
@@ -71,8 +81,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Basic Technology and CRS; more effort will lift the result.",

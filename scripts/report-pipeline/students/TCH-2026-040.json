@@ -30,6 +30,11 @@
               "exam": 12
             },
             {
+              "name": "Business Studies",
+              "ca": 39,
+              "exam": 40
+            },
+            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": 38
@@ -63,11 +68,10 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and French. Cultural & Creative Arts needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Basic Technology. Cultural & Creative Arts needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

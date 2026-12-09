@@ -30,6 +30,11 @@
               "exam": 57
             },
             {
+              "name": "Business Studies",
+              "ca": 36,
+              "exam": 49
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 58
@@ -59,12 +64,11 @@
             "Mathematics",
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology",
             "National Values Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and CRS; keep building on them.",
-          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
+          "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {
           "term_name": "Second",

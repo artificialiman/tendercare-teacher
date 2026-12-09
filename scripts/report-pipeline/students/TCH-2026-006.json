@@ -35,9 +35,19 @@
               "exam": 46
             },
             {
+              "name": "History",
+              "ca": 25,
+              "exam": 24
+            },
+            {
               "name": "Horticulture",
               "ca": 25,
               "exam": 31
+            },
+            {
+              "name": "Business Studies",
+              "ca": 35,
+              "exam": 39
             },
             {
               "name": "Basic Technology",
@@ -71,8 +81,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Basic Technology and CRS. Yoruba needs more work.",

@@ -30,9 +30,19 @@
               "exam": 4
             },
             {
+              "name": "History",
+              "ca": 33,
+              "exam": 14
+            },
+            {
               "name": "Horticulture",
               "ca": 28,
               "exam": 18
+            },
+            {
+              "name": "Business Studies",
+              "ca": 36,
+              "exam": 38
             },
             {
               "name": "Basic Technology",
@@ -43,6 +53,11 @@
               "name": "Physical & Health Education",
               "ca": 24,
               "exam": 8
+            },
+            {
+              "name": "IRS",
+              "ca": 2,
+              "exam": 15
             },
             {
               "name": "Yoruba",
@@ -66,11 +81,9 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Cultural & Creative Arts needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and French. IRS needs more work.",
           "principal_remark": "Welcome to Tendercare. A slow start; regular study will improve it."
         },
         {

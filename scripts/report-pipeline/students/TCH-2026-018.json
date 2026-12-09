@@ -35,6 +35,11 @@
               "exam": 35
             },
             {
+              "name": "History",
+              "ca": 30,
+              "exam": 23
+            },
+            {
               "name": "Horticulture",
               "ca": 25,
               "exam": 36
@@ -71,7 +76,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies",
             "Digital Technology"
           ],

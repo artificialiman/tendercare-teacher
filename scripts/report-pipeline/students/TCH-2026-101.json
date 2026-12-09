@@ -29,9 +29,19 @@
               "exam": 37
             },
             {
+              "name": "History",
+              "ca": 31,
+              "exam": 36
+            },
+            {
               "name": "Horticulture",
               "ca": 31,
               "exam": 45
+            },
+            {
+              "name": "Business Studies",
+              "ca": 36,
+              "exam": 49
             },
             {
               "name": "Basic Technology",
@@ -42,6 +52,11 @@
               "name": "Physical & Health Education",
               "ca": 34,
               "exam": 28
+            },
+            {
+              "name": "IRS",
+              "ca": 2,
+              "exam": 37
             },
             {
               "name": "Yoruba",
@@ -65,11 +80,9 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and English Language; more effort will lift the result.",
+          "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and Business Studies; more effort will lift the result.",
           "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {

@@ -30,9 +30,19 @@
               "exam": 38
             },
             {
+              "name": "History",
+              "ca": 40,
+              "exam": 51
+            },
+            {
               "name": "Horticulture",
               "ca": 40,
               "exam": 47
+            },
+            {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": 54
             },
             {
               "name": "Basic Technology",
@@ -43,6 +53,11 @@
               "name": "Physical & Health Education",
               "ca": 34,
               "exam": 46
+            },
+            {
+              "name": "IRS",
+              "ca": 26,
+              "exam": 55
             },
             {
               "name": "Yoruba",
@@ -66,8 +81,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and French; keep building on them.",

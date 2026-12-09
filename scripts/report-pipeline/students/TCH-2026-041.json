@@ -30,6 +30,11 @@
               "exam": 20
             },
             {
+              "name": "Business Studies",
+              "ca": 38,
+              "exam": 32
+            },
+            {
               "name": "Basic Technology",
               "ca": 35,
               "exam": 51
@@ -63,7 +68,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology",
             "National Values Education"
           ],

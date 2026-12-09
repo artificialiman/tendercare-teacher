@@ -35,9 +35,19 @@
               "exam": 52
             },
             {
+              "name": "History",
+              "ca": 35,
+              "exam": 36
+            },
+            {
               "name": "Horticulture",
               "ca": 35,
               "exam": 36
+            },
+            {
+              "name": "Business Studies",
+              "ca": 39,
+              "exam": 48
             },
             {
               "name": "Basic Technology",
@@ -71,11 +81,9 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: CRS and Basic Technology; more effort will lift the result.",
+          "teacher_remark": "Currently an average performer in the class. Strong points: Business Studies and CRS; more effort will lift the result.",
           "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {

@@ -30,6 +30,11 @@
               "exam": 40
             },
             {
+              "name": "Business Studies",
+              "ca": 39,
+              "exam": 38
+            },
+            {
               "name": "Basic Technology",
               "ca": 24,
               "exam": 47
@@ -59,11 +64,10 @@
             "English Language",
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Basic Technology. Intermediate Science needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: CRS and Business Studies. Intermediate Science needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {
