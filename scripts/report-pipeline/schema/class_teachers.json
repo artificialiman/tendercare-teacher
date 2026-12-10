@@ -1,14 +1,14 @@
 {
-  "JSS1A": null,
-  "JSS1B": null,
-  "JSS2A": null,
-  "JSS2B": null,
-  "JSS3A": null,
-  "JSS3B": null,
-  "SS1 Science": null,
-  "SS1 Actuarial": null,
-  "SS2 Science": null,
-  "SS2 Actuarial": null,
-  "SS3 Science": null,
-  "SS3 Actuarial": null
+  "JSS1A": "Mrs A.A",
+  "JSS1B": "Mrs A.M",
+  "JSS2A": "Mrs V.O",
+  "JSS2B": "D.K.O",
+  "JSS3A": "A.S.V",
+  "JSS3B": "Mr A.A",
+  "SS1 Science": "Mrs O.B",
+  "SS1 Actuarial": "Mrs R.O",
+  "SS2 Science": "Mr Tony",
+  "SS2 Actuarial": "Mr Iman",
+  "SS3 Science": "Mr A.S",
+  "SS3 Actuarial": "Pst Dada"
 }
