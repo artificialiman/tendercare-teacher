@@ -181,4 +181,4 @@ Principal's signature line stays blank until the signature is supplied.
 
 ## PDF report sheets for the office
 
-`python3 topdf.py ../../../tendercare-portal/static/reports <out_dir> <ids.txt>` prints each listed student's portal page (no access gate, current term only, via the page's print styles) to an A4 PDF with headless Chrome, shrinking the scale until it fits on one page. The office receives these PDFs, zipped in one folder per class and named "Name ID.pdf" (held-back students from `heldback.py` excluded) — not HTML, CSV or spreadsheets.
+`python3 topdf.py ../../../tendercare-portal/static/reports <out_dir> <ids.txt>` prints each listed student's portal page (no access gate, current term only) to a full A4 page: 7 mm border, card full width, table rows padded so the content reaches the bottom, one page each. The office receives these PDFs, zipped in one folder per class and named "Name ID.pdf" (JSS1–JSS3 only; held-back students from `heldback.py` excluded and listed in the register) — not HTML, CSV or spreadsheets.
