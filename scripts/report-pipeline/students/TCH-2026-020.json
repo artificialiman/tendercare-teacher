@@ -50,6 +50,11 @@
               "exam": 52
             },
             {
+              "name": "Digital Technology",
+              "ca": 26,
+              "exam": 33
+            },
+            {
               "name": "Basic Technology",
               "ca": 26,
               "exam": 48
@@ -78,16 +83,9 @@
               "name": "Intermediate Science",
               "ca": 32,
               "exam": 34
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 26,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and English Language. Mathematics needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },

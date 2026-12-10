@@ -97,19 +97,17 @@
               "exam": 25
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 22
+            },
+            {
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 10
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 20,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Cultural & Creative Arts and National Values Education. Physical & Health Education needs more work.",
           "principal_remark": "Poor; parents are invited to see the Principal."
         },

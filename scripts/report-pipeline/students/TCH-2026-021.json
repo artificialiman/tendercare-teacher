@@ -45,6 +45,11 @@
               "exam": 48
             },
             {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 30,
               "exam": 51
@@ -78,16 +83,9 @@
               "name": "Intermediate Science",
               "ca": 25,
               "exam": 42
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Basic Technology and Business Studies. IRS needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },

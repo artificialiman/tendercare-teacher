@@ -125,6 +125,11 @@
               "exam": 17
             },
             {
+              "name": "Digital Technology",
+              "ca": 19,
+              "exam": 17
+            },
+            {
               "name": "Basic Technology",
               "ca": 35,
               "exam": 26
@@ -163,17 +168,11 @@
               "name": "Horticulture",
               "ca": 30,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 19,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Intermediate Science needs more work.",
           "principal_remark": "Dropped from 58% to 44%. Below average; parents should monitor study at home."

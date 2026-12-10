@@ -45,6 +45,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": 56
+            },
+            {
               "name": "Basic Technology",
               "ca": 12,
               "exam": 23
@@ -78,18 +83,11 @@
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 24
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and French. IRS needs more work.",
-          "principal_remark": "Welcome to Tendercare. A slow start; regular study will improve it."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Business Studies. IRS needs more work.",
+          "principal_remark": "A fair start at Tendercare. Steady work will raise this next term."
         },
         {
           "term_name": "Second",

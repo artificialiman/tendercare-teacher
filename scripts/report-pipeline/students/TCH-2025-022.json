@@ -115,6 +115,11 @@
               "exam": 25
             },
             {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 31
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 27
@@ -123,6 +128,11 @@
               "name": "Physical & Health Education",
               "ca": 21,
               "exam": 13
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
             },
             {
               "name": "Yoruba",
@@ -148,20 +158,14 @@
               "name": "Horticulture",
               "ca": 25,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "English Language",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and Basic Technology. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Below average; parents should monitor study at home."
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and French. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

@@ -130,6 +130,11 @@
               "exam": 13
             },
             {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
+            },
+            {
               "name": "Yoruba",
               "ca": 5,
               "exam": 24
@@ -140,21 +145,19 @@
               "exam": 20
             },
             {
+              "name": "Digital Technology",
+              "ca": 21,
+              "exam": 52
+            },
+            {
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 8
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 21,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: English Language and National Values Education. Intermediate Science needs more work.",
-          "principal_remark": "Dropped from 58% to 39%. Poor; parents are invited to see the Principal."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and English Language. Intermediate Science needs more work.",
+          "principal_remark": "Dropped from 58% to 43%. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

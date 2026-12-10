@@ -58,6 +58,11 @@
               "exam": 24
             },
             {
+              "name": "Digital Technology",
+              "ca": 13,
+              "exam": 20
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 32
@@ -81,18 +86,11 @@
               "name": "National Values Education",
               "ca": 27,
               "exam": 46
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 13,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: CRS and National Values Education. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: CRS and National Values Education. Digital Technology needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

@@ -120,6 +120,11 @@
               "exam": 26
             },
             {
+              "name": "Digital Technology",
+              "ca": 34,
+              "exam": 11
+            },
+            {
               "name": "Basic Technology",
               "ca": 37,
               "exam": 20
@@ -128,6 +133,11 @@
               "name": "Physical & Health Education",
               "ca": 22,
               "exam": 12
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
             },
             {
               "name": "Yoruba",
@@ -153,20 +163,14 @@
               "name": "Horticulture",
               "ca": 35,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 34,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and National Values Education. Physical & Health Education needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

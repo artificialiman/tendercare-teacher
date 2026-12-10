@@ -130,6 +130,11 @@
               "exam": 53
             },
             {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 60
+            },
+            {
               "name": "Yoruba",
               "ca": 31,
               "exam": 55
@@ -140,21 +145,19 @@
               "exam": 40
             },
             {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": 52
+            },
+            {
               "name": "Intermediate Science",
               "ca": 37,
               "exam": 50
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 35,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Physical & Health Education and English Language; keep building on them.",
-          "principal_remark": "Dropped from 85% to 81%. Excellent; keep it up."
+          "principal_remark": "Dropped from 84% to 81%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

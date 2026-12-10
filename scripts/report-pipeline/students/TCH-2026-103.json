@@ -58,6 +58,11 @@
               "exam": 36
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 27
+            },
+            {
               "name": "Basic Technology",
               "ca": 24,
               "exam": 24
@@ -96,17 +101,11 @@
               "name": "Horticulture",
               "ca": 27,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 25,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Cultural & Creative Arts needs more work.",
           "principal_remark": "Fair; work harder next term."

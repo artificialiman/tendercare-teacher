@@ -145,21 +145,19 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 24,
+              "exam": 31
+            },
+            {
               "name": "Intermediate Science",
               "ca": 19,
               "exam": 17
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 24,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
-          "principal_remark": "Dropped from 58% to 40%. Below average; parents should monitor study at home."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: French and Digital Technology. CRS needs more work.",
+          "principal_remark": "Dropped from 58% to 42%. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

@@ -53,6 +53,11 @@
               "exam": 52
             },
             {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": 47
+            },
+            {
               "name": "Basic Technology",
               "ca": 37,
               "exam": 58
@@ -61,6 +66,11 @@
               "name": "Physical & Health Education",
               "ca": 24,
               "exam": 47
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
             },
             {
               "name": "Yoruba",
@@ -91,20 +101,14 @@
               "name": "Horticulture",
               "ca": 26,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 35,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and National Values Education; keep building on them.",
-          "principal_remark": "Excellent; keep it up."
+          "principal_remark": "Very good; aim higher."
         },
         {
           "term_name": "Second",

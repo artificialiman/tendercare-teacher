@@ -1,5 +1,5 @@
 {
-  "_note": "Subject teacher's initials printed beside each subject on the current session's report sheets. Keys are subject names exactly as they appear in student files. 'all' applies to junior and senior; 'junior'/'senior' override it. Subjects not listed print a blank.",
+  "_note": "Subject teachers per subject (junior/senior/all). Kept for records only: report sheets carry no subject-teacher initials, only the class teacher's (schema/class_teachers.json).",
   "Literature": {
     "all": "B.C"
   },
@@ -33,7 +33,8 @@
     "all": "Mr Tony"
   },
   "Digital Technology": {
-    "all": "Iman.C.B"
+    "junior": "A.A",
+    "senior": "Iman.C.B"
   },
   "Further Mathematics": {
     "all": "Iman.C.B"

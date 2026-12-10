@@ -53,6 +53,11 @@
               "exam": 29
             },
             {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 26,
               "exam": 18
@@ -61,6 +66,11 @@
               "name": "Physical & Health Education",
               "ca": 25,
               "exam": 17
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
             },
             {
               "name": "Yoruba",
@@ -91,19 +101,13 @@
               "name": "Horticulture",
               "ca": 21,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 35,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: English Language and National Values Education. Intermediate Science needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: English Language and National Values Education. Intermediate Science needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

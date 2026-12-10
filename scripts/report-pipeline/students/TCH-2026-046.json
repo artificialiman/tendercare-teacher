@@ -35,6 +35,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": 26
+            },
+            {
               "name": "Basic Technology",
               "ca": 25,
               "exam": 56
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 35,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 38,
               "exam": null
@@ -88,7 +88,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Digital Technology",
             "National Values Education"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Basic Technology and Physical & Health Education. Yoruba needs more work.",

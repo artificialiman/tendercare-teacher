@@ -125,6 +125,11 @@
               "exam": 40
             },
             {
+              "name": "Digital Technology",
+              "ca": 18,
+              "exam": 43
+            },
+            {
               "name": "Basic Technology",
               "ca": 38,
               "exam": 51
@@ -158,19 +163,13 @@
               "name": "History",
               "ca": 31,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 18,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
-            "Digital Technology"
+            "History"
           ],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Basic Technology; keep building on them.",
-          "principal_remark": "Steady at 71%. Very good; aim higher."
+          "principal_remark": "Steady at 70%. Very good; aim higher."
         },
         {
           "term_name": "Second",

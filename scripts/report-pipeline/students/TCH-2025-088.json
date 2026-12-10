@@ -221,6 +221,11 @@
               "exam": 44
             },
             {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": 21
+            },
+            {
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 34
@@ -234,17 +239,11 @@
               "name": "Business Studies",
               "ca": 27,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Yoruba. Mathematics needs more work.",
           "principal_remark": "Dropped from 62% to 57%. Good; more effort will bring better grades."

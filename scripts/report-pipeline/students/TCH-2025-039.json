@@ -125,6 +125,11 @@
               "exam": 27
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 36
+            },
+            {
               "name": "Basic Technology",
               "ca": 29,
               "exam": 39
@@ -153,16 +158,9 @@
               "name": "Intermediate Science",
               "ca": 18,
               "exam": 20
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 20,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and CRS. Intermediate Science needs more work.",
           "principal_remark": "Improved from 48% to 50%. Fair; work harder next term."
         },

@@ -53,6 +53,11 @@
               "exam": 43
             },
             {
+              "name": "Digital Technology",
+              "ca": 27,
+              "exam": 41
+            },
+            {
               "name": "Basic Technology",
               "ca": 37,
               "exam": 42
@@ -60,6 +65,11 @@
             {
               "name": "Physical & Health Education",
               "ca": 35,
+              "exam": 30
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
               "exam": 30
             },
             {
@@ -81,16 +91,10 @@
               "name": "History",
               "ca": 14,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 27,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
-            "Digital Technology"
+            "History"
           ],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
           "principal_remark": "Very good; aim higher."

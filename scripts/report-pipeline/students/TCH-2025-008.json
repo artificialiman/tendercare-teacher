@@ -125,6 +125,11 @@
               "exam": 35
             },
             {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": 39
+            },
+            {
               "name": "Basic Technology",
               "ca": 36,
               "exam": 57
@@ -158,17 +163,11 @@
               "name": "Horticulture",
               "ca": 33,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Basic Technology and National Values Education; more effort will lift the result.",
           "principal_remark": "Very good; aim higher."

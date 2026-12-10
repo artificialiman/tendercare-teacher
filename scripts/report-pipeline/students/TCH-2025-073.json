@@ -216,6 +216,11 @@
               "exam": 39
             },
             {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 50
+            },
+            {
               "name": "Intermediate Science",
               "ca": 29,
               "exam": 47
@@ -229,20 +234,14 @@
               "name": "Business Studies",
               "ca": 29,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: Basic Technology and English Language; keep building on them.",
-          "principal_remark": "Dropped from 86% to 65%. Very good; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: Digital Technology and Basic Technology; keep building on them.",
+          "principal_remark": "Dropped from 86% to 67%. Very good; aim higher."
         },
         {
           "term_name": "Second",

@@ -97,19 +97,17 @@
               "exam": 43
             },
             {
+              "name": "Digital Technology",
+              "ca": 38,
+              "exam": 51
+            },
+            {
               "name": "Intermediate Science",
               "ca": 36,
               "exam": 47
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 38,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and National Values Education; keep building on them.",
           "principal_remark": "Excellent; keep it up."
         },

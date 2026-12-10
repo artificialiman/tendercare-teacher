@@ -125,6 +125,11 @@
               "exam": 26
             },
             {
+              "name": "Digital Technology",
+              "ca": 19,
+              "exam": 35
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 37
@@ -153,16 +158,9 @@
               "name": "Intermediate Science",
               "ca": 19,
               "exam": 18
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 19,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and Basic Technology. Intermediate Science needs more work.",
           "principal_remark": "Dropped from 68% to 54%. Fair; work harder next term."
         },

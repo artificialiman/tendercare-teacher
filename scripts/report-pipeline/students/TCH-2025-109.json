@@ -140,21 +140,19 @@
               "exam": 60
             },
             {
-              "name": "Intermediate Science",
-              "ca": 37,
+              "name": "Digital Technology",
+              "ca": 40,
               "exam": 57
             },
             {
-              "name": "Digital Technology",
-              "ca": 40,
-              "exam": null
+              "name": "Intermediate Science",
+              "ca": 37,
+              "exam": 57
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: French and Basic Technology.",
-          "principal_remark": "Dropped from 94% to 93%. Excellent; keep it up."
+          "principal_remark": "Steady at 93%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

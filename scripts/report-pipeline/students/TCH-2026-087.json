@@ -39,6 +39,11 @@
               "exam": 54
             },
             {
+              "name": "Digital Technology",
+              "ca": 35,
+              "exam": 40
+            },
+            {
               "name": "Basic Technology",
               "ca": 27,
               "exam": 60
@@ -74,11 +79,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 35,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 35,
               "exam": null
@@ -87,7 +87,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Digital Technology",
             "National Values Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: CRS and Business Studies; keep building on them.",

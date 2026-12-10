@@ -50,6 +50,11 @@
               "exam": 55
             },
             {
+              "name": "Digital Technology",
+              "ca": 34,
+              "exam": 47
+            },
+            {
               "name": "Basic Technology",
               "ca": 36,
               "exam": 59
@@ -75,18 +80,12 @@
               "exam": 52
             },
             {
-              "name": "Digital Technology",
-              "ca": 34,
-              "exam": null
-            },
-            {
               "name": "Physical & Health Education",
               "ca": 36,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Physical & Health Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: French and Basic Technology; keep building on them.",

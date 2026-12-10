@@ -125,6 +125,11 @@
               "exam": 29
             },
             {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 31
+            },
+            {
               "name": "Yoruba",
               "ca": 18,
               "exam": 31
@@ -135,6 +140,11 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 29,
+              "exam": 45
+            },
+            {
               "name": "Intermediate Science",
               "ca": 22,
               "exam": 36
@@ -143,19 +153,13 @@
               "name": "Cultural & Creative Arts",
               "ca": 30,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 29,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Cultural & Creative Arts",
-            "Digital Technology"
+            "Cultural & Creative Arts"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
-          "principal_remark": "Dropped from 66% to 58%. Good; more effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Digital Technology and National Values Education. Mathematics needs more work.",
+          "principal_remark": "Dropped from 66% to 59%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

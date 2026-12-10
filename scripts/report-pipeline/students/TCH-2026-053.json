@@ -35,6 +35,11 @@
               "exam": 58
             },
             {
+              "name": "Digital Technology",
+              "ca": 36,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": 43
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 36,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 40,
               "exam": null
@@ -89,7 +89,6 @@
             "History",
             "Horticulture",
             "Business Studies",
-            "Digital Technology",
             "National Values Education"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: CRS and Basic Technology; more effort will lift the result.",

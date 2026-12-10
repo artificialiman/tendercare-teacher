@@ -145,21 +145,19 @@
               "exam": 44
             },
             {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 40
+            },
+            {
               "name": "Intermediate Science",
               "ca": 34,
               "exam": 58
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 30,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
-          "principal_remark": "Dropped from 87% to 74%. Very good; aim higher."
+          "principal_remark": "Dropped from 80% to 74%. Very good; aim higher."
         },
         {
           "term_name": "Second",

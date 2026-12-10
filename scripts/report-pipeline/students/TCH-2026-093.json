@@ -82,6 +82,11 @@
               "exam": 48
             },
             {
+              "name": "IRS",
+              "ca": 15,
+              "exam": 50
+            },
+            {
               "name": "Yoruba",
               "ca": 20,
               "exam": 55
@@ -92,19 +97,17 @@
               "exam": 50
             },
             {
+              "name": "Digital Technology",
+              "ca": 31,
+              "exam": 50
+            },
+            {
               "name": "Intermediate Science",
               "ca": 38,
               "exam": 54
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 31,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
           "principal_remark": "Excellent; keep it up."
         },

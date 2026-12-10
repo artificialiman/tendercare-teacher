@@ -35,6 +35,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 18,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 24,
               "exam": 47
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 18,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 31,
               "exam": null
@@ -89,10 +89,9 @@
             "English Language",
             "History",
             "Horticulture",
-            "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: CRS and Business Studies. Intermediate Science needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Business Studies. Intermediate Science needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

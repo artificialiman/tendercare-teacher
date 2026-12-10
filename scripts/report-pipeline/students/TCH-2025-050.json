@@ -120,6 +120,11 @@
               "exam": 14
             },
             {
+              "name": "Digital Technology",
+              "ca": 15,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 14,
               "exam": 26
@@ -158,17 +163,11 @@
               "name": "Business Studies",
               "ca": 28,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 15,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Intermediate Science needs more work.",
           "principal_remark": "Dropped from 48% to 42%. Below average; parents should monitor study at home."

@@ -40,6 +40,11 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 34,
+              "exam": 32
+            },
+            {
               "name": "Basic Technology",
               "ca": 31,
               "exam": 53
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 34,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 33,
               "exam": null
@@ -88,7 +88,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Digital Technology",
             "National Values Education"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: CRS and Basic Technology; more effort will lift the result.",

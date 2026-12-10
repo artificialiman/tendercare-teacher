@@ -50,6 +50,11 @@
               "exam": 31
             },
             {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 25
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 42
@@ -78,16 +83,9 @@
               "name": "Intermediate Science",
               "ca": 32,
               "exam": 20
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Business Studies. Yoruba needs more work.",
           "principal_remark": "A fair start at Tendercare. Steady work will raise this next term."
         },

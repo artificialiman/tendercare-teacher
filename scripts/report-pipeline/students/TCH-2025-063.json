@@ -221,6 +221,11 @@
               "exam": 52
             },
             {
+              "name": "Digital Technology",
+              "ca": 22,
+              "exam": 28
+            },
+            {
               "name": "Intermediate Science",
               "ca": 24,
               "exam": 37
@@ -234,20 +239,14 @@
               "name": "Business Studies",
               "ca": 32,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 22,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and National Values Education. Basic Technology needs more work.",
-          "principal_remark": "Dropped from 78% to 58%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 78% to 57%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

@@ -50,6 +50,11 @@
               "exam": 51
             },
             {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 39
+            },
+            {
               "name": "Basic Technology",
               "ca": 28,
               "exam": 40
@@ -78,16 +83,9 @@
               "name": "Intermediate Science",
               "ca": 31,
               "exam": 37
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Business Studies and French. Yoruba needs more work.",
           "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },

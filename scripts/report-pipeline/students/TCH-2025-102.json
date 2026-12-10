@@ -78,21 +78,19 @@
               "exam": 35
             },
             {
+              "name": "Digital Technology",
+              "ca": 19,
+              "exam": 34
+            },
+            {
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 30
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 19,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and French. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Below average; parents should monitor study at home."
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

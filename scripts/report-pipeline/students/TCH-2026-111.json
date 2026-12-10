@@ -97,19 +97,17 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 38,
+              "exam": 41
+            },
+            {
               "name": "Intermediate Science",
               "ca": 29,
               "exam": 51
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 38,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and Physical & Health Education; more effort will lift the result.",
           "principal_remark": "Very good; aim higher."
         },

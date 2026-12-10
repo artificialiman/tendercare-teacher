@@ -50,6 +50,11 @@
               "exam": 53
             },
             {
+              "name": "Digital Technology",
+              "ca": 37,
+              "exam": 32
+            },
+            {
               "name": "Basic Technology",
               "ca": 38,
               "exam": 59
@@ -78,17 +83,10 @@
               "name": "Intermediate Science",
               "ca": 34,
               "exam": 54
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 37,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "A top performer in the class this term. Strong points: National Values Education and CRS.",
+          "pending_subjects": [],
+          "teacher_remark": "Above the class average this term. Strong points: National Values Education and CRS; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {

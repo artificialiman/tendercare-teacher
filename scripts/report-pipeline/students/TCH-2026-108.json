@@ -58,6 +58,11 @@
               "exam": 27
             },
             {
+              "name": "Digital Technology",
+              "ca": 33,
+              "exam": 26
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 39
@@ -91,17 +96,11 @@
               "name": "Horticulture",
               "ca": 23,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 33,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and Basic Technology. Mathematics needs more work.",
           "principal_remark": "Good; more effort will bring better grades."

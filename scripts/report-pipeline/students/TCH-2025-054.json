@@ -125,6 +125,11 @@
               "exam": 53
             },
             {
+              "name": "Digital Technology",
+              "ca": 22,
+              "exam": 48
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 38
@@ -153,16 +158,10 @@
               "name": "History",
               "ca": 18,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 22,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
-            "Digital Technology"
+            "History"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Business Studies and French; keep building on them.",
           "principal_remark": "Dropped from 75% to 70%. Very good; aim higher."

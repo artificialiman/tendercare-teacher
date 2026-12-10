@@ -130,6 +130,11 @@
               "exam": 41
             },
             {
+              "name": "Digital Technology",
+              "ca": 31,
+              "exam": 48
+            },
+            {
               "name": "Intermediate Science",
               "ca": 25,
               "exam": 55
@@ -143,20 +148,14 @@
               "name": "Business Studies",
               "ca": 34,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 31,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Intermediate Science and National Values Education; more effort will lift the result.",
-          "principal_remark": "Dropped from 116% to 64%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 83% to 65%. Very good; aim higher."
         },
         {
           "term_name": "Second",

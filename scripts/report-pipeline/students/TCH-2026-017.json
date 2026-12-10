@@ -45,6 +45,11 @@
               "exam": 52
             },
             {
+              "name": "Digital Technology",
+              "ca": 39,
+              "exam": 56
+            },
+            {
               "name": "Basic Technology",
               "ca": 33,
               "exam": 59
@@ -78,17 +83,10 @@
               "name": "Intermediate Science",
               "ca": 39,
               "exam": 51
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 39,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Above the class average this term. Strong points: English Language and Basic Technology; keep building on them.",
+          "pending_subjects": [],
+          "teacher_remark": "Above the class average this term. Strong points: Digital Technology and English Language; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {

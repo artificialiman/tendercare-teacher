@@ -123,7 +123,7 @@ def main():
                         continue
                     st = stats.get((d['class_arm'], yy['academic_year'], tt['term_name']), {'pct': 0})
                     if tt.get('digitized') and st['pct'] >= CLASS_PUBLISH_THRESHOLD:
-                        earlier += [x['ca'] + x['exam'] for x in tt.get('subjects', []) if x.get('ca') is not None and x.get('exam') is not None]
+                        earlier += [x['ca'] + x['exam'] for x in tt.get('subjects', []) if x.get('ca') is not None and x.get('exam') is not None and x['ca'] + x['exam'] <= 100]  # skip impossible old entries
             t['principal_remark'] = principal_comment(sid, [x['ca'] + x['exam'] for x in done], earlier, d.get('entry_year') == year)
 
     for f, d in docs.items():

@@ -97,6 +97,11 @@
               "exam": 44
             },
             {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": 32
+            },
+            {
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 13
@@ -110,19 +115,13 @@
               "name": "Business Studies",
               "ca": 20,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and IRS. Physical & Health Education needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Yoruba. Physical & Health Education needs more work.",
           "principal_remark": "Below average; parents should monitor study at home."
         },
         {

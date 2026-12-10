@@ -206,6 +206,11 @@
               "exam": 31
             },
             {
+              "name": "Digital Technology",
+              "ca": 23,
+              "exam": 9
+            },
+            {
               "name": "Intermediate Science",
               "ca": 18,
               "exam": 17
@@ -219,17 +224,11 @@
               "name": "Business Studies",
               "ca": 27,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 23,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Basic Technology. English Language needs more work.",
           "principal_remark": "Dropped from 44% to 33%. Poor; parents are invited to see the Principal."

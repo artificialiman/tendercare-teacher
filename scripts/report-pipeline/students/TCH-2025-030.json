@@ -125,6 +125,11 @@
               "exam": 25
             },
             {
+              "name": "Digital Technology",
+              "ca": 23,
+              "exam": 34
+            },
+            {
               "name": "Basic Technology",
               "ca": 36,
               "exam": 42
@@ -158,16 +163,10 @@
               "name": "History",
               "ca": 34,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 23,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
-            "Digital Technology"
+            "History"
           ],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Cultural & Creative Arts needs more work.",
           "principal_remark": "Dropped from 67% to 56%. Good; more effort will bring better grades."

@@ -216,6 +216,11 @@
               "exam": 23
             },
             {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": 22
+            },
+            {
               "name": "Intermediate Science",
               "ca": 15,
               "exam": 16
@@ -229,20 +234,14 @@
               "name": "Business Studies",
               "ca": 24,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 32,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: English Language and Horticulture. Yoruba needs more work.",
-          "principal_remark": "Dropped from 53% to 36%. Poor; parents are invited to see the Principal."
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and English Language. Yoruba needs more work.",
+          "principal_remark": "Dropped from 53% to 37%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

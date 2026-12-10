@@ -248,14 +248,6 @@ def render_student(data: dict, class_stats: dict, warnings: list) -> str:
     context["access_code_hint"] = "" if PORTAL_MODE else shared_access_code()
     context["current_term_id"] = find_current_term_id(data["years"])
     context["teacher_initials"] = class_teacher_initials(class_arm)
-    # Subject teachers sign the current session only; earlier sessions may
-    # have had different teachers, so their rows stay blank.
-    for year in data["years"]:
-        if not year.get("is_current"):
-            continue
-        for t in year["terms"]:
-            for s in t.get("subjects") or []:
-                s["teacher"] = subject_teacher_initials(s.get("name"), year.get("class_at_time"))
     return template.render(**context)
 
 

@@ -125,6 +125,11 @@
               "exam": 21
             },
             {
+              "name": "Digital Technology",
+              "ca": 11,
+              "exam": 15
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 13
@@ -163,20 +168,14 @@
               "name": "Horticulture",
               "ca": 17,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 11,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Physical & Health Education and Yoruba. Intermediate Science needs more work.",
-          "principal_remark": "Dropped from 40% to 36%. Poor; parents are invited to see the Principal."
+          "principal_remark": "Dropped from 40% to 35%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

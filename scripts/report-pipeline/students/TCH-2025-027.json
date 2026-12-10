@@ -115,6 +115,11 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 16,
+              "exam": 24
+            },
+            {
               "name": "Basic Technology",
               "ca": 33,
               "exam": 26
@@ -123,6 +128,11 @@
               "name": "Physical & Health Education",
               "ca": 30,
               "exam": 12
+            },
+            {
+              "name": "IRS",
+              "ca": 20,
+              "exam": 30
             },
             {
               "name": "Yoruba",
@@ -148,7 +158,7 @@
           "pending_subjects": [
             "History"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Mathematics needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Digital Technology needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

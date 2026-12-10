@@ -125,6 +125,11 @@
               "exam": 52
             },
             {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 44
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 56
@@ -163,17 +168,11 @@
               "name": "Horticulture",
               "ca": 34,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 40,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "A top performer in the class this term. Strong points: Basic Technology and Business Studies.",
           "principal_remark": "Steady at 82%. Excellent; keep it up."

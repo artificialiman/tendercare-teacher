@@ -58,6 +58,11 @@
               "exam": 28
             },
             {
+              "name": "Digital Technology",
+              "ca": 23,
+              "exam": 47
+            },
+            {
               "name": "Basic Technology",
               "ca": 30,
               "exam": 33
@@ -86,19 +91,13 @@
               "name": "History",
               "ca": 12,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 23,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
-            "Digital Technology"
+            "History"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and CRS. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Digital Technology. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

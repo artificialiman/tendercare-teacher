@@ -58,6 +58,11 @@
               "exam": 45
             },
             {
+              "name": "Digital Technology",
+              "ca": 19,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 23,
               "exam": 43
@@ -91,20 +96,14 @@
               "name": "Horticulture",
               "ca": 30,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 19,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Business Studies and English Language. French needs more work.",
-          "principal_remark": "Very good; aim higher."
+          "principal_remark": "Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

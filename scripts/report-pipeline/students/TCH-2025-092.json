@@ -145,21 +145,19 @@
               "exam": 35
             },
             {
+              "name": "Digital Technology",
+              "ca": 22,
+              "exam": 35
+            },
+            {
               "name": "Intermediate Science",
               "ca": 25,
               "exam": 19
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 22,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: French and Physical & Health Education. Mathematics needs more work.",
-          "principal_remark": "Dropped from 67% to 49%. Fair; work harder next term."
+          "principal_remark": "Dropped from 59% to 50%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

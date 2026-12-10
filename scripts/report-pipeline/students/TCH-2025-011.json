@@ -125,6 +125,11 @@
               "exam": 35
             },
             {
+              "name": "Digital Technology",
+              "ca": 26,
+              "exam": 32
+            },
+            {
               "name": "Basic Technology",
               "ca": 22,
               "exam": 36
@@ -158,17 +163,11 @@
               "name": "Horticulture",
               "ca": 28,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 26,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Yoruba. Physical & Health Education needs more work.",
           "principal_remark": "Good; more effort will bring better grades."

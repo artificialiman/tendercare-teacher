@@ -40,6 +40,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 37,
+              "exam": 36
+            },
+            {
               "name": "Basic Technology",
               "ca": 33,
               "exam": 51
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 37,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 40,
               "exam": null
@@ -88,11 +88,10 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Digital Technology",
             "National Values Education"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Basic Technology and Business Studies. Yoruba needs more work.",
-          "principal_remark": "A good start at Tendercare. More effort will bring better grades."
+          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {
           "term_name": "Second",

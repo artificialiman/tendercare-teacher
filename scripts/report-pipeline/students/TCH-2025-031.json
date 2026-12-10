@@ -125,6 +125,11 @@
               "exam": 28
             },
             {
+              "name": "Digital Technology",
+              "ca": 39,
+              "exam": 20
+            },
+            {
               "name": "Basic Technology",
               "ca": 21,
               "exam": 19
@@ -163,20 +168,14 @@
               "name": "Horticulture",
               "ca": 30,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 39,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
-            "Digital Technology"
+            "Horticulture"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Business Studies. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Dropped from 50% to 44%. Below average; parents should monitor study at home."
+          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Digital Technology. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Dropped from 50% to 45%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

@@ -92,6 +92,11 @@
               "exam": 14
             },
             {
+              "name": "Digital Technology",
+              "ca": 27,
+              "exam": 14
+            },
+            {
               "name": "Intermediate Science",
               "ca": 15,
               "exam": 8
@@ -110,20 +115,14 @@
               "name": "Physical & Health Education",
               "ca": null,
               "exam": 4
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 27,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
             "Business Studies",
-            "Physical & Health Education",
-            "Digital Technology"
+            "Physical & Health Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Horticulture. Basic Technology needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Digital Technology. Basic Technology needs more work.",
           "principal_remark": "Poor; parents are invited to see the Principal."
         },
         {

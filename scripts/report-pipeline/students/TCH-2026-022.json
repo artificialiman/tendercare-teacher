@@ -50,6 +50,11 @@
               "exam": 54
             },
             {
+              "name": "Digital Technology",
+              "ca": 40,
+              "exam": 45
+            },
+            {
               "name": "Physical & Health Education",
               "ca": 37,
               "exam": 41
@@ -75,18 +80,12 @@
               "exam": 44
             },
             {
-              "name": "Digital Technology",
-              "ca": 40,
-              "exam": null
-            },
-            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Basic Technology"
           ],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Business Studies; keep building on them.",

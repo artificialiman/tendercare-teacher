@@ -35,6 +35,11 @@
               "exam": 40
             },
             {
+              "name": "Digital Technology",
+              "ca": 36,
+              "exam": 46
+            },
+            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": 38
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Digital Technology",
-              "ca": 36,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 32,
               "exam": null
@@ -88,10 +88,9 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Digital Technology",
             "National Values Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Basic Technology. Cultural & Creative Arts needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Digital Technology and Business Studies. Cultural & Creative Arts needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

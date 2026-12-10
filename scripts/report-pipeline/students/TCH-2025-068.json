@@ -231,6 +231,11 @@
               "exam": 29
             },
             {
+              "name": "Digital Technology",
+              "ca": 22,
+              "exam": 24
+            },
+            {
               "name": "Intermediate Science",
               "ca": 24,
               "exam": 27
@@ -244,17 +249,11 @@
               "name": "Business Studies",
               "ca": 27,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": 22,
-              "exam": null
             }
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
-            "Digital Technology"
+            "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Intermediate Science. English Language needs more work.",
           "principal_remark": "Dropped from 73% to 43%. Below average; parents should monitor study at home."
