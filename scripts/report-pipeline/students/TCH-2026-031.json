@@ -75,19 +75,17 @@
               "exam": 56
             },
             {
+              "name": "National Values Education",
+              "ca": 34,
+              "exam": 44
+            },
+            {
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 25
-            },
-            {
-              "name": "National Values Education",
-              "ca": 34,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "National Values Education"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: French and CRS. Yoruba needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },

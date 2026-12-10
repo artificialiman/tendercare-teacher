@@ -86,9 +86,16 @@
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 30
+            },
+            {
+              "name": "Business Studies",
+              "ca": 25,
+              "exam": null
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Business Studies"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and French. Cultural & Creative Arts needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

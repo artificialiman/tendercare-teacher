@@ -125,6 +125,11 @@
               "exam": 49
             },
             {
+              "name": "Business Studies",
+              "ca": 30,
+              "exam": 44
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 39
@@ -162,7 +167,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
-          "principal_remark": "Steady at 81%. Excellent; keep it up."
+          "principal_remark": "Steady at 80%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

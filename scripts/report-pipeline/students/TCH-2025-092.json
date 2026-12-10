@@ -125,6 +125,11 @@
               "exam": 16
             },
             {
+              "name": "Business Studies",
+              "ca": 25,
+              "exam": 22
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 32
@@ -162,7 +167,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: French and Physical & Health Education. Mathematics needs more work.",
-          "principal_remark": "Dropped sharply from 59% to 49%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped sharply from 59% to 48%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

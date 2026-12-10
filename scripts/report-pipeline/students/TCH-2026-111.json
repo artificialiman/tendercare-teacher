@@ -77,6 +77,11 @@
               "exam": 44
             },
             {
+              "name": "Business Studies",
+              "ca": 39,
+              "exam": 46
+            },
+            {
               "name": "Basic Technology",
               "ca": 30,
               "exam": 49
@@ -113,7 +118,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and Physical & Health Education; more effort will lift the result.",
+          "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and Business Studies; more effort will lift the result.",
           "principal_remark": "Very good; aim higher."
         },
         {

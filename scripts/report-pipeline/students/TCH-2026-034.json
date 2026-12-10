@@ -75,21 +75,19 @@
               "exam": 43
             },
             {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 49
+            },
+            {
               "name": "Intermediate Science",
               "ca": 36,
               "exam": 34
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "National Values Education"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and CRS. Cultural & Creative Arts needs more work.",
-          "principal_remark": "A good start at Tendercare. More effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Cultural & Creative Arts needs more work.",
+          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {
           "term_name": "Second",

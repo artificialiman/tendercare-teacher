@@ -1,0 +1,55 @@
+class,subject,student_id,name,ca,exam,total
+JSS3B,Business_Studies,TCH-2025-096,Akinola Abdulhamid,29,36,65
+JSS3B,Business_Studies,TCH-2025-103,Kamilu Saheed,28,28,56
+JSS3B,Business_Studies,TCH-2025-112,Sakiru John,32,,
+JSS3B,Business_Studies,TCH-2025-094,Adesuyi Ademola,35,41,76
+JSS3B,Business_Studies,TCH-2026-093,Adewale Shedrack,36,40,76
+JSS3B,Business_Studies,TCH-2026-111,Ilo David,39,46,85
+JSS3B,Business_Studies,TCH-2025-095,Akinade Darasimi,26,18,44
+JSS3B,Business_Studies,TCH-2025-093,Adeniran Isaac,30,16,46
+JSS3B,Business_Studies,TCH-2025-109,Ologunre Marvellous,40,48,88
+JSS3B,Business_Studies,TCH-2025-097,Alexander Chinaza,39,43,82
+JSS3B,Business_Studies,TCH-2025-106,Ojochegbe Linda,30,44,74
+JSS3B,Business_Studies,TCH-2025-098,Balogun Muminat,38,43,81
+JSS3B,Business_Studies,TCH-2025-113,Shofowora Nifemi,28,30,58
+JSS3B,Business_Studies,TCH-2026-090,Adedokun Oluwadarasimi,39,50,89
+JSS3B,Business_Studies,TCH-2025-102,Ikechukwu Miracle,25,,
+JSS3B,Business_Studies,TCH-2025-101,Idris Faridat,38,34,72
+JSS3B,Business_Studies,TCH-2025-107,Olaniyi Mary,39,45,84
+JSS3B,Business_Studies,TCH-2025-111,Oseni Idayat,35,25,60
+JSS3B,Business_Studies,TCH-2025-092,Adeboyo Taiwo,25,22,47
+JSS3B,Business_Studies,TCH-2025-091,Abolanle Nancy,26,24,50
+JSS3B,Business_Studies,TCH-2026-092,Adio Daniel Araoluwa,26,18,44
+JSS3B,Business_Studies,TCH-2026-059,Noragbon Beauty,40,55,95
+JSS3B,Business_Studies,TCH-2025-114,Suli Fridaus,40,39,79
+JSS3B,Business_Studies,TCH-2026-100,Adedeji Christianah,40,43,83
+JSS1B,NVE,TCH-2026-030,Abdulmojeed Aliamin,40,41,81
+JSS1B,NVE,TCH-2026-037,Ajayi Inioluwa,40,57,97
+JSS1B,NVE,TCH-2026-032,Alexander Chibuzor,40,55,95
+JSS1B,NVE,TCH-2026-033,Amos Owen,40,45,85
+JSS1B,NVE,TCH-2026-034,Elumezie Goodluck,40,49,89
+JSS1B,NVE,TCH-2026-035,Idowu Samson,36,20,56
+JSS1B,NVE,TCH-2026-036,Lateef Malik,36,53,89
+JSS1B,NVE,TCH-2026-040,Olowu Faruq,32,30,62
+JSS1B,NVE,TCH-2026-038,Oluwaseun Samuel,33,42,75
+JSS1B,NVE,TCH-2026-042,Olusola James,40,57,97
+JSS1B,NVE,TCH-2026-039,Okezuoeze Kamsi,40,52,92
+JSS1B,NVE,TCH-2026-043,Oyesiji Prosper,31,42,73
+JSS1B,NVE,TCH-2026-041,Yusuf Abdulwahab,40,31,71
+JSS1B,NVE,TCH-2026-031,Awodiya David Oluwadamilola,34,44,78
+JSS1B,NVE,TCH-2026-044,Bakare Bamidele,40,52,92
+JSS1B,NVE,TCH-2026-047,Abdulganiu Misturah,40,56,96
+JSS1B,NVE,TCH-2026-046,Ajibola Aishat,38,49,87
+JSS1B,NVE,TCH-2026-045,Abdulakeem Aishat,40,58,98
+JSS1B,NVE,TCH-2026-049,Hassan Jazeelat,35,39,74
+JSS1B,NVE,TCH-2026-050,Jimoh Abidat,40,54,94
+JSS1B,NVE,TCH-2026-051,Law Egbueje Kendra,40,47,87
+JSS1B,NVE,TCH-2026-054,Obaoye Dasola,40,48,88
+JSS1B,NVE,TCH-2026-053,Okebiyi Phoebe,40,54,94
+JSS1B,NVE,TCH-2026-052,Olumide Sharon,40,38,78
+JSS1B,NVE,TCH-2026-056,Shobowalw Faith,40,53,93
+JSS1B,NVE,TCH-2026-055,Oyebode Mercy,40,43,83
+JSS1B,NVE,TCH-2026-057,Sanni Arafat,27,45,72
+JSS1B,NVE,TCH-2026-058,Toki Abigail,31,48,79
+JSS1B,NVE,TCH-2026-048,Famakinwa Hannah,37,,
+JSS1B,NVE,TCH-2026-087,Fakunle Eniola,35,57,92

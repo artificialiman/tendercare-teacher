@@ -105,6 +105,11 @@
               "exam": 12
             },
             {
+              "name": "Business Studies",
+              "ca": 26,
+              "exam": 18
+            },
+            {
               "name": "Basic Technology",
               "ca": 17,
               "exam": 18
@@ -142,7 +147,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
-          "principal_remark": "Fell steeply from 87% to 46%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 87% to 45%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

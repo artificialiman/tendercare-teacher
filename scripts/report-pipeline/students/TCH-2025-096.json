@@ -115,6 +115,11 @@
               "exam": 28
             },
             {
+              "name": "Business Studies",
+              "ca": 29,
+              "exam": 36
+            },
+            {
               "name": "Basic Technology",
               "ca": 33,
               "exam": 36
@@ -164,7 +169,7 @@
             "Cultural & Creative Arts"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Digital Technology and National Values Education. Mathematics needs more work.",
-          "principal_remark": "Dropped sharply from 66% to 59%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped from 66% to 59%; effort slackened this term. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

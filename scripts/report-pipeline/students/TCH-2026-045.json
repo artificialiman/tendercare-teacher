@@ -75,20 +75,18 @@
               "exam": 40
             },
             {
+              "name": "National Values Education",
+              "ca": 40,
+              "exam": 58
+            },
+            {
               "name": "Intermediate Science",
               "ca": 38,
               "exam": 55
-            },
-            {
-              "name": "National Values Education",
-              "ca": 40,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "National Values Education"
-          ],
-          "teacher_remark": "A top performer in the class this term. Strong points: Basic Technology and IRS.",
+          "pending_subjects": [],
+          "teacher_remark": "A top performer in the class this term. Strong points: Basic Technology and National Values Education.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {

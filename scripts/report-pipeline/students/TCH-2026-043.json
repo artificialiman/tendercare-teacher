@@ -70,6 +70,11 @@
               "exam": 25
             },
             {
+              "name": "National Values Education",
+              "ca": 31,
+              "exam": 42
+            },
+            {
               "name": "Intermediate Science",
               "ca": 14,
               "exam": 28
@@ -78,16 +83,10 @@
               "name": "English Language",
               "ca": 39,
               "exam": null
-            },
-            {
-              "name": "National Values Education",
-              "ca": 31,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
-            "National Values Education"
+            "English Language"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: CRS and Business Studies. Horticulture needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."

@@ -77,6 +77,11 @@
               "exam": 7
             },
             {
+              "name": "Business Studies",
+              "ca": 26,
+              "exam": 18
+            },
+            {
               "name": "Basic Technology",
               "ca": 19,
               "exam": 16

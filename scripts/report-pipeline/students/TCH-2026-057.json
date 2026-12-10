@@ -75,21 +75,19 @@
               "exam": 20
             },
             {
+              "name": "National Values Education",
+              "ca": 27,
+              "exam": 45
+            },
+            {
               "name": "Intermediate Science",
               "ca": 23,
               "exam": 35
-            },
-            {
-              "name": "National Values Education",
-              "ca": 27,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "National Values Education"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and English Language. Yoruba needs more work.",
-          "principal_remark": "A fair start at Tendercare. Steady work will raise this next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Yoruba needs more work.",
+          "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {
           "term_name": "Second",
