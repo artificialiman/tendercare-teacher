@@ -174,3 +174,7 @@ The Class Teacher's signature line prints the class teacher's initials from
 `schema/class_teachers.json` (one entry per arm, e.g. `"JSS1A": "A.O"`), on the
 current session's reports only. An arm left as `null` keeps the blank line. The
 Principal's signature line stays blank until the signature is supplied.
+
+## Junior report sheets held back
+
+`python3 heldback.py` lists every JSS student missing a CA or an exam in any subject (CRS/IRS counted once; class-wide gaps still awaiting a sheet are listed in `CLASS_PENDING` and hold nobody back). It writes the list into section s12 of the discrepancy register and the IDs to `/tmp/held.txt`; those students are left out of the report-sheet zip handed to the office until the missing score comes in.
