@@ -22,8 +22,8 @@ PRINCIPAL'S COMMENT -- the student's academics over time, in plain words
                        is unacceptable."
       Advice after a gain or a steady result: the band line below. After any
       drop, no praise word (no "Very good", "Good", "Fair"): straight
-      instructions instead, and parents are brought in once the drop passes
-      7 points.
+      instructions to the student instead, sharper once the drop passes 7
+      points. Comments never invite or mention parents.
     - Returning student with no earlier published term: the advice line only.
     - New student (entry year is this session): an encouraging comment on the
       start made at Tendercare, worded by band.
@@ -54,15 +54,15 @@ FIRST_TERM = {
     'good': 'A good start at Tendercare. More effort will bring better grades.',
     'fair': 'A fair start at Tendercare. Steady work will raise this next term.',
     'below': 'Welcome to Tendercare. A slow start; regular study will improve it.',
-    'poor': 'Welcome to Tendercare. A difficult start; with support at home and in school, next term can be much better.',
+    'poor': 'Welcome to Tendercare. A difficult start; serious, regular study will make next term much better.',
 }
 ADVICE = {
     'excellent': 'Excellent; keep it up.',
     'very_good': 'Very good; aim higher.',
     'good': 'Good; more effort will bring better grades.',
     'fair': 'Fair; work harder next term.',
-    'below': 'Below average; parents should monitor study at home.',
-    'poor': 'Poor; parents are invited to see the Principal.',
+    'below': 'Below average; daily study is needed to lift this result.',
+    'poor': 'Poor; this result is not acceptable and must change next term.',
 }
 
 
@@ -71,11 +71,11 @@ DROP_ADVICE = {  # drop of 1 to 7 points
     'very_good': 'Get back on track; aim higher.',
     'good': 'Work harder and win back the lost marks.',
     'fair': 'Work harder and win back the lost marks.',
-    'below': 'Parents should monitor study at home.',
-    'poor': 'Parents are invited to see the Principal.',
+    'below': 'Study daily and win back the lost marks.',
+    'poor': 'This result is not acceptable and must change next term.',
 }
-SHARP_DROP_ADVICE = 'Parents should check study at home; this must be reversed next term.'  # drop of 7 to 12
-STEEP_DROP_ADVICE = 'Parents are invited to see the Principal.'  # drop of 12 or more
+SHARP_DROP_ADVICE = 'Settle down to serious study; this must be reversed next term.'  # drop of 7 to 12
+STEEP_DROP_ADVICE = 'This is not acceptable; a complete change of attitude is required next term.'  # drop of 12 or more
 
 
 def band_for(avg: float) -> str:
