@@ -51,7 +51,7 @@ export const classSubjects: ClassSubjectRecord[] = ([["JSS1A","english"],["JSS1A
 );
 
 /** Subjects no longer taught at a stage (class id prefix). Read-only and analytics views leave them out; score entry does not. */
-export const notTaught: [string, string][] = [["JSS","agriculture"],["JSS","basic-science"]] as [string, string][];
+export const notTaught: [string, string][] = [["JSS","agriculture"],["JSS","basic-science"],["JSS","social-cit-ed"]] as [string, string][];
 export const isTaught = (classId: string, subjectId: string): boolean =>
 	!notTaught.some(([stage, sid]) => classId.startsWith(stage) && sid === subjectId);
 

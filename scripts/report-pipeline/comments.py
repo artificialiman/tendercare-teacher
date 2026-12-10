@@ -6,10 +6,24 @@ score are listed on the sheet but are not counted anywhere below.
 
 PRINCIPAL'S COMMENT -- the student's academics over time, in plain words
     No grade points or formulas. A whole-number percentage at most.
-    - Returning student with earlier published terms: "Improved from 62% to
-      70%." / "Dropped from 70% to 62%." / "Steady at 65%." (change under 1
-      point), then one line of advice by band. "From" is the average of every
+    - Returning student with earlier published terms: a character remark on
+      the change, then one line of advice. "From" is the average of every
       subject in all earlier published terms; "to" is this term's average.
+      Change in points, and the remark it earns:
+        +10 or more   "Improved from 55% to 68%: a determined, hard-working term."
+        +5 to +10     "Improved from 60% to 66%: commendable effort."
+        +1 to +5      "Improved slightly from 60% to 63%."
+        under 1       "Steady at 65%."
+        -1 to -3      "Slipped from 66% to 64%; guard against complacency."
+        -3 to -7      "Dropped from 68% to 62%; effort slackened this term."
+        -7 to -12     "Dropped sharply from 70% to 60%; this shows carelessness
+                       and too little study."
+        -12 or worse  "Fell steeply from 72% to 55%; this lack of seriousness
+                       is unacceptable."
+      Advice after a gain or a steady result: the band line below. After any
+      drop, no praise word (no "Very good", "Good", "Fair"): straight
+      instructions instead, and parents are brought in once the drop passes
+      7 points.
     - Returning student with no earlier published term: the advice line only.
     - New student (entry year is this session): an encouraging comment on the
       start made at Tendercare, worded by band.
@@ -52,6 +66,18 @@ ADVICE = {
 }
 
 
+DROP_ADVICE = {  # drop of 1 to 7 points
+    'excellent': 'Get back on track; aim higher.',
+    'very_good': 'Get back on track; aim higher.',
+    'good': 'Work harder and win back the lost marks.',
+    'fair': 'Work harder and win back the lost marks.',
+    'below': 'Parents should monitor study at home.',
+    'poor': 'Parents are invited to see the Principal.',
+}
+SHARP_DROP_ADVICE = 'Parents should check study at home; this must be reversed next term.'  # drop of 7 to 12
+STEEP_DROP_ADVICE = 'Parents are invited to see the Principal.'  # drop of 12 or more
+
+
 def band_for(avg: float) -> str:
     for floor, name in BANDS:
         if avg >= floor:
@@ -67,13 +93,30 @@ def principal_comment(student_id: str, term_totals: list[float], earlier_totals:
         return FIRST_TERM[band] if new_student else ADVICE[band]
     prev = sum(earlier_totals) / len(earlier_totals)
     a, b = round(prev), round(avg)
-    if abs(avg - prev) < 1:
+    d = avg - prev
+    advice = ADVICE[band]
+    if d >= 10:
+        trend = f'Improved from {a}% to {b}%: a determined, hard-working term.'
+    elif d >= 5:
+        trend = f'Improved from {a}% to {b}%: commendable effort.'
+    elif d >= 1:
+        trend = f'Improved slightly from {a}% to {b}%.'
+    elif d > -1:
         trend = f'Steady at {b}%.'
-    elif avg > prev:
-        trend = f'Improved from {a}% to {b}%.'
+    elif d > -3:
+        trend = f'Slipped from {a}% to {b}%; guard against complacency.'
+        advice = DROP_ADVICE[band]
+    elif d > -7:
+        trend = f'Dropped from {a}% to {b}%; effort slackened this term.'
+        advice = DROP_ADVICE[band]
+    elif d > -12:
+        trend = f'Dropped sharply from {a}% to {b}%; this shows carelessness and too little study.'
+        advice = STEEP_DROP_ADVICE if band == 'poor' else SHARP_DROP_ADVICE
     else:
-        trend = f'Dropped from {a}% to {b}%.'
-    return f'{trend} {ADVICE[band]}'
+        trend = f'Fell steeply from {a}% to {b}%; this lack of seriousness is unacceptable.'
+        advice = STEEP_DROP_ADVICE
+    return f'{trend} {advice}'
+
 
 
 def teacher_comment(student_id: str, subjects: list[dict], rank: int, class_count: int, class_avg: float) -> str:

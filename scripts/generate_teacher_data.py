@@ -90,7 +90,7 @@ EXTRA_CLASS_SUBJECTS = [[c, 'nve'] for c in ('JSS1A', 'JSS1B', 'JSS2A', 'JSS2B')
 class_subjects += [x for x in EXTRA_CLASS_SUBJECTS if x not in class_subjects]
 # Not in the junior curriculum any more (confirmed 6 Dec 2026). Score entry keeps every subject in the
 # seed; only the read-only and analytics sides (broadsheet, status, charts, register) leave these out.
-NOT_TAUGHT = [['JSS', 'agriculture'], ['JSS', 'basic-science']]
+NOT_TAUGHT = [['JSS', 'agriculture'], ['JSS', 'basic-science'], ['JSS', 'social-cit-ed']]  # Social & Citizenship: not a subject at Tendercare (confirmed 10 Dec 2026)
 
 # --- students ----------------------------------------------------------
 students = [list(t) for t in re.findall(
