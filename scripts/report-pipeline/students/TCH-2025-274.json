@@ -119,6 +119,11 @@
               "exam": 54
             },
             {
+              "name": "Physics",
+              "ca": 22,
+              "exam": 44
+            },
+            {
               "name": "Chemistry",
               "ca": 28,
               "exam": 67

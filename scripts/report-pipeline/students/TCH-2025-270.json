@@ -119,6 +119,11 @@
               "exam": 38
             },
             {
+              "name": "Physics",
+              "ca": 22,
+              "exam": 23
+            },
+            {
               "name": "Chemistry",
               "ca": 18,
               "exam": 40

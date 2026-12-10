@@ -173,6 +173,11 @@
               "exam": 42
             },
             {
+              "name": "Physics",
+              "ca": 19,
+              "exam": 22
+            },
+            {
               "name": "Chemistry",
               "ca": 20,
               "exam": 42
@@ -199,8 +204,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Agricultural Science. English Language needs more work.",
-          "principal_remark": "Improved from 58% to 60%. Good; more effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Agricultural Science. Physics needs more work.",
+          "principal_remark": "Steady at 58%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

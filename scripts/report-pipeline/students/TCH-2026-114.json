@@ -119,6 +119,11 @@
               "exam": 33
             },
             {
+              "name": "Physics",
+              "ca": 17,
+              "exam": 14
+            },
+            {
               "name": "Chemistry",
               "ca": 18,
               "exam": 52
@@ -148,7 +153,7 @@
             "Agricultural Science"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Chemistry and Civic Education. English Language needs more work.",
-          "principal_remark": "Below average; parents should monitor study at home."
+          "principal_remark": "Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

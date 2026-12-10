@@ -213,6 +213,11 @@
               "exam": 50
             },
             {
+              "name": "Physics",
+              "ca": 20,
+              "exam": 22
+            },
+            {
               "name": "Chemistry",
               "ca": 26,
               "exam": 51
@@ -237,7 +242,7 @@
             "Civic Education"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Chemistry and English Language; more effort will lift the result.",
-          "principal_remark": "Improved from 62% to 66%. Very good; aim higher."
+          "principal_remark": "Steady at 62%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

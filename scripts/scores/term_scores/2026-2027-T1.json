@@ -38690,6 +38690,254 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209f.json"
   },
   {
+   "student_id": "TCH-2025-270",
+   "subject_id": "physics",
+   "ca": 22,
+   "exam": 23,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-271",
+   "subject_id": "physics",
+   "ca": 22,
+   "exam": null,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-272",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 22,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-273",
+   "subject_id": "physics",
+   "ca": 18,
+   "exam": 28,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-274",
+   "subject_id": "physics",
+   "ca": 22,
+   "exam": 44,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-275",
+   "subject_id": "physics",
+   "ca": 23,
+   "exam": 37,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-276",
+   "subject_id": "physics",
+   "ca": 21,
+   "exam": 41,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-279",
+   "subject_id": "physics",
+   "ca": 23,
+   "exam": 30,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-280",
+   "subject_id": "physics",
+   "ca": 18,
+   "exam": 25,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-281",
+   "subject_id": "physics",
+   "ca": 21,
+   "exam": 46,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-282",
+   "subject_id": "physics",
+   "ca": 22,
+   "exam": 37,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-284",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 27,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-285",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 20,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-286",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 20,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-289",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 41,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-290",
+   "subject_id": "physics",
+   "ca": 18,
+   "exam": 31,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-291",
+   "subject_id": "physics",
+   "ca": 19,
+   "exam": 22,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-292",
+   "subject_id": "physics",
+   "ca": 23,
+   "exam": 43,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-294",
+   "subject_id": "physics",
+   "ca": 17,
+   "exam": 18,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-295",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 32,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-298",
+   "subject_id": "physics",
+   "ca": 21,
+   "exam": 34,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-299",
+   "subject_id": "physics",
+   "ca": 24,
+   "exam": 55,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-300",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 30,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-301",
+   "subject_id": "physics",
+   "ca": 20,
+   "exam": 36,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2025-302",
+   "subject_id": "physics",
+   "ca": 21,
+   "exam": 25,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
    "student_id": "TCH-2026-076",
    "subject_id": "physics",
    "ca": 23,
@@ -38748,6 +38996,66 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209f.json",
    "exam_at": "2026-12-09T14:00:00.000Z",
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209f.json"
+  },
+  {
+   "student_id": "TCH-2026-112",
+   "subject_id": "physics",
+   "ca": 19,
+   "exam": 36,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2026-113",
+   "subject_id": "physics",
+   "ca": 21,
+   "exam": 30,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2026-114",
+   "subject_id": "physics",
+   "ca": 17,
+   "exam": 14,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2026-115",
+   "subject_id": "physics",
+   "ca": 18,
+   "exam": 29,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2026-116",
+   "subject_id": "physics",
+   "ca": 17,
+   "exam": 26,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
+  },
+  {
+   "student_id": "TCH-2026-117",
+   "subject_id": "physics",
+   "ca": 23,
+   "exam": 43,
+   "ca_at": "2026-12-10T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json",
+   "exam_at": "2026-12-10T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210c.json"
   },
   {
    "student_id": "TCH-2025-001",
@@ -41278,5 +41586,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-10T11:54:44+00:00"
+ "updated": "2026-12-10T12:56:46+00:00"
 }
