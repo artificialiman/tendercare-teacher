@@ -178,3 +178,7 @@ Principal's signature line stays blank until the signature is supplied.
 ## Junior report sheets held back
 
 `python3 heldback.py` lists every JSS student missing a CA or an exam in any subject (CRS/IRS counted once; class-wide gaps still awaiting a sheet are listed in `CLASS_PENDING` and hold nobody back). It writes the list into section s12 of the discrepancy register and the IDs to `/tmp/held.txt`; those students are left out of the report-sheet zip handed to the office until the missing score comes in.
+
+## PDF report sheets for the office
+
+`python3 topdf.py ../../../tendercare-portal/static/reports <out_dir> <ids.txt>` prints each listed student's portal page (no access gate, current term only, via the page's print styles) to an A4 PDF with headless Chrome, shrinking the scale until it fits on one page. The office receives these PDFs, zipped in one folder per class and named "Name ID.pdf" (held-back students from `heldback.py` excluded) — not HTML, CSV or spreadsheets.
