@@ -191,6 +191,11 @@
               "exam": 5
             },
             {
+              "name": "Horticulture",
+              "ca": 32,
+              "exam": 13
+            },
+            {
               "name": "Basic Technology",
               "ca": 14,
               "exam": 22
@@ -209,16 +214,20 @@
               "name": "Yoruba",
               "ca": 4,
               "exam": 23
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 15,
+              "exam": 16
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: English Language and Cultural & Creative Arts. Yoruba needs more work.",
-          "principal_remark": "Dropped from 53% to 35%. Poor; parents are invited to see the Principal."
+          "teacher_remark": "Needs to improve a lot. Strong points: English Language and Horticulture. Yoruba needs more work.",
+          "principal_remark": "Dropped from 53% to 36%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

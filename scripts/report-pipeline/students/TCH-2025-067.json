@@ -191,6 +191,11 @@
               "exam": 8
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 35
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 47
@@ -209,6 +214,11 @@
               "name": "Yoruba",
               "ca": 26,
               "exam": 44
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 31,
+              "exam": 57
             }
           ],
           "pending_subjects": [
@@ -216,7 +226,7 @@
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: Basic Technology and National Values Education; keep building on them.",
+          "teacher_remark": "Above the class average this term. Strong points: Intermediate Science and Basic Technology; keep building on them.",
           "principal_remark": "Dropped from 71% to 68%. Very good; aim higher."
         },
         {

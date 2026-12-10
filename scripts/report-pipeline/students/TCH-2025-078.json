@@ -191,6 +191,11 @@
               "exam": 20
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 35
+            },
+            {
               "name": "Basic Technology",
               "ca": 27,
               "exam": 36
@@ -209,6 +214,11 @@
               "name": "Yoruba",
               "ca": 18,
               "exam": 42
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 27,
+              "exam": 50
             }
           ],
           "pending_subjects": [
@@ -216,8 +226,8 @@
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. CRS needs more work.",
-          "principal_remark": "Dropped from 66% to 55%. Fair; work harder next term."
+          "teacher_remark": "Below the class average this term. Strong points: Intermediate Science and National Values Education. CRS needs more work.",
+          "principal_remark": "Dropped from 66% to 57%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

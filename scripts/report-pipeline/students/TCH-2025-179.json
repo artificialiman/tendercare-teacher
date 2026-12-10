@@ -68,7 +68,9 @@
               "exam": 19
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: Biology and Mathematics. Livestock needs more work.",
           "principal_remark": "Poor; parents are invited to see the Principal."
         },

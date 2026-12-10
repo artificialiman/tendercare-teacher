@@ -191,6 +191,11 @@
               "exam": 15
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 19
+            },
+            {
               "name": "Basic Technology",
               "ca": 28,
               "exam": 15
@@ -209,6 +214,11 @@
               "name": "Yoruba",
               "ca": 2,
               "exam": 23
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 18,
+              "exam": 11
             }
           ],
           "pending_subjects": [
@@ -217,7 +227,7 @@
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Mathematics. Yoruba needs more work.",
-          "principal_remark": "Dropped from 55% to 39%. Poor; parents are invited to see the Principal."
+          "principal_remark": "Dropped from 55% to 38%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

@@ -196,6 +196,11 @@
               "exam": 39
             },
             {
+              "name": "Horticulture",
+              "ca": 35,
+              "exam": 39
+            },
+            {
               "name": "Basic Technology",
               "ca": 28,
               "exam": 36
@@ -214,11 +219,15 @@
               "name": "Yoruba",
               "ca": 22,
               "exam": 25
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 20,
+              "exam": 41
             }
           ],
           "pending_subjects": [
             "History",
-            "Horticulture",
             "Business Studies",
             "Digital Technology"
           ],

@@ -53,6 +53,11 @@
               "exam": 51
             },
             {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": 24
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 32
@@ -79,7 +84,6 @@
             }
           ],
           "pending_subjects": [
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: CRS and National Values Education. Cultural & Creative Arts needs more work.",

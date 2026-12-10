@@ -143,13 +143,18 @@
               "name": "French",
               "ca": 30,
               "exam": 30
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 19,
+              "exam": 17
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
-          "principal_remark": "Dropped from 58% to 41%. Below average; parents should monitor study at home."
+          "principal_remark": "Dropped from 58% to 40%. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

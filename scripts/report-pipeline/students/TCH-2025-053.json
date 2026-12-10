@@ -115,6 +115,11 @@
               "exam": 16
             },
             {
+              "name": "Business Studies",
+              "ca": 37,
+              "exam": 46
+            },
+            {
               "name": "Basic Technology",
               "ca": 31,
               "exam": 49
@@ -144,11 +149,10 @@
             "CRS",
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: Basic Technology and National Values Education; keep building on them.",
-          "principal_remark": "Dropped from 72% to 65%. Very good; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: Business Studies and Basic Technology; keep building on them.",
+          "principal_remark": "Dropped from 72% to 67%. Very good; aim higher."
         },
         {
           "term_name": "Second",

@@ -53,6 +53,11 @@
               "exam": 50
             },
             {
+              "name": "Business Studies",
+              "ca": 38,
+              "exam": 40
+            },
+            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": 50
@@ -81,7 +86,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and CRS; keep building on them.",

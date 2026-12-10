@@ -53,6 +53,11 @@
               "exam": 36
             },
             {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": 39
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 12
@@ -81,11 +86,10 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and CRS. English Language needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Yoruba. English Language needs more work.",
+          "principal_remark": "Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

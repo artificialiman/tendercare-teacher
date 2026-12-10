@@ -120,6 +120,11 @@
               "exam": 29
             },
             {
+              "name": "Business Studies",
+              "ca": 27,
+              "exam": 26
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 37
@@ -146,7 +151,6 @@
             }
           ],
           "pending_subjects": [
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and Basic Technology. English Language needs more work.",

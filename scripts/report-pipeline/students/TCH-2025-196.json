@@ -73,7 +73,9 @@
               "exam": 53
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Physics and English Language; more effort will lift the result.",
           "principal_remark": "Good; more effort will bring better grades."
         },

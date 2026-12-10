@@ -120,6 +120,11 @@
               "exam": 29
             },
             {
+              "name": "Business Studies",
+              "ca": 34,
+              "exam": 35
+            },
+            {
               "name": "Basic Technology",
               "ca": 22,
               "exam": 36
@@ -148,10 +153,9 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and National Values Education. Physical & Health Education needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Yoruba. Physical & Health Education needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

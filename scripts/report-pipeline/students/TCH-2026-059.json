@@ -95,12 +95,17 @@
               "name": "French",
               "ca": 40,
               "exam": 58
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 40,
+              "exam": 58
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
-          "teacher_remark": "A top performer in the class this term. Strong points: French and National Values Education.",
+          "teacher_remark": "A top performer in the class this term. Strong points: French and Intermediate Science.",
           "principal_remark": "Excellent; keep it up."
         },
         {

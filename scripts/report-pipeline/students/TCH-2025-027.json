@@ -110,6 +110,11 @@
               "exam": 7
             },
             {
+              "name": "Business Studies",
+              "ca": 33,
+              "exam": 30
+            },
+            {
               "name": "Basic Technology",
               "ca": 33,
               "exam": 26
@@ -136,10 +141,9 @@
             }
           ],
           "pending_subjects": [
-            "History",
-            "Business Studies"
+            "History"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Basic Technology. Mathematics needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Mathematics needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

@@ -63,7 +63,9 @@
               "exam": 69
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "A top performer in the class this term. Strong points: Biology and Mathematics.",
           "principal_remark": "Excellent; keep it up."
         },

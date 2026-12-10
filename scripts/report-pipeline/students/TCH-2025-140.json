@@ -78,7 +78,9 @@
               "exam": 35
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Currently an average performer in the class. Strong points: CRS and Literature in English; more effort will lift the result.",
           "principal_remark": "Fair; work harder next term."
         },

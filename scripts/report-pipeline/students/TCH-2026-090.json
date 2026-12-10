@@ -95,6 +95,11 @@
               "name": "French",
               "ca": 30,
               "exam": 50
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 38,
+              "exam": 55
             }
           ],
           "pending_subjects": [

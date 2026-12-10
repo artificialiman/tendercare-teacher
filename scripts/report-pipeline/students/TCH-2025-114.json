@@ -138,13 +138,18 @@
               "name": "French",
               "ca": 30,
               "exam": 40
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 37,
+              "exam": 50
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Physical & Health Education and English Language; keep building on them.",
-          "principal_remark": "Dropped from 85% to 80%. Excellent; keep it up."
+          "principal_remark": "Dropped from 85% to 81%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

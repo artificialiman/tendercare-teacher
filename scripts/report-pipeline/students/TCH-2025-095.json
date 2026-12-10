@@ -123,13 +123,18 @@
               "name": "French",
               "ca": 40,
               "exam": 25
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 19,
+              "exam": 12
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
-          "principal_remark": "Dropped from 126% to 47%. Fair; work harder next term."
+          "principal_remark": "Dropped from 126% to 45%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

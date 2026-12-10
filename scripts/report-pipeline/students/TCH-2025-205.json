@@ -110,7 +110,9 @@
               "exam": 70
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Biology.",
           "principal_remark": "Improved from 86% to 92%. Excellent; keep it up."
         },

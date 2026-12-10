@@ -143,13 +143,18 @@
               "name": "French",
               "ca": 15,
               "exam": 40
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 27,
+              "exam": 33
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and National Values Education. CRS needs more work.",
-          "principal_remark": "Dropped from 70% to 55%. Fair; work harder next term."
+          "principal_remark": "Dropped from 70% to 55%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

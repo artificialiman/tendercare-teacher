@@ -53,6 +53,11 @@
               "exam": 44
             },
             {
+              "name": "Business Studies",
+              "ca": 33,
+              "exam": 45
+            },
+            {
               "name": "Basic Technology",
               "ca": 23,
               "exam": 43
@@ -81,10 +86,9 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: English Language and CRS. French needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Business Studies and English Language. French needs more work.",
           "principal_remark": "Very good; aim higher."
         },
         {

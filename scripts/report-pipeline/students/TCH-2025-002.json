@@ -53,6 +53,11 @@
               "exam": 41
             },
             {
+              "name": "Business Studies",
+              "ca": 24,
+              "exam": 28
+            },
+            {
               "name": "Basic Technology",
               "ca": 30,
               "exam": 33
@@ -80,7 +85,6 @@
           ],
           "pending_subjects": [
             "History",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and CRS. Cultural & Creative Arts needs more work.",

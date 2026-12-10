@@ -67,6 +67,11 @@
               "exam": 13
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 21
+            },
+            {
               "name": "Basic Technology",
               "ca": 19,
               "exam": 54
@@ -90,6 +95,11 @@
               "name": "Yoruba",
               "ca": 20,
               "exam": 47
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 22,
+              "exam": 14
             }
           ],
           "pending_subjects": [
@@ -97,7 +107,7 @@
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Yoruba. Cultural & Creative Arts needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Yoruba. Intermediate Science needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

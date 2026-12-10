@@ -116,7 +116,9 @@
               "exam": 28
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Civic Education. Government needs more work.",
           "principal_remark": "Poor; parents are invited to see the Principal."
         },

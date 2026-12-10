@@ -206,6 +206,11 @@
               "exam": 9
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 11
+            },
+            {
               "name": "Basic Technology",
               "ca": 29,
               "exam": 24
@@ -224,6 +229,11 @@
               "name": "Yoruba",
               "ca": 22,
               "exam": 29
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 24,
+              "exam": 27
             }
           ],
           "pending_subjects": [
@@ -231,7 +241,7 @@
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Yoruba. English Language needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Intermediate Science. English Language needs more work.",
           "principal_remark": "Dropped from 73% to 43%. Below average; parents should monitor study at home."
         },
         {

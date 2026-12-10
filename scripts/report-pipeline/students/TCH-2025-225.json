@@ -105,7 +105,9 @@
               "exam": 62
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and Biology; keep building on them.",
           "principal_remark": "Steady at 80%. Excellent; keep it up."
         },

@@ -120,6 +120,11 @@
               "exam": 29
             },
             {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": 29
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 41
@@ -148,11 +153,10 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Basic Technology and Yoruba. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Improved from 50% to 51%. Fair; work harder next term."
+          "principal_remark": "Improved from 50% to 52%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

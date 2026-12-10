@@ -116,7 +116,9 @@
               "exam": 33
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Government. English Language needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

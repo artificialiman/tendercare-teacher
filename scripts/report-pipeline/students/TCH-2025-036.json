@@ -120,6 +120,11 @@
               "exam": 11
             },
             {
+              "name": "Business Studies",
+              "ca": 22,
+              "exam": 21
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 13
@@ -148,7 +153,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Physical & Health Education and Yoruba. Cultural & Creative Arts needs more work.",

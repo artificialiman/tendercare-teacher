@@ -95,7 +95,9 @@
               "exam": 42
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Above the class average this term. Strong points: English Language and Livestock; keep building on them.",
           "principal_remark": "Dropped from 85% to 68%. Very good; aim higher."
         },

@@ -125,7 +125,9 @@
               "exam": 44
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Biology and Livestock; more effort will lift the result.",
           "principal_remark": "Very good; aim higher."
         },

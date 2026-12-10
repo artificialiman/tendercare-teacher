@@ -78,7 +78,9 @@
               "exam": 60
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Literature in English.",
           "principal_remark": "Excellent; keep it up."
         },

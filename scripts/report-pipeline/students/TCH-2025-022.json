@@ -110,6 +110,11 @@
               "exam": 7
             },
             {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": 25
+            },
+            {
               "name": "Basic Technology",
               "ca": 32,
               "exam": 27
@@ -138,7 +143,6 @@
           "pending_subjects": [
             "English Language",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and Basic Technology. Cultural & Creative Arts needs more work.",

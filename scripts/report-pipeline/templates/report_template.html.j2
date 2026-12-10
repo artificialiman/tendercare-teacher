@@ -254,7 +254,7 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
                     <div class="sb-item"><span class="sb-label">Grade</span><span class="sb-value">{{ term.overall_grade or "&mdash;" }}</span></div>
                 </div>
                 <div class="grade-note">&#8505;&#65039; The <strong>Average</strong> above is computed as the sum of subject totals &divide; number of subjects with both CA and exam this term.</div>
-                {% if term.pending_subjects %}<div class="grade-note"><strong>Awaiting exam score</strong> (not counted above): {{ term.pending_subjects|join(', ') }}</div>{% endif %}
+                {% if term.pending_subjects %}<div class="grade-note"><strong>Incomplete, CA or exam still to come</strong> (not counted above): {{ term.pending_subjects|join(', ') }}</div>{% endif %}
                 <div class="remarks">
                     <div class="remark-box teacher">
                         <div class="remark-label">Class Teacher's Comment</div>

@@ -138,13 +138,18 @@
               "name": "French",
               "ca": 33,
               "exam": 51
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 36,
+              "exam": 51
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: National Values Education and Basic Technology; keep building on them.",
-          "principal_remark": "Dropped from 88% to 77%. Excellent; keep it up."
+          "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
+          "principal_remark": "Dropped from 88% to 78%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

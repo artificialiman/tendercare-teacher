@@ -100,7 +100,9 @@
               "exam": 39
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and Chemistry. Biology needs more work.",
           "principal_remark": "Dropped from 71% to 54%. Fair; work harder next term."
         },

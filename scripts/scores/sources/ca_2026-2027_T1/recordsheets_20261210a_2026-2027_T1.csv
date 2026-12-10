@@ -1,0 +1,302 @@
+class,subject,student_id,name,ca,exam,total
+JSS3A,Intermediate_Science,TCH-2025-062,Alaka Faridat,38,59,97
+JSS3A,Intermediate_Science,TCH-2025-089,Raji Joshua,26,56,82
+JSS3A,Intermediate_Science,TCH-2025-079,Olowu Jamal,17,27,44
+JSS3A,Intermediate_Science,TCH-2025-099,Fagbola Oladerin Emmanualla,25,55,80
+JSS3A,Intermediate_Science,TCH-2025-083,Orukpe Daniel,20,41,61
+JSS3A,Intermediate_Science,TCH-2025-067,Bamiro David,31,57,88
+JSS3A,Intermediate_Science,TCH-2026-099,Oluwatoyin Pemisire,26,52,78
+JSS3A,Intermediate_Science,TCH-2025-068,Biobaku Azraa,24,27,51
+JSS3A,Intermediate_Science,TCH-2025-072,Ida Wisdom,31,49,80
+JSS3A,Intermediate_Science,TCH-2025-075,Musa Isaac,38,56,94
+JSS3A,Intermediate_Science,TCH-2025-082,Oriabor Joy,31,34,65
+JSS3A,Intermediate_Science,TCH-2025-073,Mudashiru Abidat,29,47,76
+JSS3A,Intermediate_Science,TCH-2026-094,Babayemi David,31,53,84
+JSS3A,Intermediate_Science,TCH-2025-081,Opeyemi Rosheedat,10,17,27
+JSS3A,Intermediate_Science,TCH-2025-074,Muh'awwal Alitorf,25,43,68
+JSS3A,Intermediate_Science,TCH-2025-069,Boladale Esther,38,57,95
+JSS3A,Intermediate_Science,TCH-2025-087,Oyewole Daniel,37,57,94
+JSS3A,Intermediate_Science,TCH-2025-064,Aremu Praise,39,56,95
+JSS3A,Intermediate_Science,TCH-2026-095,Aniebo Munachi,36,52,88
+JSS3A,Intermediate_Science,TCH-2025-059,Abey Phoebe,35,55,90
+JSS3A,Intermediate_Science,TCH-2025-086,Oyetunji Adejoke,38,57,95
+JSS3A,Intermediate_Science,TCH-2025-071,Falope Kikiope,39,57,96
+JSS3A,Intermediate_Science,TCH-2025-088,Rafiu Rofiat,20,34,54
+JSS3A,Intermediate_Science,TCH-2026-096,Adebayo Abdulrahmon,22,14,36
+JSS3A,Intermediate_Science,TCH-2026-098,Muhammed Okiki,15,8,23
+JSS3A,Intermediate_Science,TCH-2026-091,Adio Daniel Oluwadami,19,23,42
+JSS3A,Intermediate_Science,TCH-2025-060,Adeniyi Mubarak,18,11,29
+JSS3A,Intermediate_Science,TCH-2025-076,Neri Testimony,18,17,35
+JSS3A,Intermediate_Science,TCH-2025-085,Oyediji Israel,18,32,50
+JSS3A,Intermediate_Science,TCH-2025-080,Olubiyi Godwin,15,16,31
+JSS3A,Intermediate_Science,TCH-2025-063,Aramide Hikimot,24,37,61
+JSS3A,Intermediate_Science,TCH-2025-078,Ogoyemi Josephine,27,50,77
+JSS3A,Intermediate_Science,TCH-2025-077,Obaoye Dorcas,30,50,80
+JSS3A,Intermediate_Science,TCH-2025-084,Oyeboade Erioluwa,25,41,66
+JSS3A,Intermediate_Science,TCH-2026-097,Oyelakin Lateefat,20,13,33
+JSS3B,Intermediate_Science,TCH-2025-097,Alexander Chinaza,38,51,89
+JSS3B,Intermediate_Science,TCH-2025-107,Olaniyi Mary,38,49,87
+JSS3B,Intermediate_Science,TCH-2026-100,Adedeji Christianah,36,47,83
+JSS3B,Intermediate_Science,TCH-2025-112,Sakiru John,27,33,60
+JSS3B,Intermediate_Science,TCH-2025-096,Akinola Abdulhamid,22,36,58
+JSS3B,Intermediate_Science,TCH-2025-091,Abolanle Nancy,19,17,36
+JSS3B,Intermediate_Science,TCH-2025-103,Kamilu Saheed,20,8,28
+JSS3B,Intermediate_Science,TCH-2025-092,Adeboyo Taiwo,25,19,44
+JSS3B,Intermediate_Science,TCH-2025-098,Balogun Muminat,34,53,87
+JSS3B,Intermediate_Science,TCH-2026-059,Noragbon Beauty,40,58,98
+JSS3B,Intermediate_Science,TCH-2025-095,Akinade Darasimi,19,12,31
+JSS3B,Intermediate_Science,TCH-2026-093,Adewale Shedrack,38,54,92
+JSS3B,Intermediate_Science,TCH-2025-109,Ologunre Marvellous,37,57,94
+JSS3B,Intermediate_Science,TCH-2025-094,Adesuyi Ademola,34,58,92
+JSS3B,Intermediate_Science,TCH-2026-111,Ilo David,29,51,80
+JSS3B,Intermediate_Science,TCH-2025-106,Ojochegbe Linda,40,53,93
+JSS3B,Intermediate_Science,TCH-2025-114,Suli Fridaus,37,50,87
+JSS3B,Intermediate_Science,TCH-2025-101,Idris Faridat,36,51,87
+JSS3B,Intermediate_Science,TCH-2025-111,Oseni Idayat,37,29,66
+JSS3B,Intermediate_Science,TCH-2026-090,Adedokun Oluwadarasimi,38,55,93
+JSS3B,Intermediate_Science,TCH-2026-092,Adio Daniel Araoluwa,20,10,30
+JSS3B,Intermediate_Science,TCH-2025-093,Adeniran Isaac,20,10,30
+JSS3B,Intermediate_Science,TCH-2025-113,Shofowora Nifemi,25,19,44
+JSS3B,Intermediate_Science,TCH-2025-102,Ikechukwu Miracle,20,30,50
+JSS3A,Horticulture,TCH-2025-064,Aremu Praise,36,51,87
+JSS3A,Horticulture,TCH-2025-086,Oyetunji Adejoke,36,45,81
+JSS3A,Horticulture,TCH-2025-082,Oriabor Joy,26,38,64
+JSS3A,Horticulture,TCH-2025-060,Adeniyi Mubarak,20,19,39
+JSS3A,Horticulture,TCH-2025-059,Abey Phoebe,26,42,68
+JSS3A,Horticulture,TCH-2025-062,Alaka Faridat,39,58,97
+JSS3A,Horticulture,TCH-2025-073,Mudashiru Abidat,20,31,51
+JSS3A,Horticulture,TCH-2025-072,Ida Wisdom,27,35,62
+JSS3A,Horticulture,TCH-2025-074,Muh'awwal Alitorf,30,24,54
+JSS3A,Horticulture,TCH-2025-079,Olowu Jamal,23,23,46
+JSS3A,Horticulture,TCH-2025-099,Fagbola Oladerin Emmanualla,34,29,63
+JSS3A,Horticulture,TCH-2026-094,Babayemi David,30,32,62
+JSS3A,Horticulture,TCH-2026-099,Oluwatoyin Pemisire,33,42,75
+JSS3A,Horticulture,TCH-2026-091,Adio Daniel Oluwadami,20,18,38
+JSS3A,Horticulture,TCH-2025-071,Falope Kikiope,26,43,69
+JSS3A,Horticulture,TCH-2025-067,Bamiro David,20,35,55
+JSS3A,Horticulture,TCH-2025-081,Opeyemi Rosheedat,20,16,36
+JSS3A,Horticulture,TCH-2025-083,Orukpe Daniel,35,39,74
+JSS3A,Horticulture,TCH-2026-096,Adebayo Abdulrahmon,20,21,41
+JSS3A,Horticulture,TCH-2026-095,Aniebo Munachi,32,41,73
+JSS3A,Horticulture,TCH-2025-075,Musa Isaac,38,49,87
+JSS3A,Horticulture,TCH-2025-089,Raji Joshua,38,42,80
+JSS3A,Horticulture,TCH-2025-087,Oyewole Daniel,20,52,72
+JSS3A,Horticulture,TCH-2026-098,Muhammed Okiki,20,15,35
+JSS3A,Horticulture,TCH-2025-078,Ogoyemi Josephine,20,35,55
+JSS3A,Horticulture,TCH-2026-097,Oyelakin Lateefat,20,13,33
+JSS3A,Horticulture,TCH-2025-063,Aramide Hikimot,31,23,54
+JSS3A,Horticulture,TCH-2025-077,Obaoye Dorcas,34,34,68
+JSS3A,Horticulture,TCH-2025-080,Olubiyi Godwin,32,13,45
+JSS3A,Horticulture,TCH-2025-088,Rafiu Rofiat,20,19,39
+JSS3A,Horticulture,TCH-2025-085,Oyediji Israel,30,18,48
+JSS3A,Horticulture,TCH-2026-110,Hassan Mariam,20,,
+JSS3A,Horticulture,TCH-2025-069,Boladale Esther,32,56,88
+JSS3A,Horticulture,TCH-2025-076,Neri Testimony,20,12,32
+JSS3A,Horticulture,TCH-2025-068,Biobaku Azraa,20,11,31
+JSS3A,Horticulture,TCH-2025-084,Oyeboade Erioluwa,20,23,43
+JSS2A,Business_Studies,TCH-2025-004,Adegboye Adam,29,21,50
+JSS2A,Business_Studies,TCH-2025-005,Ademola Daniel,38,47,85
+JSS2A,Business_Studies,TCH-2025-008,Adiukwu Chimuanya,38,35,73
+JSS2A,Business_Studies,TCH-2025-009,Ayegba Anthony,40,44,84
+JSS2A,Business_Studies,TCH-2025-011,Ehigie Jeffrey,34,35,69
+JSS2A,Business_Studies,TCH-2025-012,Enabulele Newton,40,52,92
+JSS2A,Business_Studies,TCH-2026-060,Fakunmoju Enoch,36,45,81
+JSS2A,Business_Studies,TCH-2025-014,Idowu Taiwo,39,26,65
+JSS2A,Business_Studies,TCH-2025-016,Jimoh Sodiq,26,24,50
+JSS2A,Business_Studies,TCH-2025-017,Mohammed Abdul-salam,30,43,73
+JSS2A,Business_Studies,TCH-2025-020,Oduwaye Abdul-salam,37,34,71
+JSS2A,Business_Studies,TCH-2026-109,Ogunleye Joshua,33,45,78
+JSS2A,Business_Studies,TCH-2025-022,Okwuabudike Michael,28,25,53
+JSS2A,Business_Studies,TCH-2026-106,Oloyede Oluwatomisin,40,53,93
+JSS2A,Business_Studies,TCH-2025-023,Olukoga Akorede,37,49,86
+JSS2A,Business_Studies,TCH-2026-105,Olayinka Caleb,38,40,78
+JSS2A,Business_Studies,TCH-2025-025,Otuole Innocent,28,24,52
+JSS2A,Business_Studies,TCH-2025-026,Peter John,40,39,79
+JSS2A,Business_Studies,TCH-2025-028,Soyode Emmanuel,34,24,58
+JSS2A,Business_Studies,TCH-2025-029,Yusuf Al-meen,36,37,73
+JSS2A,Business_Studies,TCH-2025-002,Abraham Nanmwa,24,28,52
+JSS2A,Business_Studies,TCH-2025-001,Abraham Comfort Princess,38,48,86
+JSS2A,Business_Studies,TCH-2025-003,Adebanjo Anjola,39,48,87
+JSS2A,Business_Studies,TCH-2025-006,Adeoye Ikimot,40,54,94
+JSS2A,Business_Studies,TCH-2025-007,Adeyemo Olamide,40,48,88
+JSS2A,Business_Studies,TCH-2025-015,Jackson Grace,40,56,96
+JSS2A,Business_Studies,TCH-2025-013,Hamzat Alaba,40,54,94
+JSS2A,Business_Studies,TCH-2026-108,Ndubuisi Favour,32,27,59
+JSS2A,Business_Studies,TCH-2026-107,Monday Victory,39,29,68
+JSS2A,Business_Studies,TCH-2025-019,Obaoye Adeola Ruth,39,51,90
+JSS2A,Business_Studies,TCH-2025-021,Ogunlana Aishat,40,52,92
+JSS2A,Business_Studies,TCH-2025-024,Oni Grace Oluwadarasimi,40,52,92
+JSS2A,Business_Studies,TCH-2025-027,Rafiu Aishat,33,30,63
+JSS2B,Business_Studies,TCH-2025-031,Adeniyi Basit,30,28,58
+JSS2B,Business_Studies,TCH-2025-030,Adeniyi Nifemi,31,25,56
+JSS2B,Business_Studies,TCH-2025-034,Akeju Emmanuel,28,29,57
+JSS2B,Business_Studies,TCH-2025-035,Akindutire Michael,34,40,74
+JSS2B,Business_Studies,TCH-2025-036,Asuluka Obioma,22,21,43
+JSS2B,Business_Studies,TCH-2025-038,Dada Ayodeji,33,36,69
+JSS2B,Business_Studies,TCH-2025-039,Dickson Samson,25,27,52
+JSS2B,Business_Studies,TCH-2025-040,Idowu Kehinde,30,30,60
+JSS2B,Business_Studies,TCH-2025-041,Ikujuni Samuel,29,31,60
+JSS2B,Business_Studies,TCH-2025-045,Jonathan Frednard,23,21,44
+JSS2B,Business_Studies,TCH-2025-048,Okezueze Ifechukwu,34,40,74
+JSS2B,Business_Studies,TCH-2025-051,Owoade Praise,32,42,74
+JSS2B,Business_Studies,TCH-2025-050,Onibodo Quadri,28,,
+JSS2B,Business_Studies,TCH-2025-049,Oni Fikayo,27,26,53
+JSS2B,Business_Studies,TCH-2025-054,Sandy Enoch,33,53,86
+JSS2B,Business_Studies,TCH-2025-055,Shokoya Imole,34,47,81
+JSS2B,Business_Studies,TCH-2025-032,Adeyemi Modesire,34,46,80
+JSS2B,Business_Studies,TCH-2025-033,Agbo Wonderful,40,52,92
+JSS2B,Business_Studies,TCH-2025-043,Ishola Suliat,40,53,93
+JSS2B,Business_Studies,TCH-2025-044,Jewoola Olamide,28,52,80
+JSS2B,Business_Studies,TCH-2025-046,Makinde Tofunmi,31,21,52
+JSS2B,Business_Studies,TCH-2025-047,Odulate Boluwatife,38,49,87
+JSS2B,Business_Studies,TCH-2026-103,Olushola Esther,26,36,62
+JSS2B,Business_Studies,TCH-2025-037,Babarinde Testimony,27,17,44
+JSS2B,Business_Studies,TCH-2026-104,Busari Yusuf,36,52,88
+JSS2B,Business_Studies,TCH-2026-102,Oyeniran Rokibat,30,47,77
+JSS2B,Business_Studies,TCH-2025-053,Safiriyu Simisola,37,46,83
+JSS2B,Business_Studies,TCH-2025-042,Irinyemi Halleluyah,40,48,88
+JSS2B,Business_Studies,TCH-2025-057,Ubi Richard Victoria,38,38,76
+JSS2B,Business_Studies,TCH-2025-058,Yusuff Salamat Semilore,30,29,59
+SS2 Science,Digital_Technology,TCH-2025-192,Akinyugha Taiwo,,53,
+SS2 Science,Digital_Technology,TCH-2025-205,Emmanuel Godiva,,57,
+SS2 Science,Digital_Technology,TCH-2025-211,Julius-Caleb Okenwan,,50,
+SS2 Science,Digital_Technology,TCH-2025-227,Opaje Teniola,,21,
+SS2 Science,Digital_Technology,TCH-2025-195,Alexander Chukwu,,29,
+SS2 Science,Digital_Technology,TCH-2025-201,Balogun Momeen,,21,
+SS2 Science,Digital_Technology,TCH-2025-229,Opeyemi Sultan,,23,
+SS2 Science,Digital_Technology,TCH-2025-209,Hilary Favour,,34,
+SS2 Science,Digital_Technology,TCH-2025-185,Abimbola Israel,,23,
+SS2 Science,Digital_Technology,TCH-2025-197,Ashaye Damilola,,40,
+SS2 Science,Digital_Technology,TCH-2025-225,Oni Ezekiel,,37,
+SS2 Science,Digital_Technology,TCH-2025-189,Ajayi Aminat,,35,
+SS2 Science,Digital_Technology,TCH-2025-200,Bakare Nifemi,,21,
+SS2 Science,Digital_Technology,TCH-2025-194,Akpoveta Daniel,,33,
+SS2 Science,Digital_Technology,TCH-2025-196,Amos Savior,,28,
+SS2 Science,Digital_Technology,TCH-2025-190,Ajewole Darasimi,,23,
+SS2 Science,Digital_Technology,TCH-2025-184,Abdullateef Abdulsalam,,35,
+SS2 Science,Digital_Technology,TCH-2025-224,Oluwatoyin Eniola,,33,
+SS2 Science,Digital_Technology,TCH-2026-079,Inaku Elizabeth,,33,
+SS2 Science,Digital_Technology,TCH-2025-204,Durosimi Abdullateef,,45,
+SS2 Science,Digital_Technology,TCH-2025-214,Musa Nimotallahi,,39,
+SS2 Science,Digital_Technology,TCH-2025-186,Adebayo Ayomide,,36,
+SS2 Science,Digital_Technology,TCH-2026-076,Yusuf Farida Iye,,34,
+SS2 Science,Digital_Technology,TCH-2025-193,Akoshile Hameedah,,35,
+SS2 Science,Digital_Technology,TCH-2026-078,Akeredolu Abigail,,22,
+SS2 Science,Digital_Technology,TCH-2025-218,Okebiyi Blessing,,23,
+SS2 Science,Digital_Technology,TCH-2025-210,Jimoh Yewande,,25,
+SS2 Science,Digital_Technology,TCH-2026-080,Babayemi Favour,,19,
+SS2 Science,Digital_Technology,TCH-2025-219,Okebugwu Michael,,32,
+SS2 Science,Digital_Technology,TCH-2025-198,Ayangbola Damola,,37,
+SS2 Science,Digital_Technology,TCH-2025-233,Sunday Isaac,,44,
+SS2 Science,Digital_Technology,TCH-2025-228,Opeyemi Michael,,30,
+SS2 Science,Digital_Technology,TCH-2025-215,Ogbueje Nannette,,38,
+SS2 Science,Digital_Technology,TCH-2026-081,Olugbode Tajudeen,,37,
+SS2 Science,Digital_Technology,TCH-2025-223,Olubiyi Olamide,,25,
+SS2 Science,Digital_Technology,TCH-2025-222,Olaniyan Emmanuel,,26,
+SS2 Science,Digital_Technology,TCH-2025-231,Samuel Benjamin,,21,
+SS2 Science,Digital_Technology,TCH-2025-199,Bakare Amirat,,20,
+SS2 Science,Digital_Technology,TCH-2025-191,Ajibola Rodiat,,15,
+SS2 Science,Digital_Technology,TCH-2025-212,Lawal Promise,,18,
+SS2 Actuarial,Digital_Technology,TCH-2025-268,Awodiya Amazing-Grace,,36,
+SS2 Actuarial,Digital_Technology,TCH-2025-239,Oche ojochegbe michael,,27,
+SS2 Actuarial,Digital_Technology,TCH-2025-267,Musa emmanuella,,44,
+SS2 Actuarial,Digital_Technology,TCH-2026-084,Olayinka Keziah,,36,
+SS2 Actuarial,Digital_Technology,TCH-2025-252,Ajayi fiyinfoluwa,,26,
+SS2 Actuarial,Digital_Technology,TCH-2025-253,Bello opeyemi,,15,
+SS2 Actuarial,Digital_Technology,TCH-2025-269,Ofonime Success,,31,
+SS2 Actuarial,Digital_Technology,TCH-2025-235,Arekwen clement,,28,
+SS2 Actuarial,Digital_Technology,TCH-2025-250,Mohammed fayade,,15,
+SS2 Actuarial,Digital_Technology,TCH-2025-256,Idowu Amidat,,16,
+SS2 Actuarial,Digital_Technology,TCH-2025-238,Khalid lateef,,32,
+SS2 Actuarial,Digital_Technology,TCH-2025-259,Olukoja omowunmi,,24,
+SS2 Actuarial,Digital_Technology,TCH-2025-257,Ikujuni Oluwasikemi,,35,
+SS2 Actuarial,Digital_Technology,TCH-2025-266,Akinyugha kehinde,,38,
+SS2 Actuarial,Digital_Technology,TCH-2025-377,Ilo Joseph,,40,
+SS2 Actuarial,Digital_Technology,TCH-2025-254,Falope oluwajomiloju,,47,
+SS2 Actuarial,Digital_Technology,TCH-2025-248,Friday Destiny,,23,
+SS2 Actuarial,Digital_Technology,TCH-2025-237,Kehinde anjolaoluwa,,28,
+SS2 Actuarial,Digital_Technology,TCH-2026-082,Falola Omotayo,,45,
+SS2 Actuarial,Digital_Technology,TCH-2025-188,Adeshina Fawaz,,30,
+SS2 Actuarial,Digital_Technology,TCH-2026-083,Aduloju Fortune,,34,
+SS2 Actuarial,Digital_Technology,TCH-2025-263,Idris mariam,,22,
+SS2 Actuarial,Digital_Technology,TCH-2025-260,Onojah Victoria,,17,
+SS2 Actuarial,Digital_Technology,TCH-2025-247,Aiwe Destiny,,15,
+SS2 Actuarial,Digital_Technology,TCH-2025-264,Nosiru halimat,,22,
+SS2 Actuarial,Digital_Technology,TCH-2025-261,Tijani Aishat,,16,
+SS2 Actuarial,Digital_Technology,TCH-2025-234,Abdulmojeed Saheed,,19,
+SS2 Actuarial,Digital_Technology,TCH-2025-241,Oni peter,,14,
+SS1 Actuarial,Digital_Technology,TCH-2025-149,Toheeb Waheeb Aduragbemi,,17,
+SS1 Actuarial,Digital_Technology,TCH-2025-176,Opatimeyin David,,9,
+SS1 Actuarial,Digital_Technology,TCH-2025-118,Adebayo Favour,,26,
+SS1 Actuarial,Digital_Technology,TCH-2025-133,Irinyemi Jomiloju Praise,,45,
+SS1 Actuarial,Digital_Technology,TCH-2026-066,Monday Hope,,27,
+SS1 Actuarial,Digital_Technology,TCH-2025-117,Adebayo Dorcas,,48,
+SS1 Actuarial,Digital_Technology,TCH-2025-143,Oluborode True Vine,,25,
+SS1 Actuarial,Digital_Technology,TCH-2025-122,Akinbiyi Glory,,28,
+SS1 Actuarial,Digital_Technology,TCH-2025-131,Garba Albarka,,28,
+SS1 Actuarial,Digital_Technology,TCH-2025-132,Ibhadore Godswill,,23,
+SS1 Actuarial,Digital_Technology,TCH-2025-135,Nanmwa Victor,,25,
+SS1 Actuarial,Digital_Technology,TCH-2025-170,Medua Angel,,46,
+SS1 Actuarial,Digital_Technology,TCH-2025-121,Akanji Favour,,51,
+SS1 Actuarial,Digital_Technology,TCH-2026-065,Obiora Kenneth,,27,
+SS1 Actuarial,Digital_Technology,TCH-2025-155,Adebisi Ayomide,,29,
+SS1 Actuarial,Digital_Technology,TCH-2025-171,Nyakos Naimat,,32,
+SS1 Actuarial,Digital_Technology,TCH-2025-140,Okwuabudike Victoria,,31,
+SS1 Actuarial,Digital_Technology,TCH-2026-062,Akeredolu Damilare,,20,
+SS1 Actuarial,Digital_Technology,TCH-2025-165,Enabulele Israel,,27,
+SS1 Actuarial,Digital_Technology,TCH-2025-148,Sunny Blessing,,30,
+SS1 Actuarial,Digital_Technology,TCH-2025-151,Yusuf Taiwo,,18,
+SS1 Actuarial,Digital_Technology,TCH-2025-175,Onafowokan Ridwan,,23,
+SS1 Actuarial,Digital_Technology,TCH-2025-138,Nyakos Nurudeen,,30,
+SS1 Actuarial,Digital_Technology,TCH-2025-166,Faluyi Israel,,30,
+SS1 Actuarial,Digital_Technology,TCH-2025-164,Balogun Tobiloba,,44,
+SS1 Actuarial,Digital_Technology,TCH-2026-063,Akintoye Ibrahim,,31,
+SS1 Actuarial,Digital_Technology,TCH-2026-067,Bello Ibrahim,,21,
+SS1 Actuarial,Digital_Technology,TCH-2025-120,Afolayan Joshua,,35,
+SS1 Actuarial,Digital_Technology,TCH-2026-061,Osideko Oyinkosola Mary,,35,
+SS1 Actuarial,Digital_Technology,TCH-2026-064,Murphy Ubongabasi,,28,
+SS1 Science,Digital_Technology,TCH-2025-182,Soyode Emmanuella,,28,
+SS1 Science,Digital_Technology,TCH-2025-178,Popoola Aduragbemi,,41,
+SS1 Science,Digital_Technology,TCH-2025-119,Adeniyi Darasimi,,26,
+SS1 Science,Digital_Technology,TCH-2026-086,Ochube David,,41,
+SS1 Science,Digital_Technology,TCH-2025-129,Fatuki Oluwanifemi,,22,
+SS1 Science,Digital_Technology,TCH-2026-071,Oladeji Abdul-Ganiyu,,21,
+SS1 Science,Digital_Technology,TCH-2025-174,Olukotun Feranmi,,24,
+SS1 Science,Digital_Technology,TCH-2025-142,Olowu Faosiyat,,38,
+SS1 Science,Digital_Technology,TCH-2025-159,Agbo Favour,,44,
+SS1 Science,Digital_Technology,TCH-2025-139,Ogunlana Abdullahi,,20,
+SS1 Science,Digital_Technology,TCH-2025-125,Balogun Jomiloju,,50,
+SS1 Science,Digital_Technology,TCH-2025-172,Olajesu Kayode,,28,
+SS1 Science,Digital_Technology,TCH-2025-141,Olatunji Al-ameen,,30,
+SS1 Science,Digital_Technology,TCH-2025-177,Oyeniyi David,,40,
+SS1 Science,Digital_Technology,TCH-2025-181,Samuel Zainab,,25,
+SS1 Science,Digital_Technology,TCH-2025-130,Folorunsho Precious,,23,
+SS1 Science,Digital_Technology,TCH-2025-128,Emmanuel Priscilla,,36,
+SS1 Science,Digital_Technology,TCH-2026-074,Odunsi Oluwadarasimi,,38,
+SS1 Science,Digital_Technology,TCH-2026-073,Ajayi Toluwase,,58,
+SS1 Science,Digital_Technology,TCH-2025-158,Adewunmi Oluwademilade,,21,
+SS1 Science,Digital_Technology,TCH-2025-153,Abdul-Rasaq Somod,,47,
+SS1 Science,Digital_Technology,TCH-2025-169,Lawal Esther,,38,
+SS1 Science,Digital_Technology,TCH-2025-180,Samson Loveth,,39,
+SS1 Science,Digital_Technology,TCH-2026-068,Omotosho Elisha,,39,
+SS1 Science,Digital_Technology,TCH-2025-144,Oseni Abdulsamod,,45,
+SS1 Science,Digital_Technology,TCH-2025-150,Wisdom Donald,,25,
+SS1 Science,Digital_Technology,TCH-2025-167,Folorunsho Alexander,,43,
+SS1 Science,Digital_Technology,TCH-2025-137,Nelson Sonia C.C,,35,
+SS1 Science,Digital_Technology,TCH-2026-085,Adamolekun Delight,,23,
+SS1 Science,Digital_Technology,TCH-2026-069,Hassan Haniff,,31,
+SS1 Science,Digital_Technology,TCH-2026-072,Dominion Nekabari,,35,
+SS1 Science,Digital_Technology,TCH-2025-154,Adebisi Aishat,,21,
+SS1 Science,Digital_Technology,TCH-2025-179,Rotimi Eniola,,28,
+SS1 Science,Digital_Technology,TCH-2025-152,Yusuff Abdul Sattar,,31,
+SS1 Science,Digital_Technology,TCH-2025-145,Owoyele Ramadan,,30,
+SS1 Science,Digital_Technology,TCH-2025-173,Olasunkanmi Ayobami,,54,
+SS1 Science,Digital_Technology,TCH-2025-160,Akinfe Christianah,,41,
+SS1 Science,Digital_Technology,TCH-2026-070,Salimonu Maimuna,,29,
+SS1 Science,Digital_Technology,TCH-2025-168,Gabriel Peace,,28,
+SS1 Science,Digital_Technology,TCH-2025-183,Uduakhomo Peace,,28,
+SS1 Science,Digital_Technology,TCH-2025-157,Adeniyi Korede,,28,
+SS1 Science,Digital_Technology,TCH-2025-156,Adebisi Yusuf,,14,
+SS1 Science,Digital_Technology,TCH-2025-134,Kolade Idera,,49,
+SS1 Science,Digital_Technology,TCH-2026-075,Obaoye Daniel,,49,
+SS1 Science,Digital_Technology,TCH-2025-146,Oyewole Israel,,21,

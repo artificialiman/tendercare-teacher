@@ -176,6 +176,11 @@
               "exam": 18
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 16
+            },
+            {
               "name": "Basic Technology",
               "ca": 15,
               "exam": 11
@@ -199,6 +204,11 @@
               "name": "Yoruba",
               "ca": 12,
               "exam": 15
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 10,
+              "exam": 17
             }
           ],
           "pending_subjects": [
@@ -207,7 +217,7 @@
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: IRS and National Values Education. Basic Technology needs more work.",
-          "principal_remark": "Dropped from 50% to 37%. Poor; parents are invited to see the Principal."
+          "principal_remark": "Dropped from 50% to 36%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

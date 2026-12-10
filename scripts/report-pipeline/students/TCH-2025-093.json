@@ -143,13 +143,18 @@
               "name": "French",
               "ca": 15,
               "exam": 20
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 20,
+              "exam": 10
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and National Values Education. Yoruba needs more work.",
-          "principal_remark": "Dropped from 51% to 29%. Poor; parents are invited to see the Principal."
+          "principal_remark": "Dropped from 51% to 30%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

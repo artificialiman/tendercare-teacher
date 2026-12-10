@@ -73,7 +73,9 @@
               "exam": 31
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: Chemistry and Civic Education. Biology needs more work.",
           "principal_remark": "Below average; parents should monitor study at home."
         },

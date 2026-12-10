@@ -73,7 +73,9 @@
               "exam": 24
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and English Language. Mathematics needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

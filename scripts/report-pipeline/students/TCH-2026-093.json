@@ -90,12 +90,17 @@
               "name": "French",
               "ca": 40,
               "exam": 50
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 38,
+              "exam": 54
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: National Values Education and French; keep building on them.",
+          "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
           "principal_remark": "Excellent; keep it up."
         },
         {

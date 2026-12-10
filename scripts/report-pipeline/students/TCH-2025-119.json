@@ -63,7 +63,9 @@
               "exam": 44
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: Civic Education and Livestock. Biology needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

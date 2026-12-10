@@ -90,7 +90,9 @@
               "exam": 61
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and English Language; more effort will lift the result.",
           "principal_remark": "Dropped from 79% to 64%. Good; more effort will bring better grades."
         },

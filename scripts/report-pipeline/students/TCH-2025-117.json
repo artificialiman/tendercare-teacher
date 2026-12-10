@@ -73,7 +73,9 @@
               "exam": 38
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Above the class average this term. Strong points: Economics and Civic Education; keep building on them.",
           "principal_remark": "Good; more effort will bring better grades."
         },

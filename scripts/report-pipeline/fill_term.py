@@ -37,7 +37,7 @@ REPORT_NAME = {
     'biology': 'Biology', 'government': 'Government', 'literature': 'Literature in English',
     'commerce': 'Commerce', 'marketing': 'Marketing', 'economics': 'Economics', 'accounting': 'Accounting',
     'further-math': 'Further Mathematics', 'physics': 'Physics', 'chemistry': 'Chemistry',
-    'data-processing': 'Data Processing', 'intermediate-science': 'Intermediate Science',
+    'data-processing': 'Digital Technology', 'intermediate-science': 'Intermediate Science',
     'social-cit-ed': 'Social & Citizenship Education', 'computer': 'Computer Studies', 'basic-science': 'Basic Science',
 }
 TERM_NAMES = {1: 'First', 2: 'Second', 3: 'Third'}

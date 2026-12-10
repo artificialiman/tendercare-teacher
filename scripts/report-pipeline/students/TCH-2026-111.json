@@ -95,13 +95,18 @@
               "name": "French",
               "ca": 40,
               "exam": 30
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 29,
+              "exam": 51
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and Physical & Health Education; more effort will lift the result.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "principal_remark": "Very good; aim higher."
         },
         {
           "term_name": "Second",

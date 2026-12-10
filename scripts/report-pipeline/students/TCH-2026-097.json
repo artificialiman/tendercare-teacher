@@ -67,6 +67,11 @@
               "exam": 18
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 13
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 26
@@ -90,6 +95,11 @@
               "name": "Yoruba",
               "ca": 16,
               "exam": 44
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 20,
+              "exam": 13
             }
           ],
           "pending_subjects": [

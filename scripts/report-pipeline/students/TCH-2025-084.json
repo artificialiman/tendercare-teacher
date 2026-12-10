@@ -186,6 +186,11 @@
               "exam": 19
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 23
+            },
+            {
               "name": "Basic Technology",
               "ca": 24,
               "exam": 45
@@ -204,6 +209,11 @@
               "name": "Yoruba",
               "ca": 31,
               "exam": 54
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 25,
+              "exam": 41
             }
           ],
           "pending_subjects": [
@@ -212,7 +222,7 @@
             "Digital Technology"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Yoruba and Physical & Health Education; more effort will lift the result.",
-          "principal_remark": "Steady at 65%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 64% to 63%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

@@ -48,6 +48,11 @@
               "exam": 20
             },
             {
+              "name": "Business Studies",
+              "ca": 31,
+              "exam": 21
+            },
+            {
               "name": "Basic Technology",
               "ca": 31,
               "exam": 33
@@ -76,11 +81,10 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

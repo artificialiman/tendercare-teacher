@@ -116,7 +116,9 @@
               "exam": 55
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Digital Technology"
+          ],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and CRS; keep building on them.",
           "principal_remark": "Very good; aim higher."
         },

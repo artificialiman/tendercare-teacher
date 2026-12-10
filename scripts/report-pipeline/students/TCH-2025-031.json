@@ -120,6 +120,11 @@
               "exam": 13
             },
             {
+              "name": "Business Studies",
+              "ca": 30,
+              "exam": 28
+            },
+            {
               "name": "Basic Technology",
               "ca": 21,
               "exam": 19
@@ -148,11 +153,10 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and French. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Dropped from 50% to 43%. Below average; parents should monitor study at home."
+          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Business Studies. Cultural & Creative Arts needs more work.",
+          "principal_remark": "Dropped from 50% to 45%. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

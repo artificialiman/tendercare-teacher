@@ -72,6 +72,11 @@
               "exam": 8
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 15
+            },
+            {
               "name": "Basic Technology",
               "ca": 14,
               "exam": 6
@@ -85,6 +90,11 @@
               "name": "Yoruba",
               "ca": 16,
               "exam": 14
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 15,
+              "exam": 8
             }
           ],
           "pending_subjects": [
@@ -93,7 +103,7 @@
             "Physical & Health Education",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Mathematics. Basic Technology needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Horticulture. Basic Technology needs more work.",
           "principal_remark": "Poor; parents are invited to see the Principal."
         },
         {

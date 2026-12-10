@@ -120,6 +120,11 @@
               "exam": 40
             },
             {
+              "name": "Business Studies",
+              "ca": 25,
+              "exam": 27
+            },
+            {
               "name": "Basic Technology",
               "ca": 29,
               "exam": 39
@@ -146,7 +151,6 @@
             }
           ],
           "pending_subjects": [
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Basic Technology and CRS. Cultural & Creative Arts needs more work.",

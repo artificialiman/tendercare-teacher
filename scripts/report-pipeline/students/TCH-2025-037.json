@@ -120,6 +120,11 @@
               "exam": 21
             },
             {
+              "name": "Business Studies",
+              "ca": 27,
+              "exam": 17
+            },
+            {
               "name": "Basic Technology",
               "ca": 35,
               "exam": 26
@@ -148,7 +153,6 @@
           "pending_subjects": [
             "History",
             "Horticulture",
-            "Business Studies",
             "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Cultural & Creative Arts needs more work.",
