@@ -1,18 +1,56 @@
 {
   "_note": "Subject teacher's initials printed beside each subject on the current session's report sheets. Keys are subject names exactly as they appear in student files. 'all' applies to junior and senior; 'junior'/'senior' override it. Subjects not listed print a blank.",
-  "Literature":             {"all": "B.C"},
-  "Literature in English":  {"all": "B.C"},
-  "Marketing":              {"all": "FA"},
-  "Commerce":               {"all": "FA"},
-  "Livestock":              {"all": "O.K"},
-  "Agricultural Science":   {"all": "O.K"},
-  "Agriculture":            {"all": "O.K"},
-  "Mathematics":            {"junior": "M.Y", "senior": "Mr Tony"},
-  "Maths":                  {"junior": "M.Y", "senior": "Mr Tony"},
-  "Physics":                {"all": "Mr Tony"},
-  "Digital Technology":     {"all": "Iman.C.B"},
-  "Further Mathematics":    {"all": "Iman.C.B"},
-  "Accounting":             {"all": "Mr Seun"},
-  "Chemistry":              {"all": "Mr D.A"},
-  "Biology":                {"all": "R.C"}
+  "Literature": {
+    "all": "B.C"
+  },
+  "Literature in English": {
+    "all": "B.C"
+  },
+  "Marketing": {
+    "all": "FA"
+  },
+  "Commerce": {
+    "all": "FA"
+  },
+  "Livestock": {
+    "all": "O.K"
+  },
+  "Agricultural Science": {
+    "all": "O.K"
+  },
+  "Agriculture": {
+    "all": "O.K"
+  },
+  "Mathematics": {
+    "junior": "M.Y",
+    "senior": "Mr Tony"
+  },
+  "Maths": {
+    "junior": "M.Y",
+    "senior": "Mr Tony"
+  },
+  "Physics": {
+    "all": "Mr Tony"
+  },
+  "Digital Technology": {
+    "all": "Iman.C.B"
+  },
+  "Further Mathematics": {
+    "all": "Iman.C.B"
+  },
+  "Accounting": {
+    "all": "Mr Seun"
+  },
+  "Chemistry": {
+    "all": "Mr D.A"
+  },
+  "Biology": {
+    "all": "R.C"
+  },
+  "Basic Technology": {
+    "all": "I.M"
+  },
+  "History": {
+    "all": "A.I"
+  }
 }
