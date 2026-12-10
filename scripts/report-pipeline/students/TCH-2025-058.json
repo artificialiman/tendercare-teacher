@@ -53,6 +53,11 @@
               "exam": 15
             },
             {
+              "name": "Horticulture",
+              "ca": 21,
+              "exam": 14
+            },
+            {
               "name": "Business Studies",
               "ca": 30,
               "exam": 29
@@ -96,17 +101,10 @@
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 12
-            },
-            {
-              "name": "Horticulture",
-              "ca": 21,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: English Language and National Values Education. Intermediate Science needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: English Language and National Values Education. Intermediate Science needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

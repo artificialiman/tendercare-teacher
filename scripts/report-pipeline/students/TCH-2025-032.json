@@ -128,6 +128,11 @@
               "exam": 43
             },
             {
+              "name": "Horticulture",
+              "ca": 34,
+              "exam": 33
+            },
+            {
               "name": "Business Studies",
               "ca": 34,
               "exam": 46
@@ -166,16 +171,9 @@
               "name": "Intermediate Science",
               "ca": 25,
               "exam": 37
-            },
-            {
-              "name": "Horticulture",
-              "ca": 34,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and Digital Technology; keep building on them.",
           "principal_remark": "Improved from 64% to 72%: commendable effort. Very good; aim higher."
         },

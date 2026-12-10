@@ -24513,9 +24513,11 @@
    "student_id": "TCH-2025-016",
    "subject_id": "horticulture",
    "ca": 24,
-   "exam": null,
+   "exam": 15,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-017",
@@ -24621,9 +24623,11 @@
    "student_id": "TCH-2025-028",
    "subject_id": "horticulture",
    "ca": 22,
-   "exam": null,
+   "exam": 23,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-029",
@@ -24636,172 +24640,272 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210g.json"
   },
   {
+   "student_id": "TCH-2025-030",
+   "subject_id": "horticulture",
+   "ca": 20,
+   "exam": 13,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
    "student_id": "TCH-2025-031",
    "subject_id": "horticulture",
    "ca": 30,
-   "exam": null,
+   "exam": 21,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-032",
    "subject_id": "horticulture",
    "ca": 34,
-   "exam": null,
+   "exam": 33,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-033",
    "subject_id": "horticulture",
    "ca": 34,
-   "exam": null,
+   "exam": 48,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-034",
    "subject_id": "horticulture",
    "ca": 24,
-   "exam": null,
+   "exam": 17,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-035",
    "subject_id": "horticulture",
    "ca": 34,
-   "exam": null,
+   "exam": 23,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-036",
    "subject_id": "horticulture",
    "ca": 17,
-   "exam": null,
+   "exam": 13,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-037",
    "subject_id": "horticulture",
    "ca": 30,
-   "exam": null,
+   "exam": 13,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-038",
    "subject_id": "horticulture",
    "ca": 27,
-   "exam": null,
+   "exam": 22,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-039",
+   "subject_id": "horticulture",
+   "ca": 20,
+   "exam": 19,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-040",
    "subject_id": "horticulture",
    "ca": 31,
-   "exam": null,
+   "exam": 25,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-041",
    "subject_id": "horticulture",
    "ca": 26,
-   "exam": null,
+   "exam": 19,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-042",
    "subject_id": "horticulture",
    "ca": 36,
-   "exam": null,
+   "exam": 38,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-043",
    "subject_id": "horticulture",
    "ca": 40,
-   "exam": null,
+   "exam": 49,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-044",
    "subject_id": "horticulture",
    "ca": 35,
-   "exam": null,
+   "exam": 34,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-045",
    "subject_id": "horticulture",
    "ca": 25,
-   "exam": null,
+   "exam": 14,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-046",
    "subject_id": "horticulture",
    "ca": 38,
-   "exam": null,
+   "exam": 11,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-047",
    "subject_id": "horticulture",
    "ca": 33,
-   "exam": null,
+   "exam": 28,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-048",
+   "subject_id": "horticulture",
+   "ca": 20,
+   "exam": 34,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-049",
+   "subject_id": "horticulture",
+   "ca": 20,
+   "exam": 11,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-050",
+   "subject_id": "horticulture",
+   "ca": 20,
+   "exam": null,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-051",
    "subject_id": "horticulture",
    "ca": 30,
-   "exam": null,
+   "exam": 24,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-053",
    "subject_id": "horticulture",
    "ca": 28,
-   "exam": null,
+   "exam": 47,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-054",
+   "subject_id": "horticulture",
+   "ca": 20,
+   "exam": 17,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-055",
    "subject_id": "horticulture",
    "ca": 35,
-   "exam": null,
+   "exam": 40,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-057",
    "subject_id": "horticulture",
    "ca": 36,
-   "exam": null,
+   "exam": 23,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-058",
    "subject_id": "horticulture",
    "ca": 21,
-   "exam": null,
+   "exam": 14,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-059",
@@ -25074,6 +25178,86 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
   },
   {
+   "student_id": "TCH-2025-091",
+   "subject_id": "horticulture",
+   "ca": 18,
+   "exam": 18,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-092",
+   "subject_id": "horticulture",
+   "ca": 16,
+   "exam": 16,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-093",
+   "subject_id": "horticulture",
+   "ca": 13,
+   "exam": 14,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-094",
+   "subject_id": "horticulture",
+   "ca": 29,
+   "exam": 32,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-095",
+   "subject_id": "horticulture",
+   "ca": 27,
+   "exam": 12,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-096",
+   "subject_id": "horticulture",
+   "ca": 28,
+   "exam": 28,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-097",
+   "subject_id": "horticulture",
+   "ca": 40,
+   "exam": 50,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-098",
+   "subject_id": "horticulture",
+   "ca": 36,
+   "exam": 44,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
    "student_id": "TCH-2025-099",
    "subject_id": "horticulture",
    "ca": 34,
@@ -25082,6 +25266,94 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
    "exam_at": "2026-12-10T08:00:00.000Z",
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+  },
+  {
+   "student_id": "TCH-2025-101",
+   "subject_id": "horticulture",
+   "ca": 40,
+   "exam": 36,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-103",
+   "subject_id": "horticulture",
+   "ca": 22,
+   "exam": 19,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-106",
+   "subject_id": "horticulture",
+   "ca": 40,
+   "exam": 49,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-107",
+   "subject_id": "horticulture",
+   "ca": 39,
+   "exam": 36,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-109",
+   "subject_id": "horticulture",
+   "ca": 40,
+   "exam": 56,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-111",
+   "subject_id": "horticulture",
+   "ca": 28,
+   "exam": 19,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-112",
+   "subject_id": "horticulture",
+   "ca": 22,
+   "exam": null,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-113",
+   "subject_id": "horticulture",
+   "ca": 14,
+   "exam": 28,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2025-114",
+   "subject_id": "horticulture",
+   "ca": 34,
+   "exam": 37,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2026-001",
@@ -25654,6 +25926,16 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210g.json"
   },
   {
+   "student_id": "TCH-2026-059",
+   "subject_id": "horticulture",
+   "ca": 37,
+   "exam": 56,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
    "student_id": "TCH-2026-060",
    "subject_id": "horticulture",
    "ca": 32,
@@ -25684,6 +25966,16 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209i.json"
   },
   {
+   "student_id": "TCH-2026-090",
+   "subject_id": "horticulture",
+   "ca": 38,
+   "exam": 47,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
    "student_id": "TCH-2026-091",
    "subject_id": "horticulture",
    "ca": 20,
@@ -25692,6 +25984,26 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
    "exam_at": "2026-12-10T08:00:00.000Z",
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+  },
+  {
+   "student_id": "TCH-2026-092",
+   "subject_id": "horticulture",
+   "ca": 12,
+   "exam": 7,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
+   "student_id": "TCH-2026-093",
+   "subject_id": "horticulture",
+   "ca": 25,
+   "exam": 49,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2026-094",
@@ -25754,6 +26066,16 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
   },
   {
+   "student_id": "TCH-2026-100",
+   "subject_id": "horticulture",
+   "ca": 39,
+   "exam": 37,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
+  },
+  {
    "student_id": "TCH-2026-101",
    "subject_id": "horticulture",
    "ca": 31,
@@ -25767,25 +26089,31 @@
    "student_id": "TCH-2026-102",
    "subject_id": "horticulture",
    "ca": 28,
-   "exam": null,
+   "exam": 25,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2026-103",
    "subject_id": "horticulture",
    "ca": 27,
-   "exam": null,
+   "exam": 19,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2026-104",
    "subject_id": "horticulture",
    "ca": 26,
-   "exam": null,
+   "exam": 35,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2026-105",
@@ -25844,6 +26172,16 @@
    "exam": null,
    "ca_at": "2026-12-10T08:00:00.000Z",
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+  },
+  {
+   "student_id": "TCH-2026-111",
+   "subject_id": "horticulture",
+   "ca": 24,
+   "exam": 44,
+   "ca_at": "2026-12-10T21:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json",
+   "exam_at": "2026-12-10T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210h.json"
   },
   {
    "student_id": "TCH-2025-030",
@@ -41956,5 +42294,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-10T15:52:04+00:00"
+ "updated": "2026-12-10T15:53:44+00:00"
 }

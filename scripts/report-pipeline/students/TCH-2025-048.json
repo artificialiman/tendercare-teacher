@@ -125,6 +125,11 @@
               "exam": 25
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 34
+            },
+            {
               "name": "Business Studies",
               "ca": 34,
               "exam": 40
@@ -167,7 +172,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Basic Technology; keep building on them.",
-          "principal_remark": "Slipped from 71% to 69%; guard against complacency. Get back on track; aim higher."
+          "principal_remark": "Slipped from 71% to 68%; guard against complacency. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

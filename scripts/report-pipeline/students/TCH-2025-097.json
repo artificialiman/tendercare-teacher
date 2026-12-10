@@ -115,6 +115,11 @@
               "exam": 37
             },
             {
+              "name": "Horticulture",
+              "ca": 40,
+              "exam": 50
+            },
+            {
               "name": "Basic Technology",
               "ca": 39,
               "exam": 51
@@ -152,7 +157,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: French and Physical & Health Education; keep building on them.",
-          "principal_remark": "Dropped from 89% to 82%; effort slackened this term. Get back on track; aim higher."
+          "principal_remark": "Dropped from 89% to 83%; effort slackened this term. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

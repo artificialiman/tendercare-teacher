@@ -120,6 +120,11 @@
               "exam": 19
             },
             {
+              "name": "Horticulture",
+              "ca": 28,
+              "exam": 47
+            },
+            {
               "name": "Business Studies",
               "ca": 37,
               "exam": 46
@@ -163,19 +168,13 @@
               "name": "CRS",
               "ca": 22,
               "exam": null
-            },
-            {
-              "name": "Horticulture",
-              "ca": 28,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "CRS",
-            "Horticulture"
+            "CRS"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Business Studies and Basic Technology; keep building on them.",
-          "principal_remark": "Dropped sharply from 72% to 64%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped sharply from 72% to 65%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

@@ -153,9 +153,16 @@
               "name": "Intermediate Science",
               "ca": 27,
               "exam": 33
+            },
+            {
+              "name": "Horticulture",
+              "ca": 22,
+              "exam": null
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Horticulture"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Digital Technology and Yoruba. CRS needs more work.",
           "principal_remark": "Fell steeply from 70% to 57%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

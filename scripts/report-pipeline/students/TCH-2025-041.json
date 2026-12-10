@@ -125,6 +125,11 @@
               "exam": 16
             },
             {
+              "name": "Horticulture",
+              "ca": 26,
+              "exam": 19
+            },
+            {
               "name": "Business Studies",
               "ca": 29,
               "exam": 31
@@ -163,18 +168,11 @@
               "name": "Intermediate Science",
               "ca": 30,
               "exam": 22
-            },
-            {
-              "name": "Horticulture",
-              "ca": 26,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
-          "principal_remark": "Fell steeply from 68% to 55%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 68% to 54%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

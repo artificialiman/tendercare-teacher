@@ -58,6 +58,11 @@
               "exam": 22
             },
             {
+              "name": "Horticulture",
+              "ca": 30,
+              "exam": 24
+            },
+            {
               "name": "Business Studies",
               "ca": 32,
               "exam": 42
@@ -96,18 +101,11 @@
               "name": "Intermediate Science",
               "ca": 39,
               "exam": 41
-            },
-            {
-              "name": "Horticulture",
-              "ca": 30,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and English Language; keep building on them.",
-          "principal_remark": "Very good; aim higher."
+          "principal_remark": "Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

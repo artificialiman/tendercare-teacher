@@ -125,6 +125,11 @@
               "exam": 17
             },
             {
+              "name": "Horticulture",
+              "ca": 30,
+              "exam": 13
+            },
+            {
               "name": "Business Studies",
               "ca": 27,
               "exam": 17
@@ -163,16 +168,9 @@
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 7
-            },
-            {
-              "name": "Horticulture",
-              "ca": 30,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Intermediate Science needs more work.",
           "principal_remark": "Fell steeply from 58% to 44%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

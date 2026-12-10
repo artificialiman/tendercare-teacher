@@ -160,12 +160,18 @@
               "exam": 9
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": null
+            },
+            {
               "name": "Business Studies",
               "ca": 28,
               "exam": null
             }
           ],
           "pending_subjects": [
+            "Horticulture",
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Intermediate Science needs more work.",

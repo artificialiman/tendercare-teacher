@@ -125,6 +125,11 @@
               "exam": 16
             },
             {
+              "name": "Horticulture",
+              "ca": 30,
+              "exam": 21
+            },
+            {
               "name": "Business Studies",
               "ca": 30,
               "exam": 28
@@ -163,18 +168,11 @@
               "name": "Intermediate Science",
               "ca": 12,
               "exam": 22
-            },
-            {
-              "name": "Horticulture",
-              "ca": 30,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Business Studies. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Dropped from 50% to 44%; effort slackened this term. Study daily and win back the lost marks."
+          "principal_remark": "Dropped from 50% to 45%; effort slackened this term. Study daily and win back the lost marks."
         },
         {
           "term_name": "Second",

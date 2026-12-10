@@ -53,6 +53,11 @@
               "exam": 16
             },
             {
+              "name": "Horticulture",
+              "ca": 38,
+              "exam": 11
+            },
+            {
               "name": "Business Studies",
               "ca": 31,
               "exam": 21
@@ -96,16 +101,9 @@
               "name": "Intermediate Science",
               "ca": 23,
               "exam": 32
-            },
-            {
-              "name": "Horticulture",
-              "ca": 38,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Digital Technology. Mathematics needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
