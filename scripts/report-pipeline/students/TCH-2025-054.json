@@ -143,6 +143,11 @@
               "name": "French",
               "ca": 30,
               "exam": 50
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 37,
+              "exam": 42
             }
           ],
           "pending_subjects": [
@@ -150,7 +155,7 @@
             "Digital Technology"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Business Studies and French; keep building on them.",
-          "principal_remark": "Dropped from 75% to 69%. Very good; aim higher."
+          "principal_remark": "Dropped from 75% to 70%. Very good; aim higher."
         },
         {
           "term_name": "Second",

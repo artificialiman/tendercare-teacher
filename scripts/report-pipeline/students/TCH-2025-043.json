@@ -143,6 +143,11 @@
               "name": "National Values Education",
               "ca": 38,
               "exam": 57
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 40,
+              "exam": 56
             }
           ],
           "pending_subjects": [
@@ -150,8 +155,8 @@
             "Horticulture",
             "Digital Technology"
           ],
-          "teacher_remark": "A top performer in the class this term. Strong points: Basic Technology and Physical & Health Education.",
-          "principal_remark": "Dropped from 90% to 87%. Excellent; keep it up."
+          "teacher_remark": "A top performer in the class this term. Strong points: Basic Technology and Intermediate Science.",
+          "principal_remark": "Dropped from 90% to 88%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

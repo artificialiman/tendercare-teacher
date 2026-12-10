@@ -148,6 +148,11 @@
               "name": "National Values Education",
               "ca": 26,
               "exam": 34
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 14,
+              "exam": 18
             }
           ],
           "pending_subjects": [
@@ -155,8 +160,8 @@
             "Horticulture",
             "Digital Technology"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and Yoruba. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Improved from 50% to 52%. Fair; work harder next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Yoruba. Intermediate Science needs more work.",
+          "principal_remark": "Steady at 50%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

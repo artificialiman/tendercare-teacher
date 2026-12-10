@@ -148,6 +148,11 @@
               "name": "National Values Education",
               "ca": 22,
               "exam": 19
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 12,
+              "exam": 6
             }
           ],
           "pending_subjects": [
@@ -155,8 +160,8 @@
             "Horticulture",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Physical & Health Education and Yoruba. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Dropped from 40% to 38%. Poor; parents are invited to see the Principal."
+          "teacher_remark": "Needs to improve a lot. Strong points: Physical & Health Education and Yoruba. Intermediate Science needs more work.",
+          "principal_remark": "Dropped from 40% to 36%. Poor; parents are invited to see the Principal."
         },
         {
           "term_name": "Second",

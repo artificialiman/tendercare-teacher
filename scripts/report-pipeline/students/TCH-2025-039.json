@@ -148,13 +148,18 @@
               "name": "National Values Education",
               "ca": 24,
               "exam": 33
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 18,
+              "exam": 20
             }
           ],
           "pending_subjects": [
             "Digital Technology"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and CRS. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Improved from 48% to 51%. Fair; work harder next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and CRS. Intermediate Science needs more work.",
+          "principal_remark": "Improved from 48% to 50%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

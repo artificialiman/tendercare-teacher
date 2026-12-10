@@ -148,6 +148,11 @@
               "name": "National Values Education",
               "ca": 36,
               "exam": 50
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 40,
+              "exam": 45
             }
           ],
           "pending_subjects": [
@@ -155,8 +160,8 @@
             "Horticulture",
             "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: National Values Education and English Language; keep building on them.",
-          "principal_remark": "Improved from 61% to 67%. Very good; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
+          "principal_remark": "Improved from 61% to 69%. Very good; aim higher."
         },
         {
           "term_name": "Second",

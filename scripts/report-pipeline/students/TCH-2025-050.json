@@ -143,6 +143,11 @@
               "name": "National Values Education",
               "ca": 22,
               "exam": 30
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 12,
+              "exam": 9
             }
           ],
           "pending_subjects": [
@@ -150,8 +155,8 @@
             "Business Studies",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
-          "principal_remark": "Dropped from 48% to 44%. Below average; parents should monitor study at home."
+          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Intermediate Science needs more work.",
+          "principal_remark": "Dropped from 48% to 42%. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",

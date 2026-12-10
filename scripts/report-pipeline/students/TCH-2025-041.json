@@ -148,6 +148,11 @@
               "name": "National Values Education",
               "ca": 38,
               "exam": 37
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 30,
+              "exam": 22
             }
           ],
           "pending_subjects": [
@@ -156,7 +161,7 @@
             "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Mathematics needs more work.",
-          "principal_remark": "Dropped from 68% to 57%. Good; more effort will bring better grades."
+          "principal_remark": "Dropped from 68% to 56%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

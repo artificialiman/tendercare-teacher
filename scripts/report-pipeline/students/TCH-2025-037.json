@@ -148,6 +148,11 @@
               "name": "National Values Education",
               "ca": 30,
               "exam": 23
+            },
+            {
+              "name": "Intermediate Science",
+              "ca": 20,
+              "exam": 7
             }
           ],
           "pending_subjects": [
@@ -155,8 +160,8 @@
             "Horticulture",
             "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Dropped from 58% to 46%. Fair; work harder next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Intermediate Science needs more work.",
+          "principal_remark": "Dropped from 58% to 44%. Below average; parents should monitor study at home."
         },
         {
           "term_name": "Second",
