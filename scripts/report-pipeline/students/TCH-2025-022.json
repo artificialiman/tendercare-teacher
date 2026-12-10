@@ -115,6 +115,11 @@
               "exam": 15
             },
             {
+              "name": "Horticulture",
+              "ca": 25,
+              "exam": 18
+            },
+            {
               "name": "Business Studies",
               "ca": 28,
               "exam": 25
@@ -158,16 +163,10 @@
               "name": "English Language",
               "ca": null,
               "exam": 24
-            },
-            {
-              "name": "Horticulture",
-              "ca": 25,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
-            "Horticulture"
+            "English Language"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and French. Cultural & Creative Arts needs more work.",
           "principal_remark": "Fair; work harder next term."

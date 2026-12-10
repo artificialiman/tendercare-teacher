@@ -1,0 +1,91 @@
+class,subject,student_id,name,ca,exam,total
+JSS2B,History,TCH-2025-043,Ishola Suliat,40,48,88
+JSS2B,History,TCH-2025-033,Agbo Wonderful,35,39,74
+JSS2B,History,TCH-2025-044,Jewoola Olamide,35,25,60
+JSS2B,History,TCH-2025-040,Idowu Kehinde,31,19,50
+JSS2B,History,TCH-2025-035,Akindutire Michael,36,25,61
+JSS2B,History,TCH-2025-054,Sandy Enoch,18,32,50
+JSS2B,History,TCH-2025-032,Adeyemi Modesire,34,43,77
+JSS2B,History,TCH-2025-047,Odulate Boluwatife,38,41,79
+JSS2B,History,TCH-2026-103,Olushola Esther,29,18,47
+JSS2B,History,TCH-2025-037,Babarinde Testimony,30.5,17,47.5
+JSS2B,History,TCH-2026-104,Busari Yusuf,28,28,56
+JSS2B,History,TCH-2025-042,Irinyemi Halleluyah,35,28,63
+JSS2B,History,TCH-2026-102,Oyeniran Rokibat,38,23,61
+JSS2B,History,TCH-2025-046,Makinde Tofunmi,38,16,54
+JSS2B,History,TCH-2025-034,Akeju Emmanuel,24,17,41
+JSS2B,History,TCH-2025-053,Safiriyu Simisola,36,19,55
+JSS2B,History,TCH-2025-057,Ubi Richard Victoria,38,28,66
+JSS2B,History,TCH-2025-058,Yusuff Salamat Semilore,21,15,36
+JSS2B,History,TCH-2025-041,Ikujuni Samuel,30,16,46
+JSS2B,History,TCH-2025-045,Jonathan Frednard,25,15,40
+JSS2B,History,TCH-2025-036,Asuluka Obioma,22,13,35
+JSS2B,History,TCH-2025-039,Dickson Samson,,14,
+JSS2B,History,TCH-2025-050,Onibodo Quadri,25,14,39
+JSS2B,History,TCH-2025-049,Oni Fikayo,,16,
+JSS2B,History,TCH-2025-048,Okezueze Ifechukwu,31,25,56
+JSS2B,History,TCH-2025-055,Shokoya Imole,37,27,64
+JSS2B,History,TCH-2025-051,Owoade Praise,28.5,22,50.5
+JSS2B,History,TCH-2025-038,Dada Ayodeji,30,14,44
+JSS2B,History,TCH-2025-030,Adeniyi Nifemi,34,26,60
+JSS2B,History,TCH-2025-031,Adeniyi Basit,37,16,53
+JSS2A,Horticulture,TCH-2025-020,Oduwaye Abdul-salam,32,32,64
+JSS2A,Horticulture,TCH-2025-015,Jackson Grace,39,52,91
+JSS2A,Horticulture,TCH-2025-024,Oni Grace Oluwadarasimi,40,42,82
+JSS2A,Horticulture,TCH-2025-007,Adeyemo Olamide,38,41,79
+JSS2A,Horticulture,TCH-2025-006,Adeoye Ikimot,40,41,81
+JSS2A,Horticulture,TCH-2026-107,Monday Victory,28,31,59
+JSS2A,Horticulture,TCH-2025-027,Rafiu Aishat,20,16,36
+JSS2A,Horticulture,TCH-2025-021,Ogunlana Aishat,40,48,88
+JSS2A,Horticulture,TCH-2025-019,Obaoye Adeola Ruth,35,37,72
+JSS2A,Horticulture,TCH-2025-003,Adebanjo Anjola,39,31,70
+JSS2A,Horticulture,TCH-2025-013,Hamzat Alaba,40,46,86
+JSS2A,Horticulture,TCH-2026-108,Ndubuisi Favour,23,22,45
+JSS2A,Horticulture,TCH-2025-001,Abraham Comfort Princess,35,45,80
+JSS2A,Horticulture,TCH-2025-014,Idowu Taiwo,35,17,52
+JSS2A,Horticulture,TCH-2026-060,Fakunmoju Enoch,32,30,62
+JSS2A,Horticulture,TCH-2025-029,Yusuf Al-meen,33,24,57
+JSS2A,Horticulture,TCH-2025-009,Ayegba Anthony,40,37,77
+JSS2A,Horticulture,TCH-2025-008,Adiukwu Chimuanya,33,33,66
+JSS2A,Horticulture,TCH-2025-004,Adegboye Adam,28,15,43
+JSS2A,Horticulture,TCH-2025-012,Enabulele Newton,40,43,83
+JSS2A,Horticulture,TCH-2025-002,Abraham Nanmwa,20,19,39
+JSS2A,Horticulture,TCH-2026-105,Olayinka Caleb,39,28,67
+JSS2A,Horticulture,TCH-2025-011,Ehigie Jeffrey,28,24,52
+JSS2A,Horticulture,TCH-2026-106,Oloyede Oluwatomisin,39,51,90
+JSS2A,Horticulture,TCH-2025-017,Mohammed Abdul-salam,20,29,49
+JSS2A,Horticulture,TCH-2025-023,Olukoga Akorede,39,35,74
+JSS2A,Horticulture,TCH-2025-022,Okwuabudike Michael,25,18,43
+JSS2A,Horticulture,TCH-2025-025,Otuole Innocent,20,18,38
+JSS2A,Horticulture,TCH-2025-026,Peter John,38,6,44
+JSS2A,Horticulture,TCH-2025-005,Ademola Daniel,38,37,75
+JSS2A,Horticulture,TCH-2026-109,Ogunleye Joshua,30,27,57
+JSS1B,Horticulture,TCH-2026-043,Oyesiji Prosper,22,19,41
+JSS1B,Horticulture,TCH-2026-050,Jimoh Abidat,40,44,84
+JSS1B,Horticulture,TCH-2026-045,Abdulakeem Aishat,40,46,86
+JSS1B,Horticulture,TCH-2026-057,Sanni Arafat,30,25,55
+JSS1B,Horticulture,TCH-2026-052,Olumide Sharon,36,40,76
+JSS1B,Horticulture,TCH-2026-037,Ajayi Inioluwa,34,48,82
+JSS1B,Horticulture,TCH-2026-055,Oyebode Mercy,37,39,76
+JSS1B,Horticulture,TCH-2026-038,Oluwaseun Samuel,26,39,65
+JSS1B,Horticulture,TCH-2026-087,Fakunle Eniola,32,43,75
+JSS1B,Horticulture,TCH-2026-046,Ajibola Aishat,36,32,68
+JSS1B,Horticulture,TCH-2026-051,Law Egbueje Kendra,30,37,67
+JSS1B,Horticulture,TCH-2026-033,Amos Owen,34,43,77
+JSS1B,Horticulture,TCH-2026-053,Okebiyi Phoebe,40,47,87
+JSS1B,Horticulture,TCH-2026-047,Abdulganiu Misturah,40,44,84
+JSS1B,Horticulture,TCH-2026-030,Abdulmojeed Aliamin,39,39,78
+JSS1B,Horticulture,TCH-2026-036,Lateef Malik,40,40,80
+JSS1B,Horticulture,TCH-2026-040,Olowu Faruq,35,15,50
+JSS1B,Horticulture,TCH-2026-056,Shobowalw Faith,40,45,85
+JSS1B,Horticulture,TCH-2026-042,Olusola James,40,52,92
+JSS1B,Horticulture,TCH-2026-054,Obaoye Dasola,27,37,64
+JSS1B,Horticulture,TCH-2026-044,Bakare Bamidele,36,46,82
+JSS1B,Horticulture,TCH-2026-039,Okezuoeze Kamsi,36,54,90
+JSS1B,Horticulture,TCH-2026-034,Elumezie Goodluck,33,30,63
+JSS1B,Horticulture,TCH-2026-049,Hassan Jazeelat,29,29,58
+JSS1B,Horticulture,TCH-2026-058,Toki Abigail,31,34,65
+JSS1B,Horticulture,TCH-2026-032,Alexander Chibuzor,34,46,80
+JSS1B,Horticulture,TCH-2026-035,Idowu Samson,33,23,56
+JSS1B,Horticulture,TCH-2026-031,Awodiya David Oluwadamilola,33,37,70
+JSS1B,Horticulture,TCH-2026-041,Yusuf Abdulwahab,27,38,65

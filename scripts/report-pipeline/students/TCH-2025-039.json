@@ -158,10 +158,17 @@
               "name": "Intermediate Science",
               "ca": 18,
               "exam": 20
+            },
+            {
+              "name": "History",
+              "ca": null,
+              "exam": 14
             }
           ],
-          "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and CRS. Intermediate Science needs more work.",
+          "pending_subjects": [
+            "History"
+          ],
+          "teacher_remark": "Below the class average this term. Strong points: Basic Technology and CRS. Intermediate Science needs more work.",
           "principal_remark": "Improved slightly from 48% to 50%. Fair; work harder next term."
         },
         {

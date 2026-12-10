@@ -120,6 +120,11 @@
               "exam": 37
             },
             {
+              "name": "History",
+              "ca": 18,
+              "exam": 32
+            },
+            {
               "name": "Business Studies",
               "ca": 33,
               "exam": 53
@@ -153,18 +158,11 @@
               "name": "Intermediate Science",
               "ca": 37,
               "exam": 42
-            },
-            {
-              "name": "History",
-              "ca": 18,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Business Studies and French; keep building on them.",
-          "principal_remark": "Dropped from 75% to 70%; effort slackened this term. Get back on track; aim higher."
+          "principal_remark": "Dropped from 75% to 69%; effort slackened this term. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

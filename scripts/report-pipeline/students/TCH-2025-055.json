@@ -120,6 +120,11 @@
               "exam": 45
             },
             {
+              "name": "History",
+              "ca": 37,
+              "exam": 27
+            },
+            {
               "name": "Business Studies",
               "ca": 34,
               "exam": 47
@@ -160,22 +165,16 @@
               "exam": 46
             },
             {
-              "name": "History",
-              "ca": 37,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 35,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and Intermediate Science; keep building on them.",
-          "principal_remark": "Dropped from 76% to 70%; effort slackened this term. Get back on track; aim higher."
+          "principal_remark": "Dropped from 76% to 69%; effort slackened this term. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

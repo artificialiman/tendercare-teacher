@@ -120,6 +120,11 @@
               "exam": 20
             },
             {
+              "name": "Horticulture",
+              "ca": 32,
+              "exam": 32
+            },
+            {
               "name": "Business Studies",
               "ca": 37,
               "exam": 34
@@ -158,16 +163,9 @@
               "name": "National Values Education",
               "ca": 34,
               "exam": 51
-            },
-            {
-              "name": "Horticulture",
-              "ca": 32,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Mathematics and National Values Education; more effort will lift the result.",
           "principal_remark": "Very good; aim higher."
         },

@@ -120,6 +120,11 @@
               "exam": 30
             },
             {
+              "name": "History",
+              "ca": 34,
+              "exam": 26
+            },
+            {
               "name": "Business Studies",
               "ca": 31,
               "exam": 25
@@ -158,18 +163,11 @@
               "name": "Intermediate Science",
               "ca": 29,
               "exam": 21
-            },
-            {
-              "name": "History",
-              "ca": 34,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: National Values Education and Basic Technology. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Dropped sharply from 67% to 56%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped sharply from 67% to 57%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

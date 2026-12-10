@@ -40,6 +40,11 @@
               "exam": 32
             },
             {
+              "name": "Horticulture",
+              "ca": 37,
+              "exam": 39
+            },
+            {
               "name": "Business Studies",
               "ca": 36,
               "exam": 38
@@ -75,21 +80,15 @@
               "exam": 49
             },
             {
-              "name": "Horticulture",
-              "ca": 37,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 40,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Horticulture",
             "National Values Education"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Basic Technology and Business Studies; more effort will lift the result.",
+          "teacher_remark": "Currently an average performer in the class. Strong points: Basic Technology and Horticulture; more effort will lift the result.",
           "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {

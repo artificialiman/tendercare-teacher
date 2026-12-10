@@ -120,6 +120,11 @@
               "exam": 21
             },
             {
+              "name": "History",
+              "ca": 30.5,
+              "exam": 17
+            },
+            {
               "name": "Business Studies",
               "ca": 27,
               "exam": 17
@@ -160,18 +165,12 @@
               "exam": 7
             },
             {
-              "name": "History",
-              "ca": 30.5,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 30,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Intermediate Science needs more work.",

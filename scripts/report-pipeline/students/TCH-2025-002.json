@@ -58,6 +58,11 @@
               "exam": 5
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 19
+            },
+            {
               "name": "Business Studies",
               "ca": 24,
               "exam": 28

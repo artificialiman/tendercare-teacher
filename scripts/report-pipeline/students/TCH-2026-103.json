@@ -53,6 +53,11 @@
               "exam": 19
             },
             {
+              "name": "History",
+              "ca": 29,
+              "exam": 18
+            },
+            {
               "name": "Business Studies",
               "ca": 26,
               "exam": 36
@@ -93,18 +98,12 @@
               "exam": 32
             },
             {
-              "name": "History",
-              "ca": 29,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 27,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Cultural & Creative Arts needs more work.",

@@ -40,6 +40,11 @@
               "exam": 23
             },
             {
+              "name": "Horticulture",
+              "ca": 33,
+              "exam": 23
+            },
+            {
               "name": "Business Studies",
               "ca": 36,
               "exam": 30
@@ -75,18 +80,12 @@
               "exam": 19
             },
             {
-              "name": "Horticulture",
-              "ca": 33,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 36,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Horticulture",
             "National Values Education"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and Basic Technology. Yoruba needs more work.",

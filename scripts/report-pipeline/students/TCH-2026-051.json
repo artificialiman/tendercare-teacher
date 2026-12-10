@@ -40,6 +40,11 @@
               "exam": 34
             },
             {
+              "name": "Horticulture",
+              "ca": 30,
+              "exam": 37
+            },
+            {
               "name": "Business Studies",
               "ca": 39,
               "exam": 43
@@ -75,18 +80,12 @@
               "exam": 33
             },
             {
-              "name": "Horticulture",
-              "ca": 30,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 40,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Horticulture",
             "National Values Education"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Business Studies and CRS. Yoruba needs more work.",

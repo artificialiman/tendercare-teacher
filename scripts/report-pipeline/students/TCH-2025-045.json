@@ -120,6 +120,11 @@
               "exam": 19
             },
             {
+              "name": "History",
+              "ca": 25,
+              "exam": 15
+            },
+            {
               "name": "Business Studies",
               "ca": 23,
               "exam": 21
@@ -160,18 +165,12 @@
               "exam": 14
             },
             {
-              "name": "History",
-              "ca": 25,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 25,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Yoruba. Intermediate Science needs more work.",

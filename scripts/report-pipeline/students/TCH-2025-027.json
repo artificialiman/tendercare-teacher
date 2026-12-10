@@ -115,6 +115,11 @@
               "exam": 13
             },
             {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": 16
+            },
+            {
               "name": "Business Studies",
               "ca": 33,
               "exam": 30
@@ -156,7 +161,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Digital Technology needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Horticulture needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

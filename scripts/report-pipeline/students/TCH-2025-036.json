@@ -120,6 +120,11 @@
               "exam": 11
             },
             {
+              "name": "History",
+              "ca": 22,
+              "exam": 13
+            },
+            {
               "name": "Business Studies",
               "ca": 22,
               "exam": 21
@@ -160,22 +165,16 @@
               "exam": 6
             },
             {
-              "name": "History",
-              "ca": 22,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 17,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Physical & Health Education and Yoruba. Intermediate Science needs more work.",
-          "principal_remark": "Dropped from 40% to 36%; effort slackened this term. This result is not acceptable and must change next term."
+          "principal_remark": "Dropped from 40% to 35%; effort slackened this term. This result is not acceptable and must change next term."
         },
         {
           "term_name": "Second",

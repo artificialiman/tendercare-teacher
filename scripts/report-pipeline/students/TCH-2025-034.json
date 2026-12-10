@@ -120,6 +120,11 @@
               "exam": 29
             },
             {
+              "name": "History",
+              "ca": 24,
+              "exam": 17
+            },
+            {
               "name": "Business Studies",
               "ca": 28,
               "exam": 29
@@ -160,22 +165,16 @@
               "exam": 18
             },
             {
-              "name": "History",
-              "ca": 24,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 24,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Yoruba. Intermediate Science needs more work.",
-          "principal_remark": "Steady at 49%. Fair; work harder next term."
+          "principal_remark": "Slipped from 50% to 49%; guard against complacency. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

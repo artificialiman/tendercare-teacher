@@ -120,6 +120,11 @@
               "exam": 45
             },
             {
+              "name": "History",
+              "ca": 35,
+              "exam": 39
+            },
+            {
               "name": "Business Studies",
               "ca": 40,
               "exam": 52
@@ -160,18 +165,12 @@
               "exam": 50
             },
             {
-              "name": "History",
-              "ca": 35,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 34,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "A top performer in the class this term. Strong points: Basic Technology and Business Studies.",

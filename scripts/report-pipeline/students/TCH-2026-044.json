@@ -35,6 +35,11 @@
               "exam": 40
             },
             {
+              "name": "Horticulture",
+              "ca": 36,
+              "exam": 46
+            },
+            {
               "name": "Business Studies",
               "ca": 36,
               "exam": 49
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Horticulture",
-              "ca": 36,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 40,
               "exam": null
@@ -87,11 +87,10 @@
           ],
           "pending_subjects": [
             "Mathematics",
-            "Horticulture",
             "National Values Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and CRS; keep building on them.",
-          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
+          "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {
           "term_name": "Second",

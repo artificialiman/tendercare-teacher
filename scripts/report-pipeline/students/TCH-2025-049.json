@@ -158,9 +158,16 @@
               "name": "Intermediate Science",
               "ca": 19,
               "exam": 18
+            },
+            {
+              "name": "History",
+              "ca": null,
+              "exam": 16
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "History"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and Basic Technology. Intermediate Science needs more work.",
           "principal_remark": "Fell steeply from 68% to 54%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

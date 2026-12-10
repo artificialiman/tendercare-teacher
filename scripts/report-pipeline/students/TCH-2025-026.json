@@ -58,6 +58,11 @@
               "exam": 18
             },
             {
+              "name": "Horticulture",
+              "ca": 38,
+              "exam": 6
+            },
+            {
               "name": "Business Studies",
               "ca": 40,
               "exam": 39
@@ -91,16 +96,9 @@
               "name": "National Values Education",
               "ca": 35,
               "exam": 25
-            },
-            {
-              "name": "Horticulture",
-              "ca": 38,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Yoruba. English Language needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },

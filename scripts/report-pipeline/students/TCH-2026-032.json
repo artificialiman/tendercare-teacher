@@ -40,6 +40,11 @@
               "exam": 40
             },
             {
+              "name": "Horticulture",
+              "ca": 34,
+              "exam": 46
+            },
+            {
               "name": "Business Studies",
               "ca": 39,
               "exam": 21
@@ -75,18 +80,12 @@
               "exam": 46
             },
             {
-              "name": "Horticulture",
-              "ca": 34,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 40,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Horticulture",
             "National Values Education"
           ],
           "teacher_remark": "Above the class average this term. Strong points: CRS and Basic Technology; keep building on them.",

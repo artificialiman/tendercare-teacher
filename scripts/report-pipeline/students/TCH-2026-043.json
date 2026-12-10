@@ -35,6 +35,11 @@
               "exam": 33
             },
             {
+              "name": "Horticulture",
+              "ca": 22,
+              "exam": 19
+            },
+            {
               "name": "Business Studies",
               "ca": 39,
               "exam": 38
@@ -75,11 +80,6 @@
               "exam": null
             },
             {
-              "name": "Horticulture",
-              "ca": 22,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 31,
               "exam": null
@@ -87,10 +87,9 @@
           ],
           "pending_subjects": [
             "English Language",
-            "Horticulture",
             "National Values Education"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Business Studies. Intermediate Science needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Business Studies. Horticulture needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

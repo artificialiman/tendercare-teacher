@@ -120,6 +120,11 @@
               "exam": 14
             },
             {
+              "name": "History",
+              "ca": 25,
+              "exam": 14
+            },
+            {
               "name": "Digital Technology",
               "ca": 15,
               "exam": 29
@@ -155,18 +160,12 @@
               "exam": 9
             },
             {
-              "name": "History",
-              "ca": 25,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 28,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Intermediate Science needs more work.",

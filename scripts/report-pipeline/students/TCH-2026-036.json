@@ -35,6 +35,11 @@
               "exam": 28
             },
             {
+              "name": "Horticulture",
+              "ca": 40,
+              "exam": 40
+            },
+            {
               "name": "Business Studies",
               "ca": 38,
               "exam": 45
@@ -75,18 +80,12 @@
               "exam": 27
             },
             {
-              "name": "Horticulture",
-              "ca": 40,
-              "exam": null
-            },
-            {
               "name": "National Values Education",
               "ca": 36,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Horticulture",
             "National Values Education"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Basic Technology and Business Studies; more effort will lift the result.",

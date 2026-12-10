@@ -58,6 +58,11 @@
               "exam": 25
             },
             {
+              "name": "Horticulture",
+              "ca": 30,
+              "exam": 27
+            },
+            {
               "name": "Business Studies",
               "ca": 33,
               "exam": 45
@@ -91,16 +96,9 @@
               "name": "National Values Education",
               "ca": 30,
               "exam": 44
-            },
-            {
-              "name": "Horticulture",
-              "ca": 30,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Horticulture"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Business Studies and English Language. History needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
