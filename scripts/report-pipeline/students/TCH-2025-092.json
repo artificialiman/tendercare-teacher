@@ -120,6 +120,11 @@
               "exam": 11
             },
             {
+              "name": "History",
+              "ca": 10,
+              "exam": 15
+            },
+            {
               "name": "Horticulture",
               "ca": 16,
               "exam": 16
@@ -166,8 +171,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and Physical & Health Education. Mathematics needs more work.",
-          "principal_remark": "Dropped sharply from 59% to 48%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: French and Physical & Health Education. History needs more work.",
+          "principal_remark": "Fell steeply from 59% to 47%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

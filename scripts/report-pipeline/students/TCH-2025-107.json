@@ -120,6 +120,11 @@
               "exam": 23
             },
             {
+              "name": "History",
+              "ca": 39,
+              "exam": 47
+            },
+            {
               "name": "Horticulture",
               "ca": 39,
               "exam": 36
@@ -167,7 +172,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and English Language; keep building on them.",
-          "principal_remark": "Dropped from 83% to 78%; effort slackened this term. Get back on track; aim higher."
+          "principal_remark": "Dropped from 83% to 79%; effort slackened this term. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

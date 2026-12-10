@@ -115,6 +115,11 @@
               "exam": 13
             },
             {
+              "name": "History",
+              "ca": 19,
+              "exam": 12
+            },
+            {
               "name": "Horticulture",
               "ca": 22,
               "exam": 19
@@ -167,7 +172,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Business Studies. Intermediate Science needs more work.",
-          "principal_remark": "Fell steeply from 58% to 44%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 58% to 43%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

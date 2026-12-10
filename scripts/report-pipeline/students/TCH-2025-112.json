@@ -120,6 +120,11 @@
               "exam": 5
             },
             {
+              "name": "History",
+              "ca": 30,
+              "exam": 10
+            },
+            {
               "name": "Basic Technology",
               "ca": 28,
               "exam": 36
@@ -170,7 +175,7 @@
             "Business Studies"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Digital Technology and Yoruba. CRS needs more work.",
-          "principal_remark": "Fell steeply from 70% to 57%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 70% to 56%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

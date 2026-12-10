@@ -143,9 +143,16 @@
               "name": "Intermediate Science",
               "ca": 19,
               "exam": 12
+            },
+            {
+              "name": "History",
+              "ca": 20,
+              "exam": null
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "History"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
           "principal_remark": "Fell steeply from 87% to 45%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

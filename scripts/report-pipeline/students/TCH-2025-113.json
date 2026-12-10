@@ -95,6 +95,11 @@
               "exam": 4
             },
             {
+              "name": "History",
+              "ca": 10,
+              "exam": 12
+            },
+            {
               "name": "Horticulture",
               "ca": 14,
               "exam": 28
@@ -141,8 +146,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and National Values Education. CRS needs more work.",
-          "principal_remark": "Fell steeply from 70% to 45%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and National Values Education. History needs more work.",
+          "principal_remark": "Fell steeply from 70% to 44%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

@@ -53,6 +53,11 @@
               "exam": 8
             },
             {
+              "name": "History",
+              "ca": 10,
+              "exam": 23
+            },
+            {
               "name": "Basic Technology",
               "ca": 29,
               "exam": 25
@@ -97,7 +102,7 @@
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and French. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {
           "term_name": "Second",
