@@ -120,6 +120,11 @@
               "exam": 29
             },
             {
+              "name": "History",
+              "ca": 22,
+              "exam": 16
+            },
+            {
               "name": "Business Studies",
               "ca": 34,
               "exam": 35
@@ -155,21 +160,15 @@
               "exam": 35
             },
             {
-              "name": "History",
-              "ca": 22,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 28,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Yoruba. Physical & Health Education needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and Yoruba. History needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

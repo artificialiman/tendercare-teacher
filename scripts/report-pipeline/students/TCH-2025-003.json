@@ -120,6 +120,11 @@
               "exam": 42
             },
             {
+              "name": "History",
+              "ca": 26,
+              "exam": 18
+            },
+            {
               "name": "Business Studies",
               "ca": 39,
               "exam": 48
@@ -155,22 +160,16 @@
               "exam": 56
             },
             {
-              "name": "History",
-              "ca": 26,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 39,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Business Studies; keep building on them.",
-          "principal_remark": "Excellent; keep it up."
+          "principal_remark": "Very good; aim higher."
         },
         {
           "term_name": "Second",

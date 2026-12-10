@@ -110,6 +110,11 @@
               "exam": 7
             },
             {
+              "name": "History",
+              "ca": 28,
+              "exam": 13
+            },
+            {
               "name": "Business Studies",
               "ca": 33,
               "exam": 30
@@ -148,16 +153,9 @@
               "name": "National Values Education",
               "ca": 35,
               "exam": 19
-            },
-            {
-              "name": "History",
-              "ca": 28,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Business Studies. Digital Technology needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

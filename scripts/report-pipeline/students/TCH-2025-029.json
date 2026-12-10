@@ -48,6 +48,11 @@
               "exam": 31
             },
             {
+              "name": "History",
+              "ca": 33,
+              "exam": 30
+            },
+            {
               "name": "Business Studies",
               "ca": 36,
               "exam": 37
@@ -88,18 +93,12 @@
               "exam": 55
             },
             {
-              "name": "History",
-              "ca": 33,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 33,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Digital Technology; keep building on them.",

@@ -53,6 +53,11 @@
               "exam": 41
             },
             {
+              "name": "History",
+              "ca": 12,
+              "exam": 5
+            },
+            {
               "name": "Business Studies",
               "ca": 24,
               "exam": 28
@@ -86,18 +91,11 @@
               "name": "National Values Education",
               "ca": 27,
               "exam": 24
-            },
-            {
-              "name": "History",
-              "ca": 12,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Digital Technology. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Digital Technology. History needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

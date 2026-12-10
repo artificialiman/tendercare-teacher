@@ -1,0 +1,12 @@
+scores ingest 20261210-154959
+files accepted 1, refused 0
+fields applied 10, already present 0, older/ignored 0
+entries rejected 0, warnings 0, conflicts 5
+roster codes skipped (not scores) 0
+
+== tendercare-scores-recordsheets-20261210e.json  (CA record sheets (transcribed), 5 entries, exported 2026-12-10T18:00:00.000Z)
+  CONFLICT TCH-2025-009 'Ayegba Anthony' / Digital_Technology / 2026-2027-T1 CA: 39 (typed 2026-12-10T18:00:00.000Z) replaces 40 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-025 'Otuole Innocent' / Digital_Technology / 2026-2027-T1 CA: 21 (typed 2026-12-10T18:00:00.000Z) replaces 13 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-031 'Adeniyi Basit' / Digital_Technology / 2026-2027-T1 CA: 19 (typed 2026-12-10T18:00:00.000Z) replaces 39 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-036 'Asuluka Obioma' / Digital_Technology / 2026-2027-T1 CA: 12 (typed 2026-12-10T18:00:00.000Z) replaces 11 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json
+  CONFLICT TCH-2025-087 'Oyewole Daniel' / Digital_Technology / 2026-2027-T1 CA: 35 (typed 2026-12-10T18:00:00.000Z) replaces 40 (typed 2026-12-03T12:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json

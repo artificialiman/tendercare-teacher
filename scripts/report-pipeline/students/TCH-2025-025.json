@@ -53,13 +53,18 @@
               "exam": 51
             },
             {
+              "name": "History",
+              "ca": 15,
+              "exam": 7
+            },
+            {
               "name": "Business Studies",
               "ca": 28,
               "exam": 24
             },
             {
               "name": "Digital Technology",
-              "ca": 13,
+              "ca": 21,
               "exam": 20
             },
             {
@@ -89,7 +94,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: CRS and National Values Education. Digital Technology needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: CRS and National Values Education. History needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

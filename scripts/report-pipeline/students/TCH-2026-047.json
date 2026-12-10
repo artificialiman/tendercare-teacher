@@ -30,6 +30,11 @@
               "exam": 42
             },
             {
+              "name": "History",
+              "ca": 38,
+              "exam": 52
+            },
+            {
               "name": "Business Studies",
               "ca": 39,
               "exam": 49
@@ -70,11 +75,6 @@
               "exam": 48
             },
             {
-              "name": "History",
-              "ca": 38,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 40,
               "exam": null
@@ -86,11 +86,10 @@
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture",
             "National Values Education"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: Basic Technology and Business Studies; keep building on them.",
+          "teacher_remark": "Above the class average this term. Strong points: Basic Technology and History; keep building on them.",
           "principal_remark": "An excellent start at Tendercare. Keep it up."
         },
         {

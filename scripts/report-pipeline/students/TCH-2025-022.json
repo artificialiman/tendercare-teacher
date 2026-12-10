@@ -110,6 +110,11 @@
               "exam": 7
             },
             {
+              "name": "History",
+              "ca": 15,
+              "exam": 15
+            },
+            {
               "name": "Business Studies",
               "ca": 28,
               "exam": 25

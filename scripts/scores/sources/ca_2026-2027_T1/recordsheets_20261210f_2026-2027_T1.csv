@@ -1,0 +1,63 @@
+class,subject,student_id,name,ca,exam,total
+JSS2A,History,TCH-2025-004,Adegboye Adam,,13,
+JSS2A,History,TCH-2025-005,Ademola Daniel,39,23,62
+JSS2A,History,TCH-2025-008,Adiukwu Chimuanya,26,25,51
+JSS2A,History,TCH-2025-009,Ayegba Anthony,29,29,58
+JSS2A,History,TCH-2025-011,Ehigie Jeffrey,22,16,38
+JSS2A,History,TCH-2025-012,Enabulele Newton,40,27,67
+JSS2A,History,TCH-2026-060,Fakunmoju Enoch,30,20,50
+JSS2A,History,TCH-2025-014,Idowu Taiwo,28,12,40
+JSS2A,History,TCH-2025-016,Jimoh Sodiq,19,19,38
+JSS2A,History,TCH-2025-017,Mohammed Abdul-salam,14,9,23
+JSS2A,History,TCH-2025-020,Oduwaye Abdul-salam,30,20,50
+JSS2A,History,TCH-2026-109,Ogunleye Joshua,20,25,45
+JSS2A,History,TCH-2025-022,Okwuabudike Michael,15,15,30
+JSS2A,History,TCH-2026-106,Oloyede Oluwatomisin,31,41,72
+JSS2A,History,TCH-2025-023,Olukoga Akorede,34,24,58
+JSS2A,History,TCH-2026-105,Olayinka Caleb,24,22,46
+JSS2A,History,TCH-2025-025,Otuole Innocent,15,7,22
+JSS2A,History,TCH-2025-026,Peter John,36,18,54
+JSS2A,History,TCH-2025-028,Soyode Emmanuel,27,24,51
+JSS2A,History,TCH-2025-029,Yusuf Al-meen,33,30,63
+JSS2A,History,TCH-2025-002,Abraham Nanmwa,12,5,17
+JSS2A,History,TCH-2025-001,Abraham Comfort Princess,31,38,69
+JSS2A,History,TCH-2025-003,Adebanjo Anjola,26,18,44
+JSS2A,History,TCH-2025-006,Adeoye Ikimot,40,42,82
+JSS2A,History,TCH-2025-007,Adeyemo Olamide,39,40,79
+JSS2A,History,TCH-2025-015,Jackson Grace,40,36,76
+JSS2A,History,TCH-2025-013,Hamzat Alaba,40,38,78
+JSS2A,History,TCH-2026-108,Ndubuisi Favour,28,15,43
+JSS2A,History,TCH-2026-107,Monday Victory,28,23,51
+JSS2A,History,TCH-2025-019,Obaoye Adeola Ruth,30,30,60
+JSS2A,History,TCH-2025-021,Ogunlana Aishat,40,27,67
+JSS2A,History,TCH-2025-024,Oni Grace Oluwadarasimi,40,43,83
+JSS2A,History,TCH-2025-027,Rafiu Aishat,28,13,41
+JSS1B,History,TCH-2026-043,Oyesiji Prosper,26,33,59
+JSS1B,History,TCH-2026-050,Jimoh Abidat,40,33,73
+JSS1B,History,TCH-2026-045,Abdulakeem Aishat,39,50,89
+JSS1B,History,TCH-2026-057,Sanni Arafat,30,26,56
+JSS1B,History,TCH-2026-052,Olumide Sharon,28,34,62
+JSS1B,History,TCH-2026-037,Ajayi Inioluwa,34,37,71
+JSS1B,History,TCH-2026-055,Oyebode Mercy,34,32,66
+JSS1B,History,TCH-2026-038,Oluwaseun Samuel,9,20,29
+JSS1B,History,TCH-2026-087,Fakunle Eniola,29,37,66
+JSS1B,History,TCH-2026-046,Ajibola Aishat,28,34,62
+JSS1B,History,TCH-2026-051,Law Egbueje Kendra,29,34,63
+JSS1B,History,TCH-2026-033,Amos Owen,34,30,64
+JSS1B,History,TCH-2026-053,Okebiyi Phoebe,40,33,73
+JSS1B,History,TCH-2026-047,Abdulganiu Misturah,38,52,90
+JSS1B,History,TCH-2026-030,Abdulmojeed Aliamin,31,29,60
+JSS1B,History,TCH-2026-036,Lateef Malik,39,28,67
+JSS1B,History,TCH-2026-040,Olowu Faruq,30,30,60
+JSS1B,History,TCH-2026-056,Shobowalw Faith,37,48,85
+JSS1B,History,TCH-2026-042,Olusola James,29,46,75
+JSS1B,History,TCH-2026-054,Obaoye Dasola,28,31,59
+JSS1B,History,TCH-2026-044,Bakare Bamidele,29,40,69
+JSS1B,History,TCH-2026-039,Okezuoeze Kamsi,31,37,68
+JSS1B,History,TCH-2026-034,Elumezie Goodluck,30,29,59
+JSS1B,History,TCH-2026-049,Hassan Jazeelat,24,26,50
+JSS1B,History,TCH-2026-058,Toki Abigail,29,35,64
+JSS1B,History,TCH-2026-032,Alexander Chibuzor,28,40,68
+JSS1B,History,TCH-2026-035,Idowu Samson,26,23,49
+JSS1B,History,TCH-2026-031,Awodiya David Oluwadamilola,27,21,48
+JSS1B,History,TCH-2026-041,Yusuf Abdulwahab,33,23,56

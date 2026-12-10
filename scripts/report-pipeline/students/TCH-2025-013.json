@@ -115,6 +115,11 @@
               "exam": 36
             },
             {
+              "name": "History",
+              "ca": 40,
+              "exam": 38
+            },
+            {
               "name": "Business Studies",
               "ca": 40,
               "exam": 54
@@ -155,18 +160,12 @@
               "exam": 51
             },
             {
-              "name": "History",
-              "ca": 40,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 40,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and Business Studies; keep building on them.",

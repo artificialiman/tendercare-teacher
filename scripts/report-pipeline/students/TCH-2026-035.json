@@ -35,6 +35,11 @@
               "exam": 26
             },
             {
+              "name": "History",
+              "ca": 26,
+              "exam": 23
+            },
+            {
               "name": "Business Studies",
               "ca": 36,
               "exam": 30
@@ -70,11 +75,6 @@
               "exam": 19
             },
             {
-              "name": "History",
-              "ca": 26,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 33,
               "exam": null
@@ -86,7 +86,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture",
             "National Values Education"
           ],

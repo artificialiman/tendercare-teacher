@@ -53,6 +53,11 @@
               "exam": 55
             },
             {
+              "name": "History",
+              "ca": 30,
+              "exam": 20
+            },
+            {
               "name": "Business Studies",
               "ca": 36,
               "exam": 45
@@ -88,18 +93,12 @@
               "exam": 52
             },
             {
-              "name": "History",
-              "ca": 30,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 32,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Above the class average this term. Strong points: English Language and CRS; keep building on them.",

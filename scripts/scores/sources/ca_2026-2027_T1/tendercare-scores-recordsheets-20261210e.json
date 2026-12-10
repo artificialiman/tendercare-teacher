@@ -1,0 +1,73 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-10T18:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "e8b7ae7926c8531e45780bd11dd44270f8e781608e7b9134acdb7dc5281d2a73",
+ "edits": [
+  {
+   "student_id": "TCH-2025-009",
+   "subject_id": "dt",
+   "term_id": "2026-2027-T1",
+   "ca": 39,
+   "ca_at": "2026-12-10T18:00:00.000Z",
+   "exam": 32,
+   "exam_at": "2026-12-10T18:00:00.000Z",
+   "student_name": "Ayegba Anthony",
+   "class_id": "JSS2A",
+   "subject_name": "Digital_Technology"
+  },
+  {
+   "student_id": "TCH-2025-025",
+   "subject_id": "dt",
+   "term_id": "2026-2027-T1",
+   "ca": 21,
+   "ca_at": "2026-12-10T18:00:00.000Z",
+   "exam": 20,
+   "exam_at": "2026-12-10T18:00:00.000Z",
+   "student_name": "Otuole Innocent",
+   "class_id": "JSS2A",
+   "subject_name": "Digital_Technology"
+  },
+  {
+   "student_id": "TCH-2025-031",
+   "subject_id": "dt",
+   "term_id": "2026-2027-T1",
+   "ca": 19,
+   "ca_at": "2026-12-10T18:00:00.000Z",
+   "exam": 20,
+   "exam_at": "2026-12-10T18:00:00.000Z",
+   "student_name": "Adeniyi Basit",
+   "class_id": "JSS2B",
+   "subject_name": "Digital_Technology"
+  },
+  {
+   "student_id": "TCH-2025-036",
+   "subject_id": "dt",
+   "term_id": "2026-2027-T1",
+   "ca": 12,
+   "ca_at": "2026-12-10T18:00:00.000Z",
+   "exam": 15,
+   "exam_at": "2026-12-10T18:00:00.000Z",
+   "student_name": "Asuluka Obioma",
+   "class_id": "JSS2B",
+   "subject_name": "Digital_Technology"
+  },
+  {
+   "student_id": "TCH-2025-087",
+   "subject_id": "dt",
+   "term_id": "2026-2027-T1",
+   "ca": 35,
+   "ca_at": "2026-12-10T18:00:00.000Z",
+   "exam": 56,
+   "exam_at": "2026-12-10T18:00:00.000Z",
+   "student_name": "Oyewole Daniel",
+   "class_id": "JSS3A",
+   "subject_name": "Digital_Technology"
+  }
+ ]
+}

@@ -53,6 +53,11 @@
               "exam": 44
             },
             {
+              "name": "History",
+              "ca": 20,
+              "exam": 25
+            },
+            {
               "name": "Business Studies",
               "ca": 33,
               "exam": 45
@@ -88,21 +93,15 @@
               "exam": 44
             },
             {
-              "name": "History",
-              "ca": 20,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 30,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Business Studies and English Language. French needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Business Studies and English Language. History needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

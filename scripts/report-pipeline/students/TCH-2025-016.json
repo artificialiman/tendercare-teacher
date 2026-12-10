@@ -48,6 +48,11 @@
               "exam": 8
             },
             {
+              "name": "History",
+              "ca": 19,
+              "exam": 19
+            },
+            {
               "name": "Business Studies",
               "ca": 26,
               "exam": 24
@@ -88,18 +93,12 @@
               "exam": 13
             },
             {
-              "name": "History",
-              "ca": 19,
-              "exam": null
-            },
-            {
               "name": "Horticulture",
               "ca": 24,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: French and Yoruba. Cultural & Creative Arts needs more work.",

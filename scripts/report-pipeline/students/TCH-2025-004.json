@@ -88,12 +88,18 @@
               "exam": 19
             },
             {
+              "name": "History",
+              "ca": null,
+              "exam": 13
+            },
+            {
               "name": "Horticulture",
               "ca": 28,
               "exam": null
             }
           ],
           "pending_subjects": [
+            "History",
             "Horticulture"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Yoruba and Digital Technology. Cultural & Creative Arts needs more work.",
