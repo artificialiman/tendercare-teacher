@@ -82,7 +82,19 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 15,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "Mathematics"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

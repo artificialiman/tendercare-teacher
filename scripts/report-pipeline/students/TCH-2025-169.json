@@ -66,6 +66,11 @@
               "name": "Civic Education",
               "ca": 27,
               "exam": 64
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": 38
             }
           ],
           "pending_subjects": [

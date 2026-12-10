@@ -73,6 +73,16 @@
               "name": "Intermediate Science",
               "ca": 34,
               "exam": 52
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 34,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 36,
+              "exam": null
             }
           ],
           "pending_subjects": [

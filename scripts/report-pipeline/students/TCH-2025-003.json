@@ -148,6 +148,21 @@
               "name": "National Values Education",
               "ca": 33,
               "exam": 56
+            },
+            {
+              "name": "History",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 39,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 37,
+              "exam": null
             }
           ],
           "pending_subjects": [

@@ -410,6 +410,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
 </g></symbol>
 </svg>
 
+
 <div class="gate-wrap" id="gate-wrap">
     <svg class="gate-crest"><use href="#crest-symbol"/></svg>
     <h1>Odekoya Sulaimon</h1>
@@ -419,6 +420,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
     <button type="button" class="gate-btn" id="gate-btn">Unlock Record</button>
     <div class="gate-error" id="gate-error"></div>
 </div>
+
 
 <div id="site-content">
 <div class="page-wrap">
@@ -560,6 +562,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
 </div>
 
 <script>
+
 const PLAINTEXT_PASSWORD = "12345678";
 function attemptUnlock() {
     const input = document.getElementById("gate-input");
@@ -578,6 +581,7 @@ function attemptUnlock() {
 }
 document.getElementById("gate-btn").addEventListener("click", attemptUnlock);
 document.getElementById("gate-input").addEventListener("keydown", (e) => { if (e.key === "Enter") attemptUnlock(); });
+
 
 function initArchive() {
     document.querySelectorAll(".year-header").forEach(btn => {
@@ -612,6 +616,7 @@ function initArchive() {
         }
     }
 }
+
 </script>
 </body>
 </html>

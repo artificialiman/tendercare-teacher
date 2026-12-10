@@ -137,6 +137,11 @@
               "name": "Civic Education",
               "ca": 30,
               "exam": 53
+            },
+            {
+              "name": "Livestock",
+              "ca": 22,
+              "exam": null
             }
           ],
           "pending_subjects": [

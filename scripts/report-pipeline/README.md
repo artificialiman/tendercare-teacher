@@ -58,6 +58,19 @@ and the blocked case was confirmed in the actual rendered HTML output
 (real CA/exam numbers suppressed, "Record not yet digitized" shown
 instead), not just in the console warning.
 
+### Publishing everything, complete or not
+
+```
+python3 fill_term.py --term 2026-2027-T1
+python3 generate.py --all --no-gate --portal ../../../tendercare-portal
+```
+
+`--no-gate` sets the threshold to 0, so every class's term shows whatever the
+office has entered. `--portal DIR` also writes every page into the portal's
+`static/reports/` without the in-page access gate (the portal's own login
+already stands in front of them). Subjects with only a CA or only an exam
+appear in the table as "pending" and are left out of totals and averages.
+
 ## Awards page — per-class-arm, extensible by category
 
 `compute_awards.py` produces `output/awards.json` for tendercare-web's

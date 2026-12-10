@@ -132,6 +132,11 @@
               "name": "Civic Education",
               "ca": 19,
               "exam": 53
+            },
+            {
+              "name": "Chemistry",
+              "ca": null,
+              "exam": 48
             }
           ],
           "pending_subjects": [

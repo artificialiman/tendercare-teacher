@@ -30,7 +30,61 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 27,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Physics",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Chemistry",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Biology",
+              "ca": 19,
+              "exam": null
+            },
+            {
+              "name": "Agricultural Science",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 24,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "English Language",
+            "Mathematics",
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "Agricultural Science",
+            "Livestock",
+            "Civic Education"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

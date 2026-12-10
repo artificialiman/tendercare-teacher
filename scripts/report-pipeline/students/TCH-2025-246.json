@@ -30,7 +30,19 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Government",
+              "ca": 5,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "Government"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

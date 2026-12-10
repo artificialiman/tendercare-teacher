@@ -82,7 +82,43 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 17,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 21,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 24,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "English Language",
+            "Mathematics",
+            "History",
+            "Civic Education",
+            "CRS"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

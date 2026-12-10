@@ -12,7 +12,43 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 16,
+              "exam": null
+            },
+            {
+              "name": "French",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 37,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "Cultural & Creative Arts",
+            "Digital Technology",
+            "Yoruba",
+            "French",
+            "National Values Education"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

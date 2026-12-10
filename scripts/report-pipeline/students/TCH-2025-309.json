@@ -118,6 +118,16 @@
               "name": "Literature in English",
               "ca": 20,
               "exam": 33
+            },
+            {
+              "name": "English Language",
+              "ca": 16,
+              "exam": null
+            },
+            {
+              "name": "Government",
+              "ca": 21,
+              "exam": null
             }
           ],
           "pending_subjects": [

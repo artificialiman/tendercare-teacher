@@ -123,6 +123,11 @@
               "name": "Intermediate Science",
               "ca": 25,
               "exam": 19
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 32,
+              "exam": null
             }
           ],
           "pending_subjects": [

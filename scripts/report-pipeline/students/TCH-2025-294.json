@@ -226,6 +226,11 @@
               "name": "Civic Education",
               "ca": 27,
               "exam": 43
+            },
+            {
+              "name": "Agricultural Science",
+              "ca": 20,
+              "exam": null
             }
           ],
           "pending_subjects": [

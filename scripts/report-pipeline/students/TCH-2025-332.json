@@ -82,7 +82,61 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "English Language",
+              "ca": 14,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 15,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 19,
+              "exam": null
+            },
+            {
+              "name": "History",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Government",
+              "ca": 29,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 21,
+              "exam": null
+            },
+            {
+              "name": "CRS",
+              "ca": 28,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "English Language",
+            "Mathematics",
+            "Livestock",
+            "History",
+            "Civic Education",
+            "Government",
+            "Yoruba",
+            "CRS"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

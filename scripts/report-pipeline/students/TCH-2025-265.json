@@ -61,6 +61,11 @@
               "name": "Civic Education",
               "ca": 16,
               "exam": 35
+            },
+            {
+              "name": "Accounting",
+              "ca": 16,
+              "exam": null
             }
           ],
           "pending_subjects": [

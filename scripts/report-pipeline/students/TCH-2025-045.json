@@ -153,6 +153,21 @@
               "name": "Intermediate Science",
               "ca": 15,
               "exam": 14
+            },
+            {
+              "name": "History",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 25,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 29,
+              "exam": null
             }
           ],
           "pending_subjects": [

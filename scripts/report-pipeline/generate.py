@@ -63,6 +63,7 @@ REMARKS = {
 }
 
 CLASS_PUBLISH_THRESHOLD = 0.40
+PORTAL_MODE = False
 
 # Overall term grade shown in the summary band, from the term average.
 # Same floors as the subject grades: A = A1, B = B2/B3, C = C4-C6, D = D7, E = E8 and below.
@@ -229,7 +230,10 @@ def render_student(data: dict, class_stats: dict, warnings: list) -> str:
     context = dict(data)
     # One code for every transcript, from one place (shared_code.py). Any
     # per-student access_code_hint in the JSON is deliberately ignored.
-    context["access_code_hint"] = shared_access_code()
+    # Pages served by tendercare-portal sit behind its own login, so they carry
+    # no second gate (and no access code in the page).
+    context["portal"] = PORTAL_MODE
+    context["access_code_hint"] = "" if PORTAL_MODE else shared_access_code()
     context["current_term_id"] = find_current_term_id(data["years"])
     context["teacher_initials"] = class_teacher_initials(class_arm)
     return template.render(**context)
@@ -257,7 +261,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("path", nargs="?", help="a single student JSON file")
     parser.add_argument("--all", action="store_true", help="render every students/*.json")
+    parser.add_argument("--no-gate", action="store_true",
+                        help="publish every term with scores, whatever the class completeness")
+    parser.add_argument("--portal", metavar="DIR",
+                        help="also copy every page, without its own access gate, into "
+                             "tendercare-portal's static/reports/ at DIR")
     args = parser.parse_args()
+    global CLASS_PUBLISH_THRESHOLD, PORTAL_MODE
+    if args.no_gate:
+        CLASS_PUBLISH_THRESHOLD = 0.0
 
     OUTPUT.mkdir(exist_ok=True)
 
@@ -286,6 +298,17 @@ def main():
             print(w)
 
     print_class_summary(class_stats)
+
+    if args.portal and args.all:
+        # Second render without the in-page gate, straight into the portal.
+        PORTAL_MODE = True
+        dest = Path(args.portal).expanduser() / "static" / "reports"
+        n = 0
+        for f in sorted(STUDENTS.glob("TCH-20*.json")):
+            data = json.loads(f.read_text())
+            (dest / f"{data['student_id']}.html").write_text(render_student(data, class_stats, []))
+            n += 1
+        print(f"\nportal: {n} pages written to {dest}")
 
 
 if __name__ == "__main__":

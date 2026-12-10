@@ -8,11 +8,12 @@ with Class Teacher's and Principal's comments (see comments.py).
 
 What goes on a report sheet:
 - Subjects with both CA and exam: listed, totalled, graded, averaged.
-- Subjects with a CA but no exam yet: listed under "Awaiting exam" below the
-  table, not counted in the total or average.
+- Subjects with only a CA or only an exam so far: shown in the table with the
+  missing column as a dash and the grade as "pending", named again in the
+  "Incomplete" note, and not counted in the total or average.
 - Subjects with no score at all: left off. They are either not taken by the
   student's department or not done yet.
-A student with no completed subject keeps the term as "not yet digitized".
+A student with no score at all keeps the term as "not yet digitized".
 
 Scores come from scripts/scores/term_scores/<term>.json, which holds the
 office's record-sheet scores (the same data every teacher's device shows).
@@ -86,17 +87,19 @@ def main():
             if ca is not None and ex is not None:
                 done.append({'name': REPORT_NAME.get(s, s), 'ca': ca, 'exam': ex})
             elif ca is not None or ex is not None:
-                pending.append(REPORT_NAME.get(s, s))
+                pending.append({'name': REPORT_NAME.get(s, s), 'ca': ca, 'exam': ex})
         y = next((y for y in d['years'] if y['academic_year'] == year), None)
         if y is None:
             y = {'academic_year': year, 'class_at_time': cls, 'is_current': True,
                  'terms': [{'term_name': n, 'digitized': False} for n in ('First', 'Second', 'Third')]}
             d['years'].append(y)
-        if done:
-            t = {'term_name': term_name, 'digitized': True, 'subjects': done, 'pending_subjects': pending,
+        if done or pending:
+            t = {'term_name': term_name, 'digitized': True, 'subjects': done + pending,
+                 'pending_subjects': [x['name'] for x in pending],
                  'teacher_remark': None, 'principal_remark': None}
             y['terms'][i] = t
-            results[sid] = (d, t, sum(x['ca'] + x['exam'] for x in done) / len(done))
+            if done:
+                results[sid] = (d, t, done, sum(x['ca'] + x['exam'] for x in done) / len(done))
             filled += 1
         else:
             y['terms'][i] = {'term_name': term_name, 'digitized': False}
@@ -104,14 +107,14 @@ def main():
 
     # Class position and class average, per arm, by term average.
     by_class = {}
-    for sid, (d, t, avg) in results.items():
+    for sid, (d, t, done, avg) in results.items():
         by_class.setdefault(d['class_arm'], []).append((avg, sid))
     for cls, lst in by_class.items():
         cavg = sum(a for a, _ in lst) / len(lst)
         for avg, sid in lst:
-            d, t, _ = results[sid]
+            d, t, done, _ = results[sid]
             pos = 1 + sum(1 for a2, _ in lst if a2 > avg)
-            t['teacher_remark'] = teacher_comment(sid, t['subjects'], pos, len(lst), cavg)
+            t['teacher_remark'] = teacher_comment(sid, done, pos, len(lst), cavg)
             # Earlier published terms on this student's record (same gate the report pages use).
             earlier = []
             for yy in d['years']:
@@ -121,11 +124,11 @@ def main():
                     st = stats.get((d['class_arm'], yy['academic_year'], tt['term_name']), {'pct': 0})
                     if tt.get('digitized') and st['pct'] >= CLASS_PUBLISH_THRESHOLD:
                         earlier += [x['ca'] + x['exam'] for x in tt.get('subjects', []) if x.get('ca') is not None and x.get('exam') is not None]
-            t['principal_remark'] = principal_comment(sid, [x['ca'] + x['exam'] for x in t['subjects']], earlier, d.get('entry_year') == year)
+            t['principal_remark'] = principal_comment(sid, [x['ca'] + x['exam'] for x in done], earlier, d.get('entry_year') == year)
 
     for f, d in docs.items():
         f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
-    print(f'{a.term}: {filled} report sheets filled, {blank} students with no completed subject')
+    print(f'{a.term}: {filled} report sheets filled ({len(results)} with at least one completed subject), {blank} students with no score')
 
 
 if __name__ == '__main__':

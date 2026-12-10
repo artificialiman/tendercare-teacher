@@ -118,6 +118,16 @@
               "name": "Literature in English",
               "ca": 25,
               "exam": 36
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": 28
+            },
+            {
+              "name": "Government",
+              "ca": 28,
+              "exam": null
             }
           ],
           "pending_subjects": [

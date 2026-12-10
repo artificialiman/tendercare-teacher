@@ -55,6 +55,56 @@
               "name": "IRS",
               "ca": 20,
               "exam": 28
+            },
+            {
+              "name": "English Language",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "Horticulture",
+              "ca": 20,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 18,
+              "exam": null
+            },
+            {
+              "name": "Basic Technology",
+              "ca": 23,
+              "exam": null
+            },
+            {
+              "name": "National Values Education",
+              "ca": 31,
+              "exam": null
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 18,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 21,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": null
             }
           ],
           "pending_subjects": [

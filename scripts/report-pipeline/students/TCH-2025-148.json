@@ -71,6 +71,11 @@
               "name": "Accounting",
               "ca": 22,
               "exam": 55
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": 30
             }
           ],
           "pending_subjects": [

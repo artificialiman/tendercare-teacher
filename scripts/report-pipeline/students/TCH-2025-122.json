@@ -61,6 +61,21 @@
               "name": "CRS",
               "ca": 21,
               "exam": 44
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": 28
+            },
+            {
+              "name": "Government",
+              "ca": 14,
+              "exam": null
+            },
+            {
+              "name": "Yoruba",
+              "ca": 21,
+              "exam": null
             }
           ],
           "pending_subjects": [

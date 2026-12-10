@@ -100,6 +100,21 @@
               "name": "Intermediate Science",
               "ca": 19,
               "exam": 23
+            },
+            {
+              "name": "History",
+              "ca": 24,
+              "exam": null
+            },
+            {
+              "name": "Business Studies",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": null
             }
           ],
           "pending_subjects": [

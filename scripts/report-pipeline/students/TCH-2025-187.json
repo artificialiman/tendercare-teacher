@@ -78,6 +78,41 @@
               "name": "Livestock",
               "ca": 24,
               "exam": 45
+            },
+            {
+              "name": "English Language",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Mathematics",
+              "ca": 17,
+              "exam": null
+            },
+            {
+              "name": "Physics",
+              "ca": 17,
+              "exam": null
+            },
+            {
+              "name": "Chemistry",
+              "ca": 18,
+              "exam": null
+            },
+            {
+              "name": "Biology",
+              "ca": 6,
+              "exam": null
+            },
+            {
+              "name": "Agricultural Science",
+              "ca": 22,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 21,
+              "exam": null
             }
           ],
           "pending_subjects": [

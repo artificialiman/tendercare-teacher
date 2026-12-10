@@ -113,6 +113,11 @@
               "name": "Accounting",
               "ca": 28,
               "exam": 60
+            },
+            {
+              "name": "English Language",
+              "ca": 20,
+              "exam": null
             }
           ],
           "pending_subjects": [

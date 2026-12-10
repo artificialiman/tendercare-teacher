@@ -34,7 +34,7 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 .gate-btn { width: 100%; background: var(--pd); color: white; border: none; font-family: var(--fn); font-weight: 600; font-size: 14px; padding: 13px; border-radius: 7px; cursor: pointer; }
 .gate-btn:hover { background: #14324e; }
 .gate-error { color: var(--fail-fg); font-size: 12.5px; margin-top: 10px; min-height: 16px; }
-#site-content { display: none; }
+{% if not portal %}#site-content { display: none; }{% endif %}
 .page-wrap { max-width: 1000px; margin: 0 auto; }
 .archive-header { background: linear-gradient(135deg, var(--pd) 0%, #123049 100%); border-radius: 12px 12px 0 0; padding: 24px 28px; color: white; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .archive-header .ah-left { display: flex; align-items: center; gap: 14px; }
@@ -137,6 +137,7 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 <body>
 {% include "crest_symbol.svg.j2" %}
 
+{% if not portal %}
 <div class="gate-wrap" id="gate-wrap">
     <svg class="gate-crest"><use href="#crest-symbol"/></svg>
     <h1>{{ full_name }}</h1>
@@ -146,6 +147,7 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
     <button type="button" class="gate-btn" id="gate-btn">Unlock Record</button>
     <div class="gate-error" id="gate-error"></div>
 </div>
+{% endif %}
 
 <div id="site-content">
 <div class="page-wrap">
@@ -288,6 +290,7 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 </div>
 
 <script>
+{% if not portal %}
 const PLAINTEXT_PASSWORD = {{ access_code_hint | tojson }};
 function attemptUnlock() {
     const input = document.getElementById("gate-input");
@@ -306,6 +309,7 @@ function attemptUnlock() {
 }
 document.getElementById("gate-btn").addEventListener("click", attemptUnlock);
 document.getElementById("gate-input").addEventListener("keydown", (e) => { if (e.key === "Enter") attemptUnlock(); });
+{% endif %}
 
 function initArchive() {
     document.querySelectorAll(".year-header").forEach(btn => {
@@ -340,6 +344,7 @@ function initArchive() {
         }
     }
 }
+{% if portal %}initArchive();{% endif %}
 </script>
 </body>
 </html>

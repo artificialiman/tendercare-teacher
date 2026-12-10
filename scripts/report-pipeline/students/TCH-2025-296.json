@@ -200,7 +200,43 @@
       "terms": [
         {
           "term_name": "First",
-          "digitized": false
+          "digitized": true,
+          "subjects": [
+            {
+              "name": "Mathematics",
+              "ca": 16,
+              "exam": null
+            },
+            {
+              "name": "Biology",
+              "ca": 15,
+              "exam": null
+            },
+            {
+              "name": "Agricultural Science",
+              "ca": 19,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 14,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 25,
+              "exam": null
+            }
+          ],
+          "pending_subjects": [
+            "Mathematics",
+            "Biology",
+            "Agricultural Science",
+            "Livestock",
+            "Civic Education"
+          ],
+          "teacher_remark": null,
+          "principal_remark": null
         },
         {
           "term_name": "Second",

@@ -138,6 +138,16 @@
               "name": "Intermediate Science",
               "ca": 22,
               "exam": 36
+            },
+            {
+              "name": "Cultural & Creative Arts",
+              "ca": 30,
+              "exam": null
+            },
+            {
+              "name": "Digital Technology",
+              "ca": 29,
+              "exam": null
             }
           ],
           "pending_subjects": [

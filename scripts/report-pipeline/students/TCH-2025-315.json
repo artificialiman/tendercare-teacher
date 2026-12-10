@@ -98,6 +98,26 @@
               "name": "Economics",
               "ca": 19,
               "exam": 18
+            },
+            {
+              "name": "English Language",
+              "ca": 11,
+              "exam": null
+            },
+            {
+              "name": "Livestock",
+              "ca": 12,
+              "exam": null
+            },
+            {
+              "name": "Civic Education",
+              "ca": 26,
+              "exam": null
+            },
+            {
+              "name": "Accounting",
+              "ca": 13,
+              "exam": null
             }
           ],
           "pending_subjects": [

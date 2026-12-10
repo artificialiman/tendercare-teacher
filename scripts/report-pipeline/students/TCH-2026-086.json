@@ -74,6 +74,11 @@
               "name": "Livestock",
               "ca": 23,
               "exam": 45
+            },
+            {
+              "name": "Digital Technology",
+              "ca": null,
+              "exam": 41
             }
           ],
           "pending_subjects": [
