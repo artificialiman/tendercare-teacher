@@ -90,6 +90,7 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 .report-table tbody tr:nth-child(even) { background: #f8faff; }
 .subject-name { text-align: left; padding-left: 12px; font-weight: 500; color: var(--ink); }
 .score-cell { font-family: var(--fd); font-size: 1.08rem; color: var(--ink-s); }
+.sub-teacher { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; color: #1c2357; white-space: nowrap; }
 .total-score { font-family: var(--fd); font-size: 1.22rem; color: var(--pd); font-weight: 700; }
 .gdot { display: inline-flex; align-items: center; justify-content: center; width: 27px; height: 27px; border-radius: 50%; font-weight: 700; font-size: 10px; font-family: var(--fn); }
 .ga1 { background: #E8F8E8; color: #1A6640; } .gb2, .gb3 { background: var(--pg); color: var(--p); }
@@ -497,8 +498,8 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                 </div>
                 <table class="report-table">
                     <thead><tr>
-                        <th style="width:38%;">Subject</th><th style="width:18%;">CA</th>
-                        <th style="width:18%;">Exam</th><th style="width:16%;">Total (100)</th><th style="width:10%;">Grade</th>
+                        <th style="width:33%;">Subject</th><th style="width:15%;">CA</th>
+                        <th style="width:15%;">Exam</th><th style="width:15%;">Total (100)</th><th style="width:9%;">Grade</th><th style="width:13%;">Teacher</th>
                     </tr></thead>
                     <tbody>
                         
@@ -510,6 +511,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">66</td>
                             <td><span class="gdot gb3">B3</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -520,6 +522,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">55</td>
                             <td><span class="gdot gc5">C5</span></td>
                             
+                            <td class="sub-teacher">M.Y</td>
                         </tr>
                         
                         <tr>
@@ -530,6 +533,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">59</td>
                             <td><span class="gdot gc5">C5</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -540,6 +544,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">85</td>
                             <td><span class="gdot ga1">A1</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -550,6 +555,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">74</td>
                             <td><span class="gdot gb2">B2</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -560,6 +566,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">75</td>
                             <td><span class="gdot ga1">A1</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -570,6 +577,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">81</td>
                             <td><span class="gdot ga1">A1</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -580,6 +588,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">86</td>
                             <td><span class="gdot ga1">A1</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -590,6 +599,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">68</td>
                             <td><span class="gdot gb3">B3</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -600,6 +610,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">35</td>
                             <td><span class="gdot gf9">F9</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -610,6 +621,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">71</td>
                             <td><span class="gdot gb2">B2</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -620,6 +632,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">79</td>
                             <td><span class="gdot ga1">A1</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -630,6 +643,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">64</td>
                             <td><span class="gdot gc4">C4</span></td>
                             
+                            <td class="sub-teacher"></td>
                         </tr>
                         
                         <tr>
@@ -640,6 +654,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td class="score-cell total-score">&mdash;</td>
                             <td><span style="font-size:9px; color:var(--ash);">pending</span></td>
                             
+                            <td class="sub-teacher">Iman.C.B</td>
                         </tr>
                         
                         <tr class="total-row" style="font-weight:700; background:#e6edf5;">
@@ -647,6 +662,7 @@ l-61 -64 20 -38 c30 -60 25 -91 -20 -132 -21 -19 -48 -38 -60 -42 -18 -5 -20
                             <td>&mdash;</td><td>&mdash;</td>
                             <td style="font-family:var(--fd); font-size:1.4rem; color:var(--pd);">898</td>
                             <td style="font-size:10px; color:var(--ash);">/1300</td>
+                            <td></td>
                         </tr>
                     </tbody>
                 </table>

@@ -71,6 +71,7 @@ OVERALL_GRADES = [(75, "A"), (65, "B"), (50, "C"), (45, "D"), (0, "E")]
 
 # Class teachers' initials, signed on every report of their arm (schema/class_teachers.json).
 CLASS_TEACHERS_FILE = ROOT / "schema" / "class_teachers.json"
+SUBJECT_TEACHERS_FILE = ROOT / "schema" / "subject_teachers.json"
 
 
 def overall_grade(avg):
@@ -84,6 +85,17 @@ def class_teacher_initials(class_arm):
     if not CLASS_TEACHERS_FILE.exists():
         return None
     return (json.loads(CLASS_TEACHERS_FILE.read_text()).get(class_arm) or None)
+
+
+def subject_teacher_initials(subject, class_at_time):
+    """Initials for one subject row. Junior = JSS classes; everything else senior."""
+    if not SUBJECT_TEACHERS_FILE.exists():
+        return None
+    entry = json.loads(SUBJECT_TEACHERS_FILE.read_text()).get(subject)
+    if not isinstance(entry, dict):
+        return None
+    level = "junior" if str(class_at_time).upper().startswith("JS") else "senior"
+    return entry.get(level) or entry.get("all")
 
 
 from shared_code import shared_access_code
@@ -236,6 +248,14 @@ def render_student(data: dict, class_stats: dict, warnings: list) -> str:
     context["access_code_hint"] = "" if PORTAL_MODE else shared_access_code()
     context["current_term_id"] = find_current_term_id(data["years"])
     context["teacher_initials"] = class_teacher_initials(class_arm)
+    # Subject teachers sign the current session only; earlier sessions may
+    # have had different teachers, so their rows stay blank.
+    for year in data["years"]:
+        if not year.get("is_current"):
+            continue
+        for t in year["terms"]:
+            for s in t.get("subjects") or []:
+                s["teacher"] = subject_teacher_initials(s.get("name"), year.get("class_at_time"))
     return template.render(**context)
 
 
