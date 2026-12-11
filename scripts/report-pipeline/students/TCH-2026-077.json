@@ -115,6 +115,11 @@
               "exam": 66
             },
             {
+              "name": "Further Mathematics",
+              "ca": 20,
+              "exam": 59
+            },
+            {
               "name": "Livestock",
               "ca": 23,
               "exam": 51
@@ -123,16 +128,9 @@
               "name": "Civic Education",
               "ca": 10,
               "exam": 66
-            },
-            {
-              "name": "Further Mathematics",
-              "ca": null,
-              "exam": 59
             }
           ],
-          "pending_subjects": [
-            "Further Mathematics"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Biology and Physics.",
           "principal_remark": "Excellent; keep it up."
         },

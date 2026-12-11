@@ -115,6 +115,11 @@
               "exam": 22
             },
             {
+              "name": "Further Mathematics",
+              "ca": 20,
+              "exam": 28
+            },
+            {
               "name": "Digital Technology",
               "ca": 20,
               "exam": 22
@@ -128,16 +133,9 @@
               "name": "Civic Education",
               "ca": 22,
               "exam": 29
-            },
-            {
-              "name": "Further Mathematics",
-              "ca": null,
-              "exam": 28
             }
           ],
-          "pending_subjects": [
-            "Further Mathematics"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Biology needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },

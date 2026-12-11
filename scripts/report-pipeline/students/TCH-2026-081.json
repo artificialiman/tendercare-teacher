@@ -115,6 +115,11 @@
               "exam": 54
             },
             {
+              "name": "Further Mathematics",
+              "ca": 20,
+              "exam": 49
+            },
+            {
               "name": "Digital Technology",
               "ca": 20,
               "exam": 37
@@ -128,16 +133,9 @@
               "name": "Civic Education",
               "ca": 21,
               "exam": 63
-            },
-            {
-              "name": "Further Mathematics",
-              "ca": null,
-              "exam": 49
             }
           ],
-          "pending_subjects": [
-            "Further Mathematics"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and Chemistry; keep building on them.",
           "principal_remark": "Very good; aim higher."
         },
