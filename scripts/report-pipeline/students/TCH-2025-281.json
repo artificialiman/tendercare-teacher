@@ -218,6 +218,11 @@
               "exam": 39
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 33
+            },
+            {
               "name": "Agricultural Science",
               "ca": 23,
               "exam": 45
@@ -235,7 +240,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and Chemistry; keep building on them.",
-          "principal_remark": "Improved from 68% to 73%: commendable effort. Very good; aim higher."
+          "principal_remark": "Improved slightly from 68% to 71%. Very good; aim higher."
         },
         {
           "term_name": "Second",

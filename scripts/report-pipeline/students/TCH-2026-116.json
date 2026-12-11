@@ -144,12 +144,18 @@
               "exam": 46
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": null
+            },
+            {
               "name": "Agricultural Science",
               "ca": 20,
               "exam": null
             }
           ],
           "pending_subjects": [
+            "Digital Technology",
             "Agricultural Science"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Chemistry. Biology needs more work.",

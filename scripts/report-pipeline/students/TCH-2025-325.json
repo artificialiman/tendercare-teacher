@@ -85,6 +85,11 @@
               "exam": 35
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 20
+            },
+            {
               "name": "Commerce",
               "ca": 11,
               "exam": 31
@@ -124,8 +129,8 @@
             "English Language",
             "Livestock"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Economics. Accounting needs more work.",
-          "principal_remark": "Slipped from 56% to 54%; guard against complacency. Work harder and win back the lost marks."
+          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Economics. Digital Technology needs more work.",
+          "principal_remark": "Dropped from 56% to 52%; effort slackened this term. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

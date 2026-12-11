@@ -203,6 +203,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 30
+            },
+            {
               "name": "Livestock",
               "ca": 14,
               "exam": 45
@@ -240,8 +245,8 @@
             "Biology",
             "Civic Education"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Livestock.",
-          "principal_remark": "Improved from 53% to 59%: commendable effort. Good; more effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and Digital Technology.",
+          "principal_remark": "Improved slightly from 53% to 57%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

@@ -134,6 +134,11 @@
               "exam": 23
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 25
+            },
+            {
               "name": "Agricultural Science",
               "ca": 20,
               "exam": 42
@@ -151,7 +156,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and Mathematics. Biology needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

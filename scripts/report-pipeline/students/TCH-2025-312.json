@@ -85,6 +85,11 @@
               "exam": 49
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 9
+            },
+            {
               "name": "Commerce",
               "ca": 11,
               "exam": 20
@@ -123,8 +128,8 @@
           "pending_subjects": [
             "English Language"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Marketing. Accounting needs more work.",
-          "principal_remark": "Dropped from 45% to 42%; effort slackened this term. Study daily and win back the lost marks."
+          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Marketing. Digital Technology needs more work.",
+          "principal_remark": "Dropped from 45% to 40%; effort slackened this term. Study daily and win back the lost marks."
         },
         {
           "term_name": "Second",

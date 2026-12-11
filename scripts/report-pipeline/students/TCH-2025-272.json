@@ -228,9 +228,19 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 29
+            },
+            {
               "name": "Livestock",
               "ca": 16,
               "exam": 49
+            },
+            {
+              "name": "Further Mathematics",
+              "ca": null,
+              "exam": 26
             },
             {
               "name": "Civic Education",
@@ -239,10 +249,11 @@
             }
           ],
           "pending_subjects": [
+            "Further Mathematics",
             "Civic Education"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Chemistry and English Language; more effort will lift the result.",
-          "principal_remark": "Steady at 62%. Good; more effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Chemistry and English Language. Physics needs more work.",
+          "principal_remark": "Slipped from 62% to 60%; guard against complacency. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

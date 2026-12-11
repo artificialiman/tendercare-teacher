@@ -90,6 +90,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 23
+            },
+            {
               "name": "Livestock",
               "ca": 23,
               "exam": 45
@@ -134,7 +139,7 @@
             "English Language"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Yoruba and CRS; keep building on them.",
-          "principal_remark": "Steady at 73%. Very good; aim higher."
+          "principal_remark": "Slipped from 72% to 70%; guard against complacency. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

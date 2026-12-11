@@ -134,6 +134,11 @@
               "exam": 42
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 24
+            },
+            {
               "name": "Agricultural Science",
               "ca": 20,
               "exam": 37

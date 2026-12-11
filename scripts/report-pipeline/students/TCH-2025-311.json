@@ -85,6 +85,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 14
+            },
+            {
               "name": "Livestock",
               "ca": 18,
               "exam": 28
@@ -128,8 +133,8 @@
           "pending_subjects": [
             "English Language"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Yoruba and Government; more effort will lift the result.",
-          "principal_remark": "Improved from 47% to 58%: a determined, hard-working term. Good; more effort will bring better grades."
+          "teacher_remark": "Below the class average this term. Strong points: Yoruba and Government. Digital Technology needs more work.",
+          "principal_remark": "Improved from 47% to 56%: commendable effort. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

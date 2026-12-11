@@ -223,6 +223,11 @@
               "exam": 21
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 18
+            },
+            {
               "name": "Livestock",
               "ca": 23,
               "exam": 39
@@ -242,7 +247,7 @@
             "Agricultural Science"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Mathematics and Civic Education. Physics needs more work.",
-          "principal_remark": "Steady at 56%. Good; more effort will bring better grades."
+          "principal_remark": "Slipped from 56% to 55%; guard against complacency. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

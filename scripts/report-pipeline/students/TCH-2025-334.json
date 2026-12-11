@@ -85,6 +85,11 @@
               "exam": 24
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 15
+            },
+            {
               "name": "Livestock",
               "ca": 17,
               "exam": 33
@@ -124,7 +129,7 @@
             "English Language"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Literature in English. History needs more work.",
-          "principal_remark": "Improved from 45% to 52%: commendable effort. Fair; work harder next term."
+          "principal_remark": "Improved slightly from 45% to 50%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

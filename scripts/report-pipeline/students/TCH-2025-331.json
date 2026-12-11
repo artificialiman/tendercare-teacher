@@ -85,6 +85,11 @@
               "exam": 59
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 29
+            },
+            {
               "name": "Commerce",
               "ca": 21,
               "exam": 40
@@ -124,7 +129,7 @@
             "English Language"
           ],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Marketing.",
-          "principal_remark": "Improved from 75% to 82%: commendable effort. Excellent; keep it up."
+          "principal_remark": "Improved slightly from 75% to 78%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

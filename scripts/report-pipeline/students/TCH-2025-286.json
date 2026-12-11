@@ -218,6 +218,11 @@
               "exam": 20
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 14
+            },
+            {
               "name": "Livestock",
               "ca": 15,
               "exam": 27
@@ -237,7 +242,7 @@
             "Chemistry"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. English Language needs more work.",
-          "principal_remark": "Dropped from 45% to 40%; effort slackened this term. This result is not acceptable and must change next term."
+          "principal_remark": "Dropped from 45% to 39%; effort slackened this term. This result is not acceptable and must change next term."
         },
         {
           "term_name": "Second",

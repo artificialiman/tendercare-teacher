@@ -90,6 +90,11 @@
               "exam": 32
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 19
+            },
+            {
               "name": "Livestock",
               "ca": 11,
               "exam": 33
@@ -134,7 +139,7 @@
             "English Language"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Yoruba. History needs more work.",
-          "principal_remark": "Improved slightly from 49% to 52%. Fair; work harder next term."
+          "principal_remark": "Improved slightly from 49% to 51%. Fair; work harder next term."
         },
         {
           "term_name": "Second",
