@@ -43,6 +43,11 @@
               "exam": 42
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 15
+            },
+            {
               "name": "Livestock",
               "ca": 10,
               "exam": 30
@@ -76,16 +81,9 @@
               "name": "Literature in English",
               "ca": 23,
               "exam": 31
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 15
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Yoruba. Government needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },

@@ -43,6 +43,11 @@
               "exam": 20
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 17
+            },
+            {
               "name": "Livestock",
               "ca": 7,
               "exam": 33
@@ -68,18 +73,12 @@
               "exam": 25
             },
             {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 17
-            },
-            {
               "name": "Civic Education",
               "ca": null,
               "exam": 10
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Civic Education"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. English Language needs more work.",

@@ -85,6 +85,11 @@
               "exam": 20
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 23
+            },
+            {
               "name": "Agricultural Science",
               "ca": 21,
               "exam": 19
@@ -98,18 +103,11 @@
               "name": "Civic Education",
               "ca": 19,
               "exam": 39
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 23
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and Chemistry. Biology needs more work.",
-          "principal_remark": "Fell steeply from 71% to 54%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 71% to 53%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

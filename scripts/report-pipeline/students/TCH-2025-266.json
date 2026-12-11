@@ -90,6 +90,11 @@
               "exam": 46
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 38
+            },
+            {
               "name": "Livestock",
               "ca": 22,
               "exam": 54
@@ -123,18 +128,11 @@
               "name": "Literature in English",
               "ca": 28,
               "exam": 49
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 38
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Government.",
-          "principal_remark": "Improved from 73% to 78%: commendable effort. Excellent; keep it up."
+          "pending_subjects": [],
+          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Government; keep building on them.",
+          "principal_remark": "Improved slightly from 73% to 76%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

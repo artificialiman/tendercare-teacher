@@ -43,6 +43,11 @@
               "exam": 49
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 30
+            },
+            {
               "name": "Commerce",
               "ca": 25,
               "exam": 53
@@ -71,16 +76,9 @@
               "name": "Accounting",
               "ca": 22,
               "exam": 55
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 30
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Economics and Marketing.",
           "principal_remark": "Excellent; keep it up."
         },

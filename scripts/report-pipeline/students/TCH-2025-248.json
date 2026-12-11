@@ -90,6 +90,11 @@
               "exam": 30
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 23
+            },
+            {
               "name": "Livestock",
               "ca": 19,
               "exam": 47
@@ -123,18 +128,11 @@
               "name": "Literature in English",
               "ca": 24,
               "exam": 28
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 23
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: History and Government; more effort will lift the result.",
-          "principal_remark": "Dropped sharply from 67% to 59%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped sharply from 67% to 57%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

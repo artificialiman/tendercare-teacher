@@ -43,6 +43,11 @@
               "exam": 28
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 31
+            },
+            {
               "name": "Commerce",
               "ca": 17,
               "exam": 36
@@ -63,18 +68,12 @@
               "exam": 37
             },
             {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 31
-            },
-            {
               "name": "Accounting",
               "ca": 18,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Accounting"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and English Language. Mathematics needs more work.",

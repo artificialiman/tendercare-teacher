@@ -80,6 +80,11 @@
               "exam": 33
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 35
+            },
+            {
               "name": "Agricultural Science",
               "ca": 22,
               "exam": 40
@@ -93,18 +98,11 @@
               "name": "Civic Education",
               "ca": 29,
               "exam": 42
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 35
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: English Language and Livestock; keep building on them.",
-          "principal_remark": "Fell steeply from 85% to 68%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 85% to 66%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

@@ -70,6 +70,11 @@
               "exam": 36
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 32
+            },
+            {
               "name": "Commerce",
               "ca": 17,
               "exam": 37
@@ -90,22 +95,16 @@
               "exam": 67
             },
             {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 32
-            },
-            {
               "name": "Accounting",
               "ca": 18,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Accounting"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and Livestock; more effort will lift the result.",
-          "principal_remark": "Dropped sharply from 72% to 63%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped sharply from 72% to 62%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

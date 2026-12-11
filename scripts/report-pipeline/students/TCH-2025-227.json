@@ -90,6 +90,11 @@
               "exam": 25
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 21
+            },
+            {
               "name": "Agricultural Science",
               "ca": 18,
               "exam": 38
@@ -108,19 +113,13 @@
               "name": "Chemistry",
               "ca": 20,
               "exam": null
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 21
             }
           ],
           "pending_subjects": [
-            "Chemistry",
-            "Digital Technology"
+            "Chemistry"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and English Language. Biology needs more work.",
-          "principal_remark": "Dropped sharply from 66% to 56%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Fell steeply from 66% to 54%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

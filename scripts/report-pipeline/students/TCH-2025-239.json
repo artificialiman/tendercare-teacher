@@ -43,6 +43,11 @@
               "exam": 36
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 27
+            },
+            {
               "name": "Livestock",
               "ca": 13,
               "exam": 38
@@ -76,16 +81,9 @@
               "name": "Literature in English",
               "ca": 26,
               "exam": 33
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 27
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Government. Yoruba needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

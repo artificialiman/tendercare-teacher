@@ -81,6 +81,11 @@
               "exam": 22
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 28
+            },
+            {
               "name": "Commerce",
               "ca": 10,
               "exam": 22
@@ -109,16 +114,9 @@
               "name": "Accounting",
               "ca": 3,
               "exam": 21
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 28
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Economics and Livestock. English Language needs more work.",
           "principal_remark": "Poor; this result is not acceptable and must change next term."
         },

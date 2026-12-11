@@ -100,6 +100,11 @@
               "exam": 23
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 25
+            },
+            {
               "name": "Agricultural Science",
               "ca": 18,
               "exam": 40
@@ -113,16 +118,9 @@
               "name": "Civic Education",
               "ca": 21,
               "exam": 25
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 25
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Livestock and Agricultural Science. Biology needs more work.",
           "principal_remark": "Fell steeply from 68% to 48%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

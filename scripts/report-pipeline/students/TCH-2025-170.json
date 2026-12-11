@@ -43,6 +43,11 @@
               "exam": 24
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 46
+            },
+            {
               "name": "Livestock",
               "ca": 8,
               "exam": 34
@@ -76,17 +81,10 @@
               "name": "Literature in English",
               "ca": 23,
               "exam": 29
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 46
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Civic Education. English Language needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Literature in English. English Language needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {

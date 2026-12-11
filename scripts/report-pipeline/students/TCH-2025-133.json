@@ -43,6 +43,11 @@
               "exam": 29
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 45
+            },
+            {
               "name": "Commerce",
               "ca": 25,
               "exam": 42
@@ -71,16 +76,9 @@
               "name": "Accounting",
               "ca": 19,
               "exam": 47
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 45
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Economics and Civic Education; keep building on them.",
           "principal_remark": "Very good; aim higher."
         },

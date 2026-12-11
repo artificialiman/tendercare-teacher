@@ -43,6 +43,11 @@
               "exam": 22
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 23
+            },
+            {
               "name": "Livestock",
               "ca": 8,
               "exam": 43
@@ -71,16 +76,9 @@
               "name": "Literature in English",
               "ca": 26,
               "exam": 24
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 23
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and English Language. Mathematics needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

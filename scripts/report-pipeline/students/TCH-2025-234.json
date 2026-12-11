@@ -90,6 +90,11 @@
               "exam": 32
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 19
+            },
+            {
               "name": "Livestock",
               "ca": 12,
               "exam": 44
@@ -123,18 +128,11 @@
               "name": "Literature in English",
               "ca": 27,
               "exam": 36
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 19
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: IRS and Literature in English. Civic Education needs more work.",
-          "principal_remark": "Dropped from 55% to 51%; effort slackened this term. Work harder and win back the lost marks."
+          "principal_remark": "Dropped from 55% to 50%; effort slackened this term. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

@@ -115,6 +115,11 @@
               "exam": 63
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 34
+            },
+            {
               "name": "Livestock",
               "ca": 20,
               "exam": 50
@@ -123,18 +128,11 @@
               "name": "Civic Education",
               "ca": 18,
               "exam": 44
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 34
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Biology and Livestock; more effort will lift the result.",
-          "principal_remark": "Very good; aim higher."
+          "principal_remark": "Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

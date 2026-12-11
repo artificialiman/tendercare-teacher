@@ -43,6 +43,11 @@
               "exam": 32
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 29
+            },
+            {
               "name": "Livestock",
               "ca": 15,
               "exam": 40
@@ -76,16 +81,9 @@
               "name": "Literature in English",
               "ca": 24,
               "exam": 35
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 29
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Literature in English. History needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

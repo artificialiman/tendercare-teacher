@@ -80,6 +80,11 @@
               "exam": 31
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 22
+            },
+            {
               "name": "Commerce",
               "ca": 25,
               "exam": 37
@@ -100,22 +105,16 @@
               "exam": 45
             },
             {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 22
-            },
-            {
               "name": "Accounting",
               "ca": 15,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Accounting"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Livestock and Marketing; more effort will lift the result.",
-          "principal_remark": "Fell steeply from 72% to 60%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 72% to 57%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

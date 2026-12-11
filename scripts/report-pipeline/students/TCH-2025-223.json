@@ -58,6 +58,11 @@
               "exam": 15
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 25
+            },
+            {
               "name": "Agricultural Science",
               "ca": 20,
               "exam": 41
@@ -71,16 +76,9 @@
               "name": "Civic Education",
               "ca": 19,
               "exam": 37
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 25
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Livestock and Agricultural Science. Biology needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

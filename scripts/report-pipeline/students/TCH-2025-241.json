@@ -90,6 +90,11 @@
               "exam": 39
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 14
+            },
+            {
               "name": "Livestock",
               "ca": 20,
               "exam": 36
@@ -123,18 +128,11 @@
               "name": "Literature in English",
               "ca": 21,
               "exam": 35
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 14
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. History needs more work.",
-          "principal_remark": "Slipped from 52% to 50%; guard against complacency. Work harder and win back the lost marks."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. Digital Technology needs more work.",
+          "principal_remark": "Dropped from 52% to 49%; effort slackened this term. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

@@ -90,6 +90,11 @@
               "exam": 41
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 26
+            },
+            {
               "name": "Livestock",
               "ca": 19,
               "exam": 48
@@ -123,18 +128,11 @@
               "name": "Literature in English",
               "ca": 28,
               "exam": 46
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 26
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Government and Yoruba; keep building on them.",
-          "principal_remark": "Improved slightly from 69% to 73%. Very good; aim higher."
+          "principal_remark": "Improved slightly from 69% to 70%. Very good; aim higher."
         },
         {
           "term_name": "Second",
