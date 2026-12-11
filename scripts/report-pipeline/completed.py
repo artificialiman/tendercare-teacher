@@ -31,6 +31,7 @@ for r in term:
 # Accounting, Biology, Livestock, ...) vary by student and are not assumed.
 CORE = {'english', 'mathematics', 'cit-heritage'}
 core = {c: CORE | ({'physics', 'chemistry'} if c.endswith('Science') else set())
+           | ({'data-processing'} if c.startswith('SS2') else set())  # office 2026-12-11: SS2 without Digital Technology stays pending
         for c in {s['class_id'] for s in ro.values() if s['class_id'].startswith('SS')}}
 
 complete, incomplete = [], collections.defaultdict(list)
