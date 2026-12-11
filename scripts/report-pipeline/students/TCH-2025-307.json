@@ -80,6 +80,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 10,
+              "exam": 24
+            },
+            {
               "name": "Mathematics",
               "ca": 19,
               "exam": 29
@@ -118,18 +123,11 @@
               "name": "Accounting",
               "ca": 13,
               "exam": 13
-            },
-            {
-              "name": "English Language",
-              "ca": 10,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Commerce needs more work.",
-          "principal_remark": "Fell steeply from 46% to 31%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 46% to 32%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

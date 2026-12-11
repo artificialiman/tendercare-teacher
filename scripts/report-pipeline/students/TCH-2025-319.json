@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 23,
+              "exam": 55
+            },
+            {
               "name": "Mathematics",
               "ca": 18,
               "exam": 42
@@ -128,16 +133,9 @@
               "name": "Literature in English",
               "ca": 25,
               "exam": 45
-            },
-            {
-              "name": "English Language",
-              "ca": 23,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and CRS.",
           "principal_remark": "Improved slightly from 75% to 77%. Excellent; keep it up."
         },

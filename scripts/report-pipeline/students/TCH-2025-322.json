@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 15,
+              "exam": 22
+            },
+            {
               "name": "Mathematics",
               "ca": 19,
               "exam": 43
@@ -128,18 +133,11 @@
               "name": "Literature in English",
               "ca": 25,
               "exam": 25
-            },
-            {
-              "name": "English Language",
-              "ca": 15,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Yoruba and CRS. Digital Technology needs more work.",
-          "principal_remark": "Improved from 43% to 54%: a determined, hard-working term. Fair; work harder next term."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Yoruba and CRS. English Language needs more work.",
+          "principal_remark": "Improved from 43% to 52%: commendable effort. Fair; work harder next term."
         },
         {
           "term_name": "Second",

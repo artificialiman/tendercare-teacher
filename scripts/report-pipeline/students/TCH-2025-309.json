@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 16,
+              "exam": 29
+            },
+            {
               "name": "Mathematics",
               "ca": 16,
               "exam": 48
@@ -128,18 +133,11 @@
               "name": "Literature in English",
               "ca": 20,
               "exam": 33
-            },
-            {
-              "name": "English Language",
-              "ca": 16,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: CRS and Civic Education; more effort will lift the result.",
-          "principal_remark": "Steady at 60%. Good; more effort will bring better grades."
+          "principal_remark": "Slipped from 60% to 59%; guard against complacency. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

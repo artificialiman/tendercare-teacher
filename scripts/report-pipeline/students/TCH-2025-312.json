@@ -80,6 +80,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 11,
+              "exam": 11
+            },
+            {
               "name": "Mathematics",
               "ca": 14,
               "exam": 49
@@ -118,18 +123,11 @@
               "name": "Accounting",
               "ca": 13,
               "exam": 17
-            },
-            {
-              "name": "English Language",
-              "ca": 11,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Marketing. Digital Technology needs more work.",
-          "principal_remark": "Dropped from 45% to 40%; effort slackened this term. Study daily and win back the lost marks."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Marketing. English Language needs more work.",
+          "principal_remark": "Dropped sharply from 45% to 38%; this shows carelessness and too little study. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

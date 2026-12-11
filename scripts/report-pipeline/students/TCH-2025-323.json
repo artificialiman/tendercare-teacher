@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 16,
+              "exam": 42
+            },
+            {
               "name": "Mathematics",
               "ca": 15,
               "exam": 51
@@ -128,18 +133,11 @@
               "name": "Literature in English",
               "ca": 23,
               "exam": 50
-            },
-            {
-              "name": "English Language",
-              "ca": 16,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and History; keep building on them.",
-          "principal_remark": "Improved from 65% to 70%: commendable effort. Very good; aim higher."
+          "principal_remark": "Improved slightly from 65% to 69%. Very good; aim higher."
         },
         {
           "term_name": "Second",

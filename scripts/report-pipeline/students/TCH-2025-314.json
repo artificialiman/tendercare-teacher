@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 8,
+              "exam": 26
+            },
+            {
               "name": "Mathematics",
               "ca": 16,
               "exam": 32
@@ -128,18 +133,11 @@
               "name": "Literature in English",
               "ca": 23,
               "exam": 29
-            },
-            {
-              "name": "English Language",
-              "ca": 8,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Yoruba. History needs more work.",
-          "principal_remark": "Improved slightly from 49% to 51%. Fair; work harder next term."
+          "principal_remark": "Steady at 49%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

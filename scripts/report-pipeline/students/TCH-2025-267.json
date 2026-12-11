@@ -107,14 +107,12 @@
             {
               "name": "Accounting",
               "ca": 28,
-              "exam": null
+              "exam": 49
             }
           ],
-          "pending_subjects": [
-            "Accounting"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Marketing.",
-          "principal_remark": "Improved from 76% to 83%: commendable effort. Excellent; keep it up."
+          "principal_remark": "Improved from 76% to 82%: commendable effort. Excellent; keep it up."
         },
         {
           "term_name": "Second",

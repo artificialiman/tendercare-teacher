@@ -80,6 +80,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 20,
+              "exam": 49
+            },
+            {
               "name": "Mathematics",
               "ca": 21,
               "exam": 59
@@ -118,18 +123,11 @@
               "name": "Accounting",
               "ca": 28,
               "exam": 60
-            },
-            {
-              "name": "English Language",
-              "ca": 20,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Marketing.",
-          "principal_remark": "Improved slightly from 75% to 78%. Excellent; keep it up."
+          "principal_remark": "Improved slightly from 75% to 77%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

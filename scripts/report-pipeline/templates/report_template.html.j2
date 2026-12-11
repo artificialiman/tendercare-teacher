@@ -239,6 +239,8 @@ svg.crest-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
                             {% if s.total is not none %}
                             <td class="score-cell total-score">{{ s.total }}</td>
                             <td><span class="gdot {{ s.grade_class }}">{{ s.grade }}</span></td>
+                            {% elif s.name == 'Further Mathematics' %}
+                            <td class="score-cell total-score" colspan="2" style="font-size:11px; color:var(--ash); font-style:italic;">Pending</td>
                             {% else %}
                             <td class="score-cell total-score">&mdash;</td>
                             <td>&mdash;</td>

@@ -1,0 +1,283 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-11T15:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "b8f94d4282ac410683413defb941e7137146a098510ef5954e20e899165fc599",
+ "edits": [
+  {
+   "student_id": "TCH-2025-377",
+   "subject_id": "accounting",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Ilo Joseph",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Accounting"
+  },
+  {
+   "student_id": "TCH-2025-238",
+   "subject_id": "accounting",
+   "term_id": "2026-2027-T1",
+   "exam": 23,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Khalid lateef",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Accounting"
+  },
+  {
+   "student_id": "TCH-2025-269",
+   "subject_id": "accounting",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Ofonime Success",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Accounting"
+  },
+  {
+   "student_id": "TCH-2025-268",
+   "subject_id": "accounting",
+   "term_id": "2026-2027-T1",
+   "exam": 33.5,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Awodiya Amazing-Grace",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Accounting"
+  },
+  {
+   "student_id": "TCH-2025-267",
+   "subject_id": "accounting",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Musa emmanuella",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Accounting"
+  },
+  {
+   "student_id": "TCH-2025-263",
+   "subject_id": "accounting",
+   "term_id": "2026-2027-T1",
+   "exam": 13,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Idris mariam",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Accounting"
+  },
+  {
+   "student_id": "TCH-2025-334",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 21,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Zulukadeen Rokeeb",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-306",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 26,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Adebayo Isaiah",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-309",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 29,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Agboola Daniel",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-316",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 45,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Ibhadore Miracle",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-311",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 20,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Bakare Bolaji",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-328",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Osunubi Gbolahan",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-329",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 52,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Oyebode Precious",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-307",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Adeniyi Gbolahan",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-314",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 26,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Eduniyi Gideon",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-310",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 34,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Azeez Wazilat",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-312",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 11,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Chukwu Samuel",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-333",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Sulaimon Aishat",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-325",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 14,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Okarfor Ifeoma",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-322",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 22,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Njoh Ifeoma",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2026-118",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 30,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Abdulsalam Aliyat",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-305",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 34,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Abisoye Gold",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-327",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 45,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Osiba Temiloluwa",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-323",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 42,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Nwaeke Maryann",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-319",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 55,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Jewoola Boluwatife",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-331",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Shobowale Isaac",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  },
+  {
+   "student_id": "TCH-2025-308",
+   "subject_id": "english",
+   "term_id": "2026-2027-T1",
+   "exam": 41,
+   "exam_at": "2026-12-11T15:00:00.000Z",
+   "student_name": "Adenola Darasimi",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "English"
+  }
+ ]
+}

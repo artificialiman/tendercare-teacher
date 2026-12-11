@@ -33,6 +33,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 14,
+              "exam": 24
+            },
+            {
               "name": "Mathematics",
               "ca": 15,
               "exam": 59
@@ -63,18 +68,12 @@
               "exam": 36
             },
             {
-              "name": "English Language",
-              "ca": 14,
-              "exam": null
-            },
-            {
               "name": "Yoruba",
               "ca": 18,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
             "Yoruba"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Mathematics and Civic Education. History needs more work.",

@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 13,
+              "exam": 34
+            },
+            {
               "name": "Mathematics",
               "ca": 17,
               "exam": 41
@@ -123,18 +128,11 @@
               "name": "Accounting",
               "ca": 13,
               "exam": 26
-            },
-            {
-              "name": "English Language",
-              "ca": 13,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Economics and Civic Education; more effort will lift the result.",
-          "principal_remark": "Fell steeply from 68% to 56%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 68% to 55%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

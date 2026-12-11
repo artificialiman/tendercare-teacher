@@ -164,13 +164,11 @@
             {
               "name": "Accounting",
               "ca": 30,
-              "exam": null
+              "exam": 49
             }
           ],
-          "pending_subjects": [
-            "Accounting"
-          ],
-          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Marketing; keep building on them.",
+          "pending_subjects": [],
+          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Accounting; keep building on them.",
           "principal_remark": "Dropped sharply from 86% to 75%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {

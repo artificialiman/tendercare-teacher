@@ -85,6 +85,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "English Language",
+              "ca": 17,
+              "exam": 52
+            },
+            {
               "name": "Mathematics",
               "ca": 18,
               "exam": 38
@@ -128,16 +133,9 @@
               "name": "Literature in English",
               "ca": 28,
               "exam": 52
-            },
-            {
-              "name": "English Language",
-              "ca": 17,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Yoruba and CRS; keep building on them.",
           "principal_remark": "Slipped from 72% to 70%; guard against complacency. Get back on track; aim higher."
         },

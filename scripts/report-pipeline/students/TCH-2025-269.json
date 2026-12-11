@@ -70,14 +70,12 @@
             {
               "name": "Accounting",
               "ca": 18,
-              "exam": null
+              "exam": 24
             }
           ],
-          "pending_subjects": [
-            "Accounting"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Livestock and English Language. Mathematics needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and English Language. Accounting needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

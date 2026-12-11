@@ -97,14 +97,12 @@
             {
               "name": "Accounting",
               "ca": 18,
-              "exam": null
+              "exam": 23
             }
           ],
-          "pending_subjects": [
-            "Accounting"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and Livestock; more effort will lift the result.",
-          "principal_remark": "Dropped sharply from 72% to 62%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Fell steeply from 72% to 59%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",
