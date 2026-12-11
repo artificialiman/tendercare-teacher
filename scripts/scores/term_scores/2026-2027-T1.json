@@ -14182,6 +14182,16 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
+   "student_id": "TCH-2025-220",
+   "subject_id": "data-processing",
+   "ca": 20,
+   "exam": 33,
+   "ca_at": "2026-12-11T19:15:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211k.json",
+   "exam_at": "2026-12-11T19:15:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211k.json"
+  },
+  {
    "student_id": "TCH-2025-222",
    "subject_id": "data-processing",
    "ca": 20,
@@ -44662,5 +44672,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-11T11:34:31+00:00"
+ "updated": "2026-12-11T11:39:03+00:00"
 }
