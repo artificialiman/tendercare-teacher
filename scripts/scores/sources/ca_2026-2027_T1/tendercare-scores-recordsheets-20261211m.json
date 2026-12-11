@@ -1,0 +1,23 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-11T21:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "17f9eb1041457f3c7fb3a09da26b38fc9c127f2efead6023662cf19f5f9a0efc",
+ "edits": [
+  {
+   "student_id": "TCH-2025-160",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "exam": 54,
+   "exam_at": "2026-12-11T21:00:00.000Z",
+   "student_name": "Akinfe Christianah",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  }
+ ]
+}

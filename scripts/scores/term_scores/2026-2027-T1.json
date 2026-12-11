@@ -13705,9 +13705,9 @@
    "student_id": "TCH-2025-160",
    "subject_id": "data-processing",
    "ca": 30,
-   "exam": 41,
-   "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "exam": 54,
+   "exam_at": "2026-12-11T21:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211m.json",
    "ca_at": "2026-12-11T12:00:00.000Z",
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
@@ -44682,5 +44682,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-11T13:42:39+00:00"
+ "updated": "2026-12-11T21:29:49+00:00"
 }
