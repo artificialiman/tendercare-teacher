@@ -105,6 +105,11 @@
               "exam": 68
             },
             {
+              "name": "Government",
+              "ca": 27,
+              "exam": 61
+            },
+            {
               "name": "Yoruba",
               "ca": 23,
               "exam": 50
@@ -123,19 +128,13 @@
               "name": "English Language",
               "ca": 19,
               "exam": null
-            },
-            {
-              "name": "Government",
-              "ca": 27,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
-            "Government"
+            "English Language"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Yoruba; keep building on them.",
-          "principal_remark": "Improved slightly from 64% to 67%. Very good; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Government; keep building on them.",
+          "principal_remark": "Improved from 64% to 70%: commendable effort. Very good; aim higher."
         },
         {
           "term_name": "Second",

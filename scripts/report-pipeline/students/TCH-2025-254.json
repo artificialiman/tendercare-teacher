@@ -105,6 +105,11 @@
               "exam": 65
             },
             {
+              "name": "Government",
+              "ca": 25,
+              "exam": 70
+            },
+            {
               "name": "Yoruba",
               "ca": 19,
               "exam": 57
@@ -123,19 +128,13 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 47
-            },
-            {
-              "name": "Government",
-              "ca": 25,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: Civic Education and CRS; keep building on them.",
-          "principal_remark": "Slipped from 78% to 75%; guard against complacency. Get back on track; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: Government and Civic Education; keep building on them.",
+          "principal_remark": "Steady at 78%. Excellent; keep it up."
         },
         {
           "term_name": "Second",

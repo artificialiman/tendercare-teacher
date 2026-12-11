@@ -105,6 +105,11 @@
               "exam": 32
             },
             {
+              "name": "Government",
+              "ca": 30,
+              "exam": 28
+            },
+            {
               "name": "Yoruba",
               "ca": 22,
               "exam": 32
@@ -123,16 +128,10 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 16
-            },
-            {
-              "name": "Government",
-              "ca": 30,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
           "teacher_remark": "Below the class average this term. Strong points: IRS and Literature in English. Mathematics needs more work.",
           "principal_remark": "Dropped from 60% to 54%; effort slackened this term. Work harder and win back the lost marks."

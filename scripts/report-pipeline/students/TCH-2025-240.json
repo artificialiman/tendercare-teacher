@@ -105,6 +105,11 @@
               "exam": 35
             },
             {
+              "name": "Government",
+              "ca": 18,
+              "exam": 52
+            },
+            {
               "name": "Yoruba",
               "ca": 20,
               "exam": 50
@@ -118,18 +123,11 @@
               "name": "Literature in English",
               "ca": 20,
               "exam": 34
-            },
-            {
-              "name": "Government",
-              "ca": 18,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Government"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Yoruba and Livestock. Mathematics needs more work.",
-          "principal_remark": "Dropped sharply from 60% to 53%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Government and Yoruba. Mathematics needs more work.",
+          "principal_remark": "Dropped from 60% to 55%; effort slackened this term. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

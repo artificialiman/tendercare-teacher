@@ -58,6 +58,11 @@
               "exam": 27
             },
             {
+              "name": "Government",
+              "ca": 12,
+              "exam": 22
+            },
+            {
               "name": "Yoruba",
               "ca": 16,
               "exam": 41
@@ -76,19 +81,13 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 15
-            },
-            {
-              "name": "Government",
-              "ca": 12,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Yoruba. English Language needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Yoruba. Government needs more work.",
+          "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {
           "term_name": "Second",

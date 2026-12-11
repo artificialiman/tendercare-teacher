@@ -105,6 +105,11 @@
               "exam": 36
             },
             {
+              "name": "Government",
+              "ca": 19,
+              "exam": 30
+            },
+            {
               "name": "Yoruba",
               "ca": 27,
               "exam": 44
@@ -123,19 +128,13 @@
               "name": "English Language",
               "ca": 15,
               "exam": null
-            },
-            {
-              "name": "Government",
-              "ca": 19,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
-            "Government"
+            "English Language"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and CRS. History needs more work.",
-          "principal_remark": "Improved from 43% to 57%: a determined, hard-working term. Good; more effort will bring better grades."
+          "principal_remark": "Improved from 43% to 56%: a determined, hard-working term. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

@@ -58,6 +58,11 @@
               "exam": 24
             },
             {
+              "name": "Government",
+              "ca": 9,
+              "exam": 14
+            },
+            {
               "name": "Yoruba",
               "ca": 18,
               "exam": 38
@@ -71,18 +76,11 @@
               "name": "Literature in English",
               "ca": 26,
               "exam": 34
-            },
-            {
-              "name": "Government",
-              "ca": 9,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Government"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. CRS needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. Government needs more work.",
+          "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {
           "term_name": "Second",

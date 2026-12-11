@@ -100,6 +100,11 @@
               "exam": 48
             },
             {
+              "name": "Government",
+              "ca": 14,
+              "exam": 32
+            },
+            {
               "name": "Yoruba",
               "ca": 16,
               "exam": 19
@@ -113,16 +118,9 @@
               "name": "Literature in English",
               "ca": 24,
               "exam": 33
-            },
-            {
-              "name": "Government",
-              "ca": 14,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Government"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Civic Education and Livestock. Yoruba needs more work.",
           "principal_remark": "Improved slightly from 48% to 50%. Fair; work harder next term."
         },

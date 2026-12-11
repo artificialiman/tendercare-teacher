@@ -100,6 +100,11 @@
               "exam": 57
             },
             {
+              "name": "Government",
+              "ca": 17,
+              "exam": 34
+            },
+            {
               "name": "Yoruba",
               "ca": 20,
               "exam": 30
@@ -113,16 +118,10 @@
               "name": "English Language",
               "ca": 13,
               "exam": null
-            },
-            {
-              "name": "Government",
-              "ca": 17,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
-            "Government"
+            "English Language"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Literature in English. History needs more work.",
           "principal_remark": "Improved from 45% to 52%: commendable effort. Fair; work harder next term."

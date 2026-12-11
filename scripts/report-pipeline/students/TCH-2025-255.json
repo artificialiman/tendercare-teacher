@@ -105,6 +105,11 @@
               "exam": 21
             },
             {
+              "name": "Government",
+              "ca": 7,
+              "exam": 39
+            },
+            {
               "name": "Yoruba",
               "ca": 11,
               "exam": 15
@@ -118,18 +123,11 @@
               "name": "Literature in English",
               "ca": 26,
               "exam": 28
-            },
-            {
-              "name": "Government",
-              "ca": 7,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Government"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and CRS. Yoruba needs more work.",
-          "principal_remark": "Dropped from 41% to 37%; effort slackened this term. This result is not acceptable and must change next term."
+          "principal_remark": "Dropped from 41% to 38%; effort slackened this term. This result is not acceptable and must change next term."
         },
         {
           "term_name": "Second",

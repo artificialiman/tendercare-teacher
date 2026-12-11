@@ -105,6 +105,11 @@
               "exam": 65
             },
             {
+              "name": "Government",
+              "ca": 28,
+              "exam": 61
+            },
+            {
               "name": "Yoruba",
               "ca": 24,
               "exam": 58
@@ -123,19 +128,13 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 38
-            },
-            {
-              "name": "Government",
-              "ca": 28,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
-          "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Yoruba.",
-          "principal_remark": "Improved slightly from 73% to 77%. Excellent; keep it up."
+          "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Government.",
+          "principal_remark": "Improved from 73% to 78%: commendable effort. Excellent; keep it up."
         },
         {
           "term_name": "Second",

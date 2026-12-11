@@ -105,6 +105,11 @@
               "exam": 38
             },
             {
+              "name": "Government",
+              "ca": 11,
+              "exam": 33
+            },
+            {
               "name": "Yoruba",
               "ca": 17,
               "exam": 24
@@ -123,19 +128,13 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 24
-            },
-            {
-              "name": "Government",
-              "ca": 11,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. History needs more work.",
-          "principal_remark": "Dropped sharply from 55% to 47%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
+          "principal_remark": "Dropped sharply from 55% to 46%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

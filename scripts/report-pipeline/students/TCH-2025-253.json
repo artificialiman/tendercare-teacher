@@ -105,6 +105,11 @@
               "exam": 31
             },
             {
+              "name": "Government",
+              "ca": 11,
+              "exam": 41
+            },
+            {
               "name": "Yoruba",
               "ca": 17,
               "exam": 52
@@ -123,19 +128,13 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 15
-            },
-            {
-              "name": "Government",
-              "ca": 11,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: IRS and Yoruba; more effort will lift the result.",
-          "principal_remark": "Dropped from 63% to 58%; effort slackened this term. Work harder and win back the lost marks."
+          "teacher_remark": "Below the class average this term. Strong points: IRS and Yoruba. Mathematics needs more work.",
+          "principal_remark": "Dropped from 63% to 57%; effort slackened this term. Work harder and win back the lost marks."
         },
         {
           "term_name": "Second",

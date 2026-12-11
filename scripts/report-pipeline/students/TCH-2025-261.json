@@ -58,6 +58,11 @@
               "exam": 23
             },
             {
+              "name": "Government",
+              "ca": 12,
+              "exam": 24
+            },
+            {
               "name": "Yoruba",
               "ca": 15,
               "exam": 39
@@ -76,18 +81,12 @@
               "name": "Digital Technology",
               "ca": null,
               "exam": 16
-            },
-            {
-              "name": "Government",
-              "ca": 12,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
-            "Government"
+            "Digital Technology"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: IRS and Yoruba. History needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: IRS and Yoruba. Government needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

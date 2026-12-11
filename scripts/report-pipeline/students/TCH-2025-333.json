@@ -105,6 +105,11 @@
               "exam": 58
             },
             {
+              "name": "Government",
+              "ca": 27,
+              "exam": 44
+            },
+            {
               "name": "Yoruba",
               "ca": 29,
               "exam": 56
@@ -118,19 +123,13 @@
               "name": "English Language",
               "ca": 21,
               "exam": null
-            },
-            {
-              "name": "Government",
-              "ca": 27,
-              "exam": null
             }
           ],
           "pending_subjects": [
-            "English Language",
-            "Government"
+            "English Language"
           ],
           "teacher_remark": "A top performer in the class this term. Strong points: Yoruba and Mathematics.",
-          "principal_remark": "Improved slightly from 73% to 76%. Excellent; keep it up."
+          "principal_remark": "Improved slightly from 73% to 75%. Excellent; keep it up."
         },
         {
           "term_name": "Second",
