@@ -31,7 +31,6 @@ for r in term:
 # Accounting, Biology, Livestock, ...) vary by student and are not assumed.
 CORE = {'english', 'mathematics', 'cit-heritage'}
 core = {c: CORE | ({'physics', 'chemistry'} if c.endswith('Science') else set())
-           | ({'data-processing'} if c.startswith('SS2') else set())  # office 2026-12-11: SS2 without Digital Technology stays pending
         for c in {s['class_id'] for s in ro.values() if s['class_id'].startswith('SS')}}
 
 complete, incomplete = [], collections.defaultdict(list)
@@ -44,7 +43,8 @@ for sid, s in ro.items():
     else:
         gaps = [f"{sub}: {'no CA' if c is None else 'no exam'}" for sub, (c, e) in sorted(subs[sid].items()) if c is None or e is None]
         gaps += [f"{sub}: no CA, no exam" for sub in sorted(core.get(s['class_id'], ())) if sub not in subs[sid]]
-        ok = not gaps
+        # Office 2026-12-11: a senior result whose only gap is Digital Technology is printed.
+        ok = not [g for g in gaps if not g.startswith('data-processing')]
         why = '; '.join(gaps)
     (complete.append(sid) if ok else incomplete[s['class_id']].append(f"{s['full_name']} | {why}"))
 
