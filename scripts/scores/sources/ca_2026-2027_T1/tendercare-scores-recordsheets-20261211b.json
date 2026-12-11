@@ -1,0 +1,453 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-11T10:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "5f05c42174fddd89cee17132e27707be8e0ba2d6bc964f15ed60cdecc7e733b7",
+ "edits": [
+  {
+   "student_id": "TCH-2025-240",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 52,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Olajire anuoluwapo",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-234",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 27,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Abdulmojeed Saheed",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2026-083",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Aduloju Fortune",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-237",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 31,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Kehinde anjolaoluwa",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-239",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 56,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Oche ojochegbe michael",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-247",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 22,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Aiwe Destiny",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-261",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Tijani Aishat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-254",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 70,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Falope oluwajomiloju",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2026-084",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 66,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Olayinka Keziah",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-260",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 51,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Onojah Victoria",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2026-082",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 69,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Falola Omotayo",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-188",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 67,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Adeshina Fawaz",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-256",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 28,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Idowu Amidat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-262",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 14,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Tujiki anuoluwapo",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-253",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 41,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Bello opeyemi",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-251",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 46,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Adeyemo ikimat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-255",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 39,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Fowowe Abigail",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-259",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 33,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Olukoja omowunmi",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-258",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 38,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Livinus chioma",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-266",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 61,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Akinyugha kehinde",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-241",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 29,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Oni peter",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-264",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 32,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Nosiru halimat",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-252",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 66,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Ajayi fiyinfoluwa",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-257",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 67,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Ikujuni Oluwasikemi",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-250",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Mohammed fayade",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-248",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Friday Destiny",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-249",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 32,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Akeju David",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-235",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 48,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Arekwen clement",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-306",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 32,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Adebayo Isaiah",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-311",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Bakare Bolaji",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2026-118",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 39,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Abdulsalam Aliyat",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-319",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Jewoola Boluwatife",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-309",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 26,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Agboola Daniel",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-327",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 61,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Osiba Temiloluwa",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-322",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 30,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Njoh Ifeoma",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-308",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 38,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Adenola Darasimi",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-329",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 45,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Oyebode Precious",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-323",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 62,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Nwaeke Maryann",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-333",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Sulaimon Aishat",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-334",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 34,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Zulukadeen Rokeeb",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-316",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 43,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Ibhadore Miracle",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-314",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 25,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Eduniyi Gideon",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-328",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 18,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Osunubi Gbolahan",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  },
+  {
+   "student_id": "TCH-2025-305",
+   "subject_id": "government",
+   "term_id": "2026-2027-T1",
+   "exam": 38,
+   "exam_at": "2026-12-11T10:00:00.000Z",
+   "student_name": "Abisoye Gold",
+   "class_id": "SS3 Actuarial",
+   "subject_name": "Government"
+  }
+ ]
+}

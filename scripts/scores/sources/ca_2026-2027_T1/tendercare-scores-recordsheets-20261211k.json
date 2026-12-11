@@ -1,0 +1,25 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-11T19:15:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "b5e69cd610b4de413546bf226f905ceca8dc2b8acfb99c2b7f2b60324288e755",
+ "edits": [
+  {
+   "student_id": "TCH-2025-220",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-11T19:15:00.000Z",
+   "exam": 33,
+   "exam_at": "2026-12-11T19:15:00.000Z",
+   "student_name": "Oladipo Oluwabukola",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  }
+ ]
+}
