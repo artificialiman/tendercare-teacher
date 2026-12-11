@@ -1,0 +1,103 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-11T18:30:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "70f691b014a99044c75ede92157dda81bcd192a809d77e2599f8ef8e7f32d652",
+ "edits": [
+  {
+   "student_id": "TCH-2025-194",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Akpoveta Daniel",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2025-219",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 50,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Okebugwu Michael",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2026-077",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 59,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Kingsley Wisdom",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2026-081",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Olugbode Tajudeen",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2025-225",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 57,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Oni Ezekiel",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2026-076",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 39,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Yusuf Farida Iye",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2026-078",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 28,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Akeredolu Abigail",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2025-211",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 61,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Julius-Caleb Okenwan",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  },
+  {
+   "student_id": "TCH-2025-198",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "exam": 50,
+   "exam_at": "2026-12-11T18:30:00.000Z",
+   "student_name": "Ayangbola Damola",
+   "class_id": "SS2 Science",
+   "subject_name": "Further Math"
+  }
+ ]
+}

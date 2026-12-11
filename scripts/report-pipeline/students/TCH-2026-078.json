@@ -128,9 +128,16 @@
               "name": "Civic Education",
               "ca": 22,
               "exam": 29
+            },
+            {
+              "name": "Further Mathematics",
+              "ca": null,
+              "exam": 28
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Further Mathematics"
+          ],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Biology needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },

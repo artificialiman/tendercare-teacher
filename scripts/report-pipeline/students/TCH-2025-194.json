@@ -98,9 +98,16 @@
               "name": "Civic Education",
               "ca": 17,
               "exam": 39
+            },
+            {
+              "name": "Further Mathematics",
+              "ca": null,
+              "exam": 36
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Further Mathematics"
+          ],
           "teacher_remark": "Below the class average this term. Strong points: Chemistry and Livestock. Biology needs more work.",
           "principal_remark": "Improved from 48% to 58%: commendable effort. Good; more effort will bring better grades."
         },

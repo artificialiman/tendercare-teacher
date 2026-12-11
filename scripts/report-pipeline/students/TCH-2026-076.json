@@ -128,9 +128,16 @@
               "name": "Civic Education",
               "ca": 18,
               "exam": 44
+            },
+            {
+              "name": "Further Mathematics",
+              "ca": null,
+              "exam": 39
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Further Mathematics"
+          ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Biology and Livestock; more effort will lift the result.",
           "principal_remark": "Good; more effort will bring better grades."
         },

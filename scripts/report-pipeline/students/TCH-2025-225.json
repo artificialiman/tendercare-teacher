@@ -108,9 +108,16 @@
               "name": "Civic Education",
               "ca": 28,
               "exam": 62
+            },
+            {
+              "name": "Further Mathematics",
+              "ca": null,
+              "exam": 57
             }
           ],
-          "pending_subjects": [],
+          "pending_subjects": [
+            "Further Mathematics"
+          ],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and Biology; keep building on them.",
           "principal_remark": "Slipped from 80% to 79%; guard against complacency. Get back on track; aim higher."
         },
