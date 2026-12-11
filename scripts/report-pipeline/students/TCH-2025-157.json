@@ -58,6 +58,11 @@
               "exam": 33
             },
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 26
+            },
+            {
               "name": "Digital Technology",
               "ca": 25,
               "exam": 28
@@ -74,7 +79,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Below the class average this term. Strong points: Physics and Civic Education. English Language needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Physics and Civic Education. Further Mathematics needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

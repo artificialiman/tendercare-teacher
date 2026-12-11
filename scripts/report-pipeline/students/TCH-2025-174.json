@@ -58,6 +58,11 @@
               "exam": 38
             },
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 12
+            },
+            {
               "name": "Digital Technology",
               "ca": 25,
               "exam": 24
@@ -79,7 +84,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Agricultural Science and Physics. English Language needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Agricultural Science and Physics. Further Mathematics needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {

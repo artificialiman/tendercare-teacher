@@ -58,6 +58,11 @@
               "exam": 46
             },
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 42
+            },
+            {
               "name": "Civic Education",
               "ca": 21,
               "exam": 63

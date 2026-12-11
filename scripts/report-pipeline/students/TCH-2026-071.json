@@ -96,6 +96,11 @@
               "exam": 28
             },
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 40
+            },
+            {
               "name": "Digital Technology",
               "ca": 25,
               "exam": 21
@@ -112,7 +117,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Physics and Mathematics. Chemistry needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Physics and Further Mathematics. Chemistry needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

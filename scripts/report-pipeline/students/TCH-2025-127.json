@@ -58,6 +58,11 @@
               "exam": 42
             },
             {
+              "name": "Further Mathematics",
+              "ca": 25,
+              "exam": 32
+            },
+            {
               "name": "Livestock",
               "ca": 10,
               "exam": 40

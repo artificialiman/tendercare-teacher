@@ -58,6 +58,11 @@
               "exam": 35
             },
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 39
+            },
+            {
               "name": "Digital Technology",
               "ca": 30,
               "exam": 43

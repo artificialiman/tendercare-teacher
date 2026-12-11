@@ -58,6 +58,11 @@
               "exam": 27
             },
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 12
+            },
+            {
               "name": "Digital Technology",
               "ca": 25,
               "exam": 47
@@ -75,7 +80,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Civic Education. English Language needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {
           "term_name": "Second",

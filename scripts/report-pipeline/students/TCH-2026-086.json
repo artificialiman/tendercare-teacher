@@ -71,6 +71,11 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "Further Mathematics",
+              "ca": 15,
+              "exam": 16
+            },
+            {
               "name": "Digital Technology",
               "ca": 25,
               "exam": 41
@@ -82,8 +87,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Above the class average this term. Strong points: Livestock and Digital Technology; keep building on them.",
-          "principal_remark": "Very good; aim higher."
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and Digital Technology. Further Mathematics needs more work.",
+          "principal_remark": "Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",
