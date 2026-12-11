@@ -22724,12 +22724,12 @@
   {
    "student_id": "TCH-2025-136",
    "subject_id": "further-math",
-   "ca": 15,
-   "exam": 42,
-   "ca_at": "2026-12-11T18:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211h.json",
-   "exam_at": "2026-12-11T18:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211h.json"
+   "ca": null,
+   "exam": null,
+   "ca_at": "2026-12-11T20:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211l.json",
+   "exam_at": "2026-12-11T20:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211l.json"
   },
   {
    "student_id": "TCH-2025-152",
@@ -22810,6 +22810,16 @@
    "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211h.json",
    "exam_at": "2026-12-11T18:00:00.000Z",
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211h.json"
+  },
+  {
+   "student_id": "TCH-2025-177",
+   "subject_id": "further-math",
+   "ca": 15,
+   "exam": 42,
+   "ca_at": "2026-12-11T20:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211l.json",
+   "exam_at": "2026-12-11T20:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211l.json"
   },
   {
    "student_id": "TCH-2025-194",
@@ -44672,5 +44682,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-11T11:39:03+00:00"
+ "updated": "2026-12-11T13:42:39+00:00"
 }

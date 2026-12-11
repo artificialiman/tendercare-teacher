@@ -1,0 +1,9 @@
+scores ingest 20261211-134239
+files accepted 1, refused 0
+fields applied 4, already present 0, older/ignored 0
+entries rejected 0, warnings 0, conflicts 2
+roster codes skipped (not scores) 0
+
+== tendercare-scores-recordsheets-20261211l.json  (CA record sheets (transcribed), 2 entries, exported 2026-12-11T20:00:00.000Z)
+  CONFLICT TCH-2025-136 'Nathaniel David' / Further Math / 2026-2027-T1 CA: None (typed 2026-12-11T20:00:00.000Z) replaces 15 (typed 2026-12-11T18:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211h.json
+  CONFLICT TCH-2025-136 'Nathaniel David' / Further Math / 2026-2027-T1 EXAM: None (typed 2026-12-11T20:00:00.000Z) replaces 42 (typed 2026-12-11T18:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211h.json

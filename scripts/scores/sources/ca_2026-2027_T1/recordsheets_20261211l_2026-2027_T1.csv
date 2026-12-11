@@ -1,0 +1,3 @@
+class,subject,student_id,name,ca,exam,total,note
+SS1 Science,Further_Maths,TCH-2025-136,Nathaniel David,,,,"cleared: office list puts David 42 on Oyeniyi David"
+SS1 Science,Further_Maths,TCH-2025-177,Oyeniyi David,15,42,57,"moved from Nathaniel David"
