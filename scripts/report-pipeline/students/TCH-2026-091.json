@@ -72,6 +72,11 @@
               "exam": 24
             },
             {
+              "name": "History",
+              "ca": 24,
+              "exam": 19
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 18
@@ -107,18 +112,12 @@
               "exam": 23
             },
             {
-              "name": "History",
-              "ca": 24,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 22,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Cultural & Creative Arts and National Values Education. Mathematics needs more work.",

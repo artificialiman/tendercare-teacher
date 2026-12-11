@@ -206,6 +206,11 @@
               "exam": 25
             },
             {
+              "name": "History",
+              "ca": 38,
+              "exam": 41
+            },
+            {
               "name": "Horticulture",
               "ca": 27,
               "exam": 35
@@ -241,22 +246,16 @@
               "exam": 49
             },
             {
-              "name": "History",
-              "ca": 38,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 34,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
-          "principal_remark": "Fell steeply from 85% to 69%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 85% to 70%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

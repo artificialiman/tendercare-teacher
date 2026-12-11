@@ -191,6 +191,11 @@
               "exam": 25
             },
             {
+              "name": "History",
+              "ca": 39,
+              "exam": 32
+            },
+            {
               "name": "Horticulture",
               "ca": 31,
               "exam": 23
@@ -231,22 +236,16 @@
               "exam": 37
             },
             {
-              "name": "History",
-              "ca": 39,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 32,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
-          "teacher_remark": "Below the class average this term. Strong points: Yoruba and National Values Education. Basic Technology needs more work.",
-          "principal_remark": "Fell steeply from 78% to 57%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "teacher_remark": "Below the class average this term. Strong points: Yoruba and History. Basic Technology needs more work.",
+          "principal_remark": "Fell steeply from 78% to 58%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

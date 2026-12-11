@@ -72,6 +72,11 @@
               "exam": 30
             },
             {
+              "name": "History",
+              "ca": 37,
+              "exam": 44
+            },
+            {
               "name": "Horticulture",
               "ca": 34,
               "exam": 34
@@ -107,18 +112,12 @@
               "exam": 50
             },
             {
-              "name": "History",
-              "ca": 37,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 33,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Yoruba; keep building on them.",

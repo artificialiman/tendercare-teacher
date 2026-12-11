@@ -176,6 +176,11 @@
               "exam": 18
             },
             {
+              "name": "History",
+              "ca": 17,
+              "exam": 9
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 16
@@ -216,22 +221,16 @@
               "exam": 17
             },
             {
-              "name": "History",
-              "ca": 17,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 31,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and IRS. Basic Technology needs more work.",
-          "principal_remark": "Fell steeply from 50% to 37%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and IRS. History needs more work.",
+          "principal_remark": "Fell steeply from 50% to 36%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

@@ -191,6 +191,11 @@
               "exam": 20
             },
             {
+              "name": "History",
+              "ca": 20,
+              "exam": 28
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 35
@@ -226,18 +231,12 @@
               "exam": 50
             },
             {
-              "name": "History",
-              "ca": 20,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 32,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Below the class average this term. Strong points: Intermediate Science and National Values Education. CRS needs more work.",

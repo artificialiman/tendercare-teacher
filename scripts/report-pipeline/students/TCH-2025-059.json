@@ -201,6 +201,11 @@
               "exam": 34
             },
             {
+              "name": "History",
+              "ca": 39,
+              "exam": 57
+            },
+            {
               "name": "Horticulture",
               "ca": 26,
               "exam": 42
@@ -236,22 +241,16 @@
               "exam": 55
             },
             {
-              "name": "History",
-              "ca": 39,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 29,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
-          "teacher_remark": "Above the class average this term. Strong points: National Values Education and Intermediate Science; keep building on them.",
-          "principal_remark": "Slipped from 83% to 80%; guard against complacency. Get back on track; aim higher."
+          "teacher_remark": "Above the class average this term. Strong points: History and National Values Education; keep building on them.",
+          "principal_remark": "Slipped from 83% to 82%; guard against complacency. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

@@ -72,6 +72,11 @@
               "exam": 17
             },
             {
+              "name": "History",
+              "ca": 39,
+              "exam": 34
+            },
+            {
               "name": "Horticulture",
               "ca": 30,
               "exam": 32
@@ -107,18 +112,12 @@
               "exam": 53
             },
             {
-              "name": "History",
-              "ca": 39,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 38,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Above the class average this term. Strong points: Intermediate Science and Digital Technology; keep building on them.",

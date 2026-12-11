@@ -67,6 +67,11 @@
               "exam": 18
             },
             {
+              "name": "History",
+              "ca": 27,
+              "exam": 15
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 13
@@ -107,18 +112,12 @@
               "exam": 13
             },
             {
-              "name": "History",
-              "ca": 27,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 20,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Yoruba. Physical & Health Education needs more work.",

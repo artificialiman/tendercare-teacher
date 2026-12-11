@@ -191,6 +191,11 @@
               "exam": 15
             },
             {
+              "name": "History",
+              "ca": 14,
+              "exam": 14
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 19
@@ -226,22 +231,16 @@
               "exam": 11
             },
             {
-              "name": "History",
-              "ca": 14,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 19,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Digital Technology. Yoruba needs more work.",
-          "principal_remark": "Fell steeply from 55% to 39%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 55% to 38%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

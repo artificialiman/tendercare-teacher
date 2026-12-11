@@ -72,6 +72,11 @@
               "exam": 8
             },
             {
+              "name": "History",
+              "ca": 20,
+              "exam": 10
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 15
@@ -102,11 +107,6 @@
               "exam": 8
             },
             {
-              "name": "History",
-              "ca": 20,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 16,
               "exam": null
@@ -118,7 +118,6 @@
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies",
             "Physical & Health Education"
           ],

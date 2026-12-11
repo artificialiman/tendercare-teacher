@@ -201,6 +201,11 @@
               "exam": 24
             },
             {
+              "name": "History",
+              "ca": 38,
+              "exam": 22
+            },
+            {
               "name": "Horticulture",
               "ca": 30,
               "exam": 24
@@ -241,22 +246,16 @@
               "exam": 43
             },
             {
-              "name": "History",
-              "ca": 38,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 32,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Digital Technology and National Values Education; more effort will lift the result.",
-          "principal_remark": "Fell steeply from 83% to 63%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 83% to 62%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

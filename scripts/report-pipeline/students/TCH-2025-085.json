@@ -181,6 +181,11 @@
               "exam": 13
             },
             {
+              "name": "History",
+              "ca": 20,
+              "exam": 22
+            },
+            {
               "name": "Horticulture",
               "ca": 30,
               "exam": 18
@@ -216,18 +221,12 @@
               "exam": 32
             },
             {
-              "name": "History",
-              "ca": 20,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 30,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Digital Technology. Mathematics needs more work.",

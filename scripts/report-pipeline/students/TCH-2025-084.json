@@ -186,6 +186,11 @@
               "exam": 19
             },
             {
+              "name": "History",
+              "ca": 36,
+              "exam": 31
+            },
+            {
               "name": "Horticulture",
               "ca": 20,
               "exam": 23
@@ -221,22 +226,16 @@
               "exam": 41
             },
             {
-              "name": "History",
-              "ca": 36,
-              "exam": null
-            },
-            {
               "name": "Business Studies",
               "ca": 36,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "History",
             "Business Studies"
           ],
           "teacher_remark": "Currently an average performer in the class. Strong points: Yoruba and Physical & Health Education; more effort will lift the result.",
-          "principal_remark": "Slipped from 64% to 63%; guard against complacency. Work harder and win back the lost marks."
+          "principal_remark": "Steady at 63%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",
