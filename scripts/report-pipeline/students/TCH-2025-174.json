@@ -43,6 +43,11 @@
               "exam": 17
             },
             {
+              "name": "Physics",
+              "ca": 19,
+              "exam": 39
+            },
+            {
               "name": "Chemistry",
               "ca": 13,
               "exam": 22
@@ -74,7 +79,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Agricultural Science and Civic Education. English Language needs more work.",
+          "teacher_remark": "Needs to improve a lot. Strong points: Agricultural Science and Physics. English Language needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {

@@ -81,6 +81,11 @@
               "exam": 25
             },
             {
+              "name": "Physics",
+              "ca": 26,
+              "exam": 47
+            },
+            {
               "name": "Chemistry",
               "ca": 20,
               "exam": 35
@@ -107,7 +112,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and Livestock; more effort will lift the result.",
+          "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and Physics; more effort will lift the result.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

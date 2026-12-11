@@ -1,0 +1,8 @@
+scores ingest 20261211-095104
+files accepted 1, refused 0
+fields applied 93, already present 0, older/ignored 0
+entries rejected 0, warnings 0, conflicts 1
+roster codes skipped (not scores) 0
+
+== tendercare-scores-recordsheets-20261211g.json  (CA record sheets (transcribed), 47 entries, exported 2026-12-11T16:00:00.000Z)
+  CONFLICT TCH-2025-206 'Fatai Muinat' / Physics / 2026-2027-T1 EXAM: 51 (typed 2026-12-11T16:00:00.000Z) replaces 61 (typed 2026-12-09T14:00:00.000Z); was from CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261209f.json

@@ -43,6 +43,11 @@
               "exam": 19
             },
             {
+              "name": "Physics",
+              "ca": 18,
+              "exam": 34
+            },
+            {
               "name": "Chemistry",
               "ca": 13,
               "exam": 27
@@ -70,7 +75,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Civic Education. English Language needs more work.",
-          "principal_remark": "Below average; daily study is needed to lift this result."
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

@@ -43,6 +43,11 @@
               "exam": 36
             },
             {
+              "name": "Physics",
+              "ca": 28,
+              "exam": 51
+            },
+            {
               "name": "Chemistry",
               "ca": 25,
               "exam": 38
@@ -74,8 +79,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Livestock and Civic Education; more effort will lift the result.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "teacher_remark": "Currently an average performer in the class. Strong points: Physics and Livestock; more effort will lift the result.",
+          "principal_remark": "Very good; aim higher."
         },
         {
           "term_name": "Second",

@@ -43,6 +43,11 @@
               "exam": 32
             },
             {
+              "name": "Physics",
+              "ca": 29,
+              "exam": 52
+            },
+            {
               "name": "Chemistry",
               "ca": 20,
               "exam": 57
@@ -74,7 +79,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Above the class average this term. Strong points: Chemistry and Civic Education; keep building on them.",
+          "teacher_remark": "Above the class average this term. Strong points: Physics and Chemistry; keep building on them.",
           "principal_remark": "Very good; aim higher."
         },
         {

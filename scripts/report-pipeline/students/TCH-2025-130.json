@@ -43,6 +43,11 @@
               "exam": 28
             },
             {
+              "name": "Physics",
+              "ca": 25,
+              "exam": 42
+            },
+            {
               "name": "Chemistry",
               "ca": 20,
               "exam": 38
@@ -74,7 +79,7 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Below the class average this term. Strong points: Livestock and Civic Education. Digital Technology needs more work.",
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and Physics. Digital Technology needs more work.",
           "principal_remark": "Good; more effort will bring better grades."
         },
         {

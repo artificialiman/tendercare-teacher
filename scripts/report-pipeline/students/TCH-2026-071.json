@@ -81,6 +81,11 @@
               "exam": 36
             },
             {
+              "name": "Physics",
+              "ca": 23,
+              "exam": 48
+            },
+            {
               "name": "Chemistry",
               "ca": 5,
               "exam": 30
@@ -107,8 +112,8 @@
             }
           ],
           "pending_subjects": [],
-          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Chemistry needs more work.",
-          "principal_remark": "Below average; daily study is needed to lift this result."
+          "teacher_remark": "Needs to improve a lot. Strong points: Physics and Mathematics. Chemistry needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",
