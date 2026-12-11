@@ -48,6 +48,11 @@
               "exam": 41
             },
             {
+              "name": "Digital Technology",
+              "ca": 20,
+              "exam": 28
+            },
+            {
               "name": "Livestock",
               "ca": 7,
               "exam": 23
@@ -56,18 +61,11 @@
               "name": "Civic Education",
               "ca": 10,
               "exam": 22
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 28
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Biology. Livestock needs more work.",
-          "principal_remark": "Poor; this result is not acceptable and must change next term."
+          "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {
           "term_name": "Second",

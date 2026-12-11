@@ -53,6 +53,11 @@
               "exam": 19
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 22
+            },
+            {
               "name": "Agricultural Science",
               "ca": 10,
               "exam": 25
@@ -66,17 +71,10 @@
               "name": "Civic Education",
               "ca": 14,
               "exam": 21
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 22
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Livestock and Agricultural Science. English Language needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Livestock. English Language needs more work.",
           "principal_remark": "Poor; this result is not acceptable and must change next term."
         },
         {

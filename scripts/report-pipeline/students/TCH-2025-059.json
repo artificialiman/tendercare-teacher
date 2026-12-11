@@ -211,6 +211,11 @@
               "exam": 42
             },
             {
+              "name": "Business Studies",
+              "ca": 29,
+              "exam": 53
+            },
+            {
               "name": "Basic Technology",
               "ca": 31,
               "exam": 53
@@ -239,16 +244,9 @@
               "name": "Intermediate Science",
               "ca": 35,
               "exam": 55
-            },
-            {
-              "name": "Business Studies",
-              "ca": 29,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: History and National Values Education; keep building on them.",
           "principal_remark": "Slipped from 83% to 82%; guard against complacency. Get back on track; aim higher."
         },

@@ -82,6 +82,11 @@
               "exam": 15
             },
             {
+              "name": "Business Studies",
+              "ca": 16,
+              "exam": 23
+            },
+            {
               "name": "Basic Technology",
               "ca": 14,
               "exam": 6
@@ -90,6 +95,11 @@
               "name": "National Values Education",
               "ca": 20,
               "exam": 23
+            },
+            {
+              "name": "Physical & Health Education",
+              "ca": 25,
+              "exam": 4
             },
             {
               "name": "Yoruba",
@@ -105,22 +115,9 @@
               "name": "Intermediate Science",
               "ca": 15,
               "exam": 8
-            },
-            {
-              "name": "Business Studies",
-              "ca": 16,
-              "exam": null
-            },
-            {
-              "name": "Physical & Health Education",
-              "ca": null,
-              "exam": 4
             }
           ],
-          "pending_subjects": [
-            "Business Studies",
-            "Physical & Health Education"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Digital Technology. Basic Technology needs more work.",
           "principal_remark": "Poor; this result is not acceptable and must change next term."
         },

@@ -4,7 +4,7 @@ import json,collections,re,html
 import pathlib
 T=str(pathlib.Path(__file__).resolve().parents[2])+'/'
 F=T+'scripts/scores/sources/ca_2026-2027_T1/ca_discrepancies_2026-2027_T1.html'
-CLASS_PENDING={('JSS3A','business-studies')}
+CLASS_PENDING=set()
 ro={s['id']:s for s in json.load(open(T+'scripts/roster/students.json'))['students'] if s.get('status','active')=='active' and s['class_id'].startswith('JSS')}
 R=json.load(open(T+'scripts/scores/term_scores/2026-2027-T1.json'))['rows']
 NT={'agriculture','basic-science','social-cit-ed'}

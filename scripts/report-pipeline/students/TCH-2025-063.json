@@ -201,6 +201,11 @@
               "exam": 23
             },
             {
+              "name": "Business Studies",
+              "ca": 32,
+              "exam": 24
+            },
+            {
               "name": "Basic Technology",
               "ca": 23,
               "exam": 20
@@ -234,16 +239,9 @@
               "name": "Intermediate Science",
               "ca": 24,
               "exam": 37
-            },
-            {
-              "name": "Business Studies",
-              "ca": 32,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Yoruba and History. Basic Technology needs more work.",
           "principal_remark": "Fell steeply from 78% to 58%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

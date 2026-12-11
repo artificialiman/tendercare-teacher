@@ -1,0 +1,101 @@
+class,subject,student_id,name,ca,exam,total
+SS1 Science,Digital_Technology,TCH-2025-178,Popoola Aduragbemi,25,41,66
+SS1 Science,Digital_Technology,TCH-2025-119,Adeniyi Darasimi,25,26,51
+SS1 Science,Digital_Technology,TCH-2026-086,Ochube David,25,41,66
+SS1 Science,Digital_Technology,TCH-2025-129,Fatuki Oluwanifemi,25,22,47
+SS1 Science,Digital_Technology,TCH-2026-071,Oladeji Abdul-Ganiyu,25,21,46
+SS1 Science,Digital_Technology,TCH-2025-174,Olukotun Feranmi,25,24,49
+SS1 Science,Digital_Technology,TCH-2025-142,Olowu Faosiyat,25,38,63
+SS1 Science,Digital_Technology,TCH-2025-159,Agbo Favour,30,44,74
+SS1 Science,Digital_Technology,TCH-2025-139,Ogunlana Abdullahi,25,20,45
+SS1 Science,Digital_Technology,TCH-2025-125,Balogun Jomiloju,30,50,80
+SS1 Science,Digital_Technology,TCH-2025-172,Olajesu Kayode,20,28,48
+SS1 Science,Digital_Technology,TCH-2025-141,Olatunji Al-ameen,25,30,55
+SS1 Science,Digital_Technology,TCH-2025-177,Oyeniyi David,25,40,65
+SS1 Science,Digital_Technology,TCH-2025-181,Samuel Zainab,25,25,50
+SS1 Science,Digital_Technology,TCH-2025-130,Folorunsho Precious,25,23,48
+SS1 Science,Digital_Technology,TCH-2025-128,Emmanuel Priscilla,30,36,66
+SS1 Science,Digital_Technology,TCH-2026-074,Odunsi Oluwadarasimi,25,38,63
+SS1 Science,Digital_Technology,TCH-2026-073,Ajayi Toluwase,25,58,83
+SS1 Science,Digital_Technology,TCH-2025-158,Adewunmi Oluwademilade,30,21,51
+SS1 Science,Digital_Technology,TCH-2025-153,Abdul-Rasaq Somod,25,47,72
+SS1 Science,Digital_Technology,TCH-2025-169,Lawal Esther,25,38,63
+SS1 Science,Digital_Technology,TCH-2025-180,Samson Loveth,25,39,64
+SS1 Science,Digital_Technology,TCH-2026-068,Omotosho Elisha,25,39,64
+SS1 Science,Digital_Technology,TCH-2025-144,Oseni Abdulsamod,25,45,70
+SS1 Science,Digital_Technology,TCH-2025-150,Wisdom Donald,25,25,50
+SS1 Science,Digital_Technology,TCH-2025-167,Folorunsho Alexander,30,43,73
+SS1 Science,Digital_Technology,TCH-2025-137,Nelson Sonia C.C,25,35,60
+SS1 Science,Digital_Technology,TCH-2026-085,Adamolekun Delight,25,23,48
+SS1 Science,Digital_Technology,TCH-2026-069,Hassan Haniff,25,31,56
+SS1 Science,Digital_Technology,TCH-2026-072,Dominion Nekabari,25,35,60
+SS1 Science,Digital_Technology,TCH-2025-154,Adebisi Aishat,30,21,51
+SS1 Science,Digital_Technology,TCH-2025-179,Rotimi Eniola,25,28,53
+SS1 Science,Digital_Technology,TCH-2025-152,Yusuff Abdul Sattar,25,31,56
+SS1 Science,Digital_Technology,TCH-2025-145,Owoyele Ramadan,25,30,55
+SS1 Science,Digital_Technology,TCH-2025-173,Olasunkanmi Ayobami,25,54,79
+SS1 Science,Digital_Technology,TCH-2025-160,Akinfe Christianah,30,41,71
+SS1 Science,Digital_Technology,TCH-2026-070,Salimonu Maimuna,30,29,59
+SS1 Science,Digital_Technology,TCH-2025-168,Gabriel Peace,25,28,53
+SS1 Science,Digital_Technology,TCH-2025-183,Uduakhomo Peace,25,28,53
+SS1 Science,Digital_Technology,TCH-2025-157,Adeniyi Korede,25,28,53
+SS1 Science,Digital_Technology,TCH-2025-156,Adebisi Yusuf,25,14,39
+SS1 Science,Digital_Technology,TCH-2025-134,Kolade Idera,30,49,79
+SS1 Science,Digital_Technology,TCH-2026-075,Obaoye Daniel,25,49,74
+SS1 Science,Digital_Technology,TCH-2025-146,Oyewole Israel,25,21,46
+SS1 Actuarial,Digital_Technology,TCH-2025-143,Oluborode True Vine,30,25,55
+SS1 Actuarial,Digital_Technology,TCH-2025-171,Nyakos Naimat,30,32,62
+SS1 Actuarial,Digital_Technology,TCH-2026-062,Akeredolu Damilare,30,20,50
+SS2 Science,Digital_Technology,TCH-2025-192,Akinyugha Taiwo,30,53,83
+SS2 Actuarial,Digital_Technology,TCH-2025-268,Awodiya Amazing-Grace,30,36,66
+SS2 Science,Digital_Technology,TCH-2025-205,Emmanuel Godiva,30,57,87
+SS2 Science,Digital_Technology,TCH-2025-211,Julius-Caleb Okenwan,30,50,80
+SS2 Actuarial,Digital_Technology,TCH-2025-267,Musa emmanuella,30,44,74
+SS2 Science,Digital_Technology,TCH-2025-209,Hilary Favour,30,34,64
+SS2 Science,Digital_Technology,TCH-2025-225,Oni Ezekiel,30,37,67
+SS2 Actuarial,Digital_Technology,TCH-2025-377,Ilo Joseph,30,40,70
+SS2 Science,Digital_Technology,TCH-2025-200,Bakare Nifemi,30,21,51
+SS2 Science,Digital_Technology,TCH-2025-194,Akpoveta Daniel,30,33,63
+SS2 Science,Digital_Technology,TCH-2025-196,Amos Savior,30,28,58
+SS2 Science,Digital_Technology,TCH-2025-184,Abdullateef Abdulsalam,30,35,65
+SS2 Science,Digital_Technology,TCH-2025-224,Oluwatoyin Eniola,30,33,63
+SS2 Science,Digital_Technology,TCH-2025-219,Okebugwu Michael,30,32,62
+SS2 Science,Digital_Technology,TCH-2025-198,Ayangbola Damola,30,37,67
+SS2 Science,Digital_Technology,TCH-2025-233,Sunday Isaac,30,44,74
+SS2 Actuarial,Digital_Technology,TCH-2026-082,Falola Omotayo,30,45,75
+JSS3A,Business_Studies,TCH-2025-068,Biobaku Azraa,27,25,52
+JSS3A,Business_Studies,TCH-2026-096,Adebayo Abdulrahmon,25,15,40
+JSS3A,Business_Studies,TCH-2025-081,Opeyemi Rosheedat,31,20,51
+JSS3A,Business_Studies,TCH-2025-080,Olubiyi Godwin,24,17,41
+JSS3A,Business_Studies,TCH-2026-091,Adio Daniel Oluwadami,22,18,40
+JSS3A,Business_Studies,TCH-2026-097,Oyelakin Lateefat,20,21,41
+JSS3A,Business_Studies,TCH-2026-098,Muhammed Okiki,16,23,39
+JSS3A,Business_Studies,TCH-2025-063,Aramide Hikimot,32,24,56
+JSS3A,Business_Studies,TCH-2025-089,Raji Joshua,40,44,84
+JSS3A,Business_Studies,TCH-2025-079,Olowu Jamal,32,31,63
+JSS3A,Business_Studies,TCH-2025-078,Ogoyemi Josephine,32,33,65
+JSS3A,Business_Studies,TCH-2025-085,Oyediji Israel,30,32,62
+JSS3A,Business_Studies,TCH-2025-084,Oyeboade Erioluwa,36,35,71
+JSS3A,Business_Studies,TCH-2025-073,Mudashiru Abidat,29,36,65
+JSS3A,Business_Studies,TCH-2025-082,Oriabor Joy,28,37,65
+JSS3A,Business_Studies,TCH-2025-077,Obaoye Dorcas,33,38,71
+JSS3A,Business_Studies,TCH-2025-099,Fagbola Oladerin Emmanualla,34,40,74
+JSS3A,Business_Studies,TCH-2025-076,Neri Testimony,27,19,46
+JSS3A,Business_Studies,TCH-2025-088,Rafiu Rofiat,27,27,54
+JSS3A,Business_Studies,TCH-2025-072,Ida Wisdom,34,45,79
+JSS3A,Business_Studies,TCH-2025-071,Falope Kikiope,33,45,78
+JSS3A,Business_Studies,TCH-2026-095,Aniebo Munachi,39,47,86
+JSS3A,Business_Studies,TCH-2025-067,Bamiro David,35,47,82
+JSS3A,Business_Studies,TCH-2025-074,Muh'awwal Alitorf,32,33,65
+JSS3A,Business_Studies,TCH-2025-062,Alaka Faridat,40,56,96
+JSS3A,Business_Studies,TCH-2025-064,Aremu Praise,39,55,94
+JSS3A,Business_Studies,TCH-2025-059,Abey Phoebe,29,53,82
+JSS3A,Business_Studies,TCH-2025-069,Boladale Esther,40,53,93
+JSS3A,Business_Studies,TCH-2025-083,Orukpe Daniel,39,53,92
+JSS3A,Business_Studies,TCH-2025-075,Musa Isaac,40,51,91
+JSS3A,Business_Studies,TCH-2025-086,Oyetunji Adejoke,34,49,83
+JSS3A,Business_Studies,TCH-2026-099,Oluwatoyin Pemisire,37,49,86
+JSS3A,Business_Studies,TCH-2026-094,Babayemi David,38,48,86
+JSS3A,Business_Studies,TCH-2025-087,Oyewole Daniel,38,47,85
+JSS3A,Business_Studies,TCH-2025-060,Adeniyi Mubarak,19,22,41
+JSS3A,PHE,TCH-2026-098,Muhammed Okiki,25,4,29

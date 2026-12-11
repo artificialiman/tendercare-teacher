@@ -196,6 +196,11 @@
               "exam": 38
             },
             {
+              "name": "Business Studies",
+              "ca": 28,
+              "exam": 37
+            },
+            {
               "name": "Basic Technology",
               "ca": 28,
               "exam": 40
@@ -224,16 +229,9 @@
               "name": "Intermediate Science",
               "ca": 31,
               "exam": 34
-            },
-            {
-              "name": "Business Studies",
-              "ca": 28,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: National Values Education and Physical & Health Education; more effort will lift the result.",
           "principal_remark": "Fell steeply from 83% to 65%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

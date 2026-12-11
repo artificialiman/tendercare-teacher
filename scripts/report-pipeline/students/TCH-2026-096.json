@@ -77,6 +77,11 @@
               "exam": 21
             },
             {
+              "name": "Business Studies",
+              "ca": 25,
+              "exam": 15
+            },
+            {
               "name": "Basic Technology",
               "ca": 19,
               "exam": 54
@@ -110,16 +115,9 @@
               "name": "Intermediate Science",
               "ca": 22,
               "exam": 14
-            },
-            {
-              "name": "Business Studies",
-              "ca": 25,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Yoruba. Intermediate Science needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

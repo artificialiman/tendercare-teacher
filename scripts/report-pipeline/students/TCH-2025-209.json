@@ -100,6 +100,11 @@
               "exam": 39
             },
             {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 34
+            },
+            {
               "name": "Agricultural Science",
               "ca": 16,
               "exam": 40
@@ -113,17 +118,10 @@
               "name": "Civic Education",
               "ca": 20,
               "exam": 44
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 34
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Livestock and English Language. Biology needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Currently an average performer in the class. Strong points: Livestock and English Language; more effort will lift the result.",
           "principal_remark": "Dropped sharply from 69% to 60%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {

@@ -91,6 +91,11 @@
               "exam": 28
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 21
+            },
+            {
               "name": "Livestock",
               "ca": 15,
               "exam": 30
@@ -99,16 +104,9 @@
               "name": "Civic Education",
               "ca": 10,
               "exam": 38
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 21
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Civic Education. Chemistry needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },

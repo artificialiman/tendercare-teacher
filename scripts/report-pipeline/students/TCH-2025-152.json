@@ -53,6 +53,11 @@
               "exam": 25
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 31
+            },
+            {
               "name": "Livestock",
               "ca": 7,
               "exam": 23
@@ -61,17 +66,10 @@
               "name": "Civic Education",
               "ca": 14,
               "exam": 29
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 31
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Civic Education and Mathematics. English Language needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Civic Education. English Language needs more work.",
           "principal_remark": "Poor; this result is not acceptable and must change next term."
         },
         {

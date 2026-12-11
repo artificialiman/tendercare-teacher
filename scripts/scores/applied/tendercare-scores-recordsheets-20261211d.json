@@ -1,0 +1,1013 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-11T12:00:00.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "e2922606e9eae650a5f7611f64e849bf26027e5d3f890d49d6d2f3f85ac612a6",
+ "edits": [
+  {
+   "student_id": "TCH-2025-178",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Popoola Aduragbemi",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-119",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adeniyi Darasimi",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-086",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ochube David",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-129",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Fatuki Oluwanifemi",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-071",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oladeji Abdul-Ganiyu",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-174",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olukotun Feranmi",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-142",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olowu Faosiyat",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-159",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Agbo Favour",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-139",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ogunlana Abdullahi",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-125",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Balogun Jomiloju",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-172",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 20,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olajesu Kayode",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-141",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olatunji Al-ameen",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-177",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyeniyi David",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-181",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Samuel Zainab",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-130",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Folorunsho Precious",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-128",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Emmanuel Priscilla",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-074",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Odunsi Oluwadarasimi",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-073",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ajayi Toluwase",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-158",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adewunmi Oluwademilade",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-153",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Abdul-Rasaq Somod",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-169",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Lawal Esther",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-180",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Samson Loveth",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-068",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Omotosho Elisha",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-144",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oseni Abdulsamod",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-150",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Wisdom Donald",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-167",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Folorunsho Alexander",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-137",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Nelson Sonia C.C",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-085",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adamolekun Delight",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-069",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Hassan Haniff",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-072",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Dominion Nekabari",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-154",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adebisi Aishat",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-179",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Rotimi Eniola",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-152",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Yusuff Abdul Sattar",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-145",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Owoyele Ramadan",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-173",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olasunkanmi Ayobami",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-160",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Akinfe Christianah",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-070",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Salimonu Maimuna",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-168",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Gabriel Peace",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-183",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Uduakhomo Peace",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-157",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adeniyi Korede",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-156",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adebisi Yusuf",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-134",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Kolade Idera",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-075",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Obaoye Daniel",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-146",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyewole Israel",
+   "class_id": "SS1 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-143",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oluborode True Vine",
+   "class_id": "SS1 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-171",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Nyakos Naimat",
+   "class_id": "SS1 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-062",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Akeredolu Damilare",
+   "class_id": "SS1 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-192",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Akinyugha Taiwo",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-268",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Awodiya Amazing-Grace",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-205",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Emmanuel Godiva",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-211",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Julius-Caleb Okenwan",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-267",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Musa emmanuella",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-209",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Hilary Favour",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-225",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oni Ezekiel",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-377",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ilo Joseph",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-200",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Bakare Nifemi",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-194",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Akpoveta Daniel",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-196",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Amos Savior",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-184",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Abdullateef Abdulsalam",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-224",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oluwatoyin Eniola",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-219",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Okebugwu Michael",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-198",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ayangbola Damola",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-233",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Sunday Isaac",
+   "class_id": "SS2 Science",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2026-082",
+   "subject_id": "data-processing",
+   "term_id": "2026-2027-T1",
+   "ca": 30,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Falola Omotayo",
+   "class_id": "SS2 Actuarial",
+   "subject_name": "Data Processing"
+  },
+  {
+   "student_id": "TCH-2025-068",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 25,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Biobaku Azraa",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-096",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 15,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adebayo Abdulrahmon",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-081",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 20,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Opeyemi Rosheedat",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-080",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 17,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olubiyi Godwin",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-091",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 18,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adio Daniel Oluwadami",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-097",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 21,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyelakin Lateefat",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-098",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 23,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Muhammed Okiki",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-063",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 24,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Aramide Hikimot",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-089",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 44,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Raji Joshua",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-079",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 31,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Olowu Jamal",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-078",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 33,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ogoyemi Josephine",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-085",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 32,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyediji Israel",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-084",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 35,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyeboade Erioluwa",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-073",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 36,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Mudashiru Abidat",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-082",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 37,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oriabor Joy",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-077",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 38,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Obaoye Dorcas",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-099",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 40,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Fagbola Oladerin Emmanualla",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-076",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 19,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Neri Testimony",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-088",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 27,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Rafiu Rofiat",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-072",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 45,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Ida Wisdom",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-071",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 45,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Falope Kikiope",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-095",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 47,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Aniebo Munachi",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-067",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 47,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Bamiro David",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-074",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 33,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Muh'awwal Alitorf",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-062",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 56,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Alaka Faridat",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-064",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 55,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Aremu Praise",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-059",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 53,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Abey Phoebe",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-069",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 53,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Boladale Esther",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-083",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 53,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Orukpe Daniel",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-075",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 51,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Musa Isaac",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-086",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyetunji Adejoke",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-099",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 49,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oluwatoyin Pemisire",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-094",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 48,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Babayemi David",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-087",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 47,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Oyewole Daniel",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2025-060",
+   "subject_id": "business-studies",
+   "term_id": "2026-2027-T1",
+   "exam": 22,
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Adeniyi Mubarak",
+   "class_id": "JSS3A",
+   "subject_name": "Business Studies"
+  },
+  {
+   "student_id": "TCH-2026-098",
+   "subject_id": "phe",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "student_name": "Muhammed Okiki",
+   "class_id": "JSS3A",
+   "subject_name": "PHE"
+  }
+ ]
+}

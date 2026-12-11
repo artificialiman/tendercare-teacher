@@ -201,6 +201,11 @@
               "exam": 35
             },
             {
+              "name": "Business Studies",
+              "ca": 35,
+              "exam": 47
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 47
@@ -229,18 +234,11 @@
               "name": "Intermediate Science",
               "ca": 31,
               "exam": 57
-            },
-            {
-              "name": "Business Studies",
-              "ca": 35,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Intermediate Science and Basic Technology; keep building on them.",
-          "principal_remark": "Slipped from 71% to 70%; guard against complacency. Get back on track; aim higher."
+          "principal_remark": "Steady at 71%. Very good; aim higher."
         },
         {
           "term_name": "Second",

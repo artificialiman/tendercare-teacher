@@ -77,6 +77,11 @@
               "exam": 23
             },
             {
+              "name": "Business Studies",
+              "ca": 32,
+              "exam": 31
+            },
+            {
               "name": "Basic Technology",
               "ca": 19,
               "exam": 49
@@ -110,17 +115,10 @@
               "name": "Intermediate Science",
               "ca": 17,
               "exam": 27
-            },
-            {
-              "name": "Business Studies",
-              "ca": 32,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and National Values Education. Mathematics needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and Business Studies. Mathematics needs more work.",
           "principal_remark": "Fair; work harder next term."
         },
         {

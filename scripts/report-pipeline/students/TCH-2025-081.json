@@ -186,6 +186,11 @@
               "exam": 16
             },
             {
+              "name": "Business Studies",
+              "ca": 31,
+              "exam": 20
+            },
+            {
               "name": "Basic Technology",
               "ca": 15,
               "exam": 11
@@ -219,18 +224,11 @@
               "name": "Intermediate Science",
               "ca": 10,
               "exam": 17
-            },
-            {
-              "name": "Business Studies",
-              "ca": 31,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and IRS. History needs more work.",
-          "principal_remark": "Fell steeply from 50% to 36%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Business Studies. History needs more work.",
+          "principal_remark": "Fell steeply from 50% to 38%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

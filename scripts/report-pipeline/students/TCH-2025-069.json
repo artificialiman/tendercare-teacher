@@ -216,6 +216,11 @@
               "exam": 56
             },
             {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": 53
+            },
+            {
               "name": "Basic Technology",
               "ca": 37,
               "exam": 58
@@ -244,18 +249,11 @@
               "name": "Intermediate Science",
               "ca": 38,
               "exam": 57
-            },
-            {
-              "name": "Business Studies",
-              "ca": 40,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Physical & Health Education and National Values Education.",
-          "principal_remark": "Dropped from 93% to 88%; effort slackened this term. Get back on track; aim higher."
+          "principal_remark": "Dropped from 93% to 89%; effort slackened this term. Get back on track; aim higher."
         },
         {
           "term_name": "Second",

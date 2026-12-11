@@ -80,6 +80,11 @@
               "exam": 50
             },
             {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 44
+            },
+            {
               "name": "Commerce",
               "ca": 23,
               "exam": 55
@@ -100,22 +105,16 @@
               "exam": 69
             },
             {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 44
-            },
-            {
               "name": "Accounting",
               "ca": 28,
               "exam": null
             }
           ],
           "pending_subjects": [
-            "Digital Technology",
             "Accounting"
           ],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Marketing.",
-          "principal_remark": "Improved from 76% to 84%: commendable effort. Excellent; keep it up."
+          "principal_remark": "Improved from 76% to 83%: commendable effort. Excellent; keep it up."
         },
         {
           "term_name": "Second",

@@ -201,6 +201,11 @@
               "exam": 13
             },
             {
+              "name": "Business Studies",
+              "ca": 24,
+              "exam": 17
+            },
+            {
               "name": "Basic Technology",
               "ca": 14,
               "exam": 22
@@ -229,16 +234,9 @@
               "name": "Intermediate Science",
               "ca": 15,
               "exam": 16
-            },
-            {
-              "name": "Business Studies",
-              "ca": 24,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and English Language. Yoruba needs more work.",
           "principal_remark": "Fell steeply from 53% to 38%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },

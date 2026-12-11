@@ -91,6 +91,11 @@
               "exam": 64
             },
             {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 29
+            },
+            {
               "name": "Livestock",
               "ca": 22,
               "exam": 50
@@ -99,18 +104,11 @@
               "name": "Civic Education",
               "ca": 20,
               "exam": 62
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 29
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Biology and English Language; keep building on them.",
-          "principal_remark": "Excellent; keep it up."
+          "principal_remark": "Very good; aim higher."
         },
         {
           "term_name": "Second",

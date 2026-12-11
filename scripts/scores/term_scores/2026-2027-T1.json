@@ -4721,217 +4721,271 @@
    "student_id": "TCH-2025-059",
    "subject_id": "business-studies",
    "ca": 29,
-   "exam": null,
+   "exam": 53,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-060",
    "subject_id": "business-studies",
    "ca": 19,
-   "exam": null,
+   "exam": 22,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-062",
    "subject_id": "business-studies",
    "ca": 40,
-   "exam": null,
+   "exam": 56,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-063",
    "subject_id": "business-studies",
    "ca": 32,
-   "exam": null,
+   "exam": 24,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-064",
    "subject_id": "business-studies",
    "ca": 39,
-   "exam": null,
+   "exam": 55,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-067",
    "subject_id": "business-studies",
    "ca": 35,
-   "exam": null,
+   "exam": 47,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-068",
    "subject_id": "business-studies",
    "ca": 27,
-   "exam": null,
+   "exam": 25,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-069",
    "subject_id": "business-studies",
    "ca": 40,
-   "exam": null,
+   "exam": 53,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-071",
    "subject_id": "business-studies",
    "ca": 33,
-   "exam": null,
+   "exam": 45,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-072",
    "subject_id": "business-studies",
    "ca": 34,
-   "exam": null,
+   "exam": 45,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-073",
    "subject_id": "business-studies",
    "ca": 29,
-   "exam": null,
+   "exam": 36,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-074",
    "subject_id": "business-studies",
    "ca": 32,
-   "exam": null,
+   "exam": 33,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-075",
    "subject_id": "business-studies",
    "ca": 40,
-   "exam": null,
+   "exam": 51,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-076",
    "subject_id": "business-studies",
    "ca": 27,
-   "exam": null,
+   "exam": 19,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-077",
    "subject_id": "business-studies",
    "ca": 33,
-   "exam": null,
+   "exam": 38,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-078",
    "subject_id": "business-studies",
    "ca": 32,
-   "exam": null,
+   "exam": 33,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-079",
    "subject_id": "business-studies",
    "ca": 32,
-   "exam": null,
+   "exam": 31,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-080",
    "subject_id": "business-studies",
    "ca": 24,
-   "exam": null,
+   "exam": 17,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-081",
    "subject_id": "business-studies",
    "ca": 31,
-   "exam": null,
+   "exam": 20,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-082",
    "subject_id": "business-studies",
    "ca": 28,
-   "exam": null,
+   "exam": 37,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-083",
    "subject_id": "business-studies",
    "ca": 39,
-   "exam": null,
+   "exam": 53,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-084",
    "subject_id": "business-studies",
    "ca": 36,
-   "exam": null,
+   "exam": 35,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-085",
    "subject_id": "business-studies",
    "ca": 30,
-   "exam": null,
+   "exam": 32,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-086",
    "subject_id": "business-studies",
    "ca": 34,
-   "exam": null,
+   "exam": 49,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-087",
    "subject_id": "business-studies",
    "ca": 38,
-   "exam": null,
+   "exam": 47,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-088",
    "subject_id": "business-studies",
    "ca": 27,
-   "exam": null,
+   "exam": 27,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-089",
    "subject_id": "business-studies",
    "ca": 40,
-   "exam": null,
+   "exam": 44,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-091",
@@ -5017,9 +5071,11 @@
    "student_id": "TCH-2025-099",
    "subject_id": "business-studies",
    "ca": 34,
-   "exam": null,
+   "exam": 40,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-101",
@@ -5737,9 +5793,11 @@
    "student_id": "TCH-2026-091",
    "subject_id": "business-studies",
    "ca": 22,
-   "exam": null,
+   "exam": 18,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-092",
@@ -5765,49 +5823,61 @@
    "student_id": "TCH-2026-094",
    "subject_id": "business-studies",
    "ca": 38,
-   "exam": null,
+   "exam": 48,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-095",
    "subject_id": "business-studies",
    "ca": 39,
-   "exam": null,
+   "exam": 47,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-096",
    "subject_id": "business-studies",
    "ca": 25,
-   "exam": null,
+   "exam": 15,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-097",
    "subject_id": "business-studies",
    "ca": 20,
-   "exam": null,
+   "exam": 21,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-098",
    "subject_id": "business-studies",
    "ca": 16,
-   "exam": null,
+   "exam": 23,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-099",
    "subject_id": "business-studies",
    "ca": 37,
-   "exam": null,
+   "exam": 49,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-11T12:00:00.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-100",
@@ -13268,10 +13338,12 @@
   {
    "student_id": "TCH-2025-119",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 26,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-120",
@@ -13300,34 +13372,42 @@
   {
    "student_id": "TCH-2025-125",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 50,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-128",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 36,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-129",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 22,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-130",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 23,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-131",
@@ -13356,10 +13436,12 @@
   {
    "student_id": "TCH-2025-134",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 49,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-135",
@@ -13372,10 +13454,12 @@
   {
    "student_id": "TCH-2025-137",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 35,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-138",
@@ -13388,10 +13472,12 @@
   {
    "student_id": "TCH-2025-139",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 20,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-140",
@@ -13404,50 +13490,62 @@
   {
    "student_id": "TCH-2025-141",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 30,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-142",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 38,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-143",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 25,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-144",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 45,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-145",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 30,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-146",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 21,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-148",
@@ -13468,10 +13566,12 @@
   {
    "student_id": "TCH-2025-150",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 25,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-151",
@@ -13484,26 +13584,32 @@
   {
    "student_id": "TCH-2025-152",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 31,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-153",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 47,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-154",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 21,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-155",
@@ -13516,42 +13622,52 @@
   {
    "student_id": "TCH-2025-156",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 14,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-157",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 28,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-158",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 21,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-159",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 44,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-160",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 41,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-164",
@@ -13580,26 +13696,32 @@
   {
    "student_id": "TCH-2025-167",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 43,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-168",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 28,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-169",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 38,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-170",
@@ -13612,34 +13734,42 @@
   {
    "student_id": "TCH-2025-171",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 32,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-172",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 20,
    "exam": 28,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-173",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 54,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-174",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 24,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-175",
@@ -13660,42 +13790,52 @@
   {
    "student_id": "TCH-2025-177",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 40,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-178",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 41,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-179",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 28,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-180",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 39,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-181",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 25,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-182",
@@ -13708,18 +13848,22 @@
   {
    "student_id": "TCH-2025-183",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 28,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-184",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 35,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-185",
@@ -13772,10 +13916,12 @@
   {
    "student_id": "TCH-2025-192",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 53,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-193",
@@ -13788,10 +13934,12 @@
   {
    "student_id": "TCH-2025-194",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 33,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-195",
@@ -13804,10 +13952,12 @@
   {
    "student_id": "TCH-2025-196",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 28,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-197",
@@ -13820,10 +13970,12 @@
   {
    "student_id": "TCH-2025-198",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 37,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-199",
@@ -13836,10 +13988,12 @@
   {
    "student_id": "TCH-2025-200",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 21,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-201",
@@ -13860,18 +14014,22 @@
   {
    "student_id": "TCH-2025-205",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 57,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-209",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 34,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-210",
@@ -13884,10 +14042,12 @@
   {
    "student_id": "TCH-2025-211",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 50,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-212",
@@ -13924,10 +14084,12 @@
   {
    "student_id": "TCH-2025-219",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 32,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-222",
@@ -13948,18 +14110,22 @@
   {
    "student_id": "TCH-2025-224",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 33,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-225",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 37,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-227",
@@ -13996,10 +14162,12 @@
   {
    "student_id": "TCH-2025-233",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 44,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-234",
@@ -14164,18 +14332,22 @@
   {
    "student_id": "TCH-2025-267",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 44,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-268",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 36,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2025-269",
@@ -14628,10 +14800,12 @@
   {
    "student_id": "TCH-2025-377",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 40,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-061",
@@ -14644,10 +14818,12 @@
   {
    "student_id": "TCH-2026-062",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 20,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-063",
@@ -14692,66 +14868,82 @@
   {
    "student_id": "TCH-2026-068",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 39,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-069",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 31,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-070",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 29,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-071",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 21,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-072",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 35,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-073",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 58,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-074",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 38,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-075",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 49,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-076",
@@ -14796,10 +14988,12 @@
   {
    "student_id": "TCH-2026-082",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 30,
    "exam": 45,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-083",
@@ -14820,18 +15014,22 @@
   {
    "student_id": "TCH-2026-085",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 23,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-086",
    "subject_id": "data-processing",
-   "ca": null,
+   "ca": 25,
    "exam": 41,
    "exam_at": "2026-12-10T08:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261210a.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-112",
@@ -40034,10 +40232,12 @@
   {
    "student_id": "TCH-2026-098",
    "subject_id": "phe",
-   "ca": null,
+   "ca": 25,
    "exam": 4,
    "exam_at": "2026-12-07T15:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207b.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261207b.json",
+   "ca_at": "2026-12-11T12:00:00.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211d.json"
   },
   {
    "student_id": "TCH-2026-099",
@@ -43530,5 +43730,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-11T08:17:55+00:00"
+ "updated": "2026-12-11T08:37:47+00:00"
 }

@@ -82,6 +82,11 @@
               "exam": 49
             },
             {
+              "name": "Business Studies",
+              "ca": 40,
+              "exam": 51
+            },
+            {
               "name": "Basic Technology",
               "ca": 36,
               "exam": 52
@@ -110,16 +115,9 @@
               "name": "Intermediate Science",
               "ca": 38,
               "exam": 56
-            },
-            {
-              "name": "Business Studies",
-              "ca": 40,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: National Values Education and History.",
           "principal_remark": "Excellent; keep it up."
         },

@@ -191,6 +191,11 @@
               "exam": 12
             },
             {
+              "name": "Business Studies",
+              "ca": 27,
+              "exam": 19
+            },
+            {
               "name": "Basic Technology",
               "ca": 19,
               "exam": 20
@@ -219,18 +224,11 @@
               "name": "Intermediate Science",
               "ca": 18,
               "exam": 17
-            },
-            {
-              "name": "Business Studies",
-              "ca": 27,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Basic Technology. English Language needs more work.",
-          "principal_remark": "Dropped sharply from 44% to 32%; this shows carelessness and too little study. This is not acceptable; a complete change of attitude is required next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Business Studies and National Values Education. English Language needs more work.",
+          "principal_remark": "Dropped sharply from 44% to 34%; this shows carelessness and too little study. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

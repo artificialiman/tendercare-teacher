@@ -91,6 +91,11 @@
               "exam": 48
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 49
+            },
+            {
               "name": "Livestock",
               "ca": 21,
               "exam": 43
@@ -99,16 +104,9 @@
               "name": "Civic Education",
               "ca": 23,
               "exam": 60
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 49
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and Biology; keep building on them.",
           "principal_remark": "Very good; aim higher."
         },

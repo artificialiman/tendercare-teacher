@@ -71,20 +71,18 @@
           "digitized": true,
           "subjects": [
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 41
+            },
+            {
               "name": "Livestock",
               "ca": 23,
               "exam": 45
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 41
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
-          "teacher_remark": "Above the class average this term. Strong points: Livestock; keep building on them.",
+          "pending_subjects": [],
+          "teacher_remark": "Above the class average this term. Strong points: Livestock and Digital Technology; keep building on them.",
           "principal_remark": "Very good; aim higher."
         },
         {

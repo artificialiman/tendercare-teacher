@@ -100,6 +100,11 @@
               "exam": 22
             },
             {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 21
+            },
+            {
               "name": "Agricultural Science",
               "ca": 15,
               "exam": 37
@@ -113,16 +118,9 @@
               "name": "Civic Education",
               "ca": 24,
               "exam": 29
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 21
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Livestock and Chemistry. Biology needs more work.",
           "principal_remark": "Dropped from 54% to 49%; effort slackened this term. Work harder and win back the lost marks."
         },

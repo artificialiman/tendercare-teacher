@@ -82,6 +82,11 @@
               "exam": 18
             },
             {
+              "name": "Business Studies",
+              "ca": 22,
+              "exam": 18
+            },
+            {
               "name": "Basic Technology",
               "ca": 14,
               "exam": 22
@@ -110,16 +115,9 @@
               "name": "Intermediate Science",
               "ca": 19,
               "exam": 23
-            },
-            {
-              "name": "Business Studies",
-              "ca": 22,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Cultural & Creative Arts and National Values Education. Mathematics needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },

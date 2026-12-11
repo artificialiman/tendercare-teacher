@@ -53,6 +53,11 @@
               "exam": 33
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 28
+            },
+            {
               "name": "Livestock",
               "ca": 18,
               "exam": 42
@@ -61,16 +66,9 @@
               "name": "Civic Education",
               "ca": 21,
               "exam": 44
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 28
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Below the class average this term. Strong points: Civic Education and Livestock. English Language needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

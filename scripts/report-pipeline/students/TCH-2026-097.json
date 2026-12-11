@@ -77,6 +77,11 @@
               "exam": 13
             },
             {
+              "name": "Business Studies",
+              "ca": 20,
+              "exam": 21
+            },
+            {
               "name": "Basic Technology",
               "ca": 20,
               "exam": 26
@@ -110,16 +115,9 @@
               "name": "Intermediate Science",
               "ca": 20,
               "exam": 13
-            },
-            {
-              "name": "Business Studies",
-              "ca": 20,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and Yoruba. Physical & Health Education needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },

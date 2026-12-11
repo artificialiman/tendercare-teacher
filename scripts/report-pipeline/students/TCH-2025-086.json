@@ -191,6 +191,11 @@
               "exam": 45
             },
             {
+              "name": "Business Studies",
+              "ca": 34,
+              "exam": 49
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 57
@@ -224,16 +229,9 @@
               "name": "Intermediate Science",
               "ca": 38,
               "exam": 57
-            },
-            {
-              "name": "Business Studies",
-              "ca": 34,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Basic Technology; keep building on them.",
           "principal_remark": "Dropped from 93% to 87%; effort slackened this term. Get back on track; aim higher."
         },

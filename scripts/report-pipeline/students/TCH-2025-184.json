@@ -95,19 +95,17 @@
               "exam": 37
             },
             {
+              "name": "Digital Technology",
+              "ca": 30,
+              "exam": 35
+            },
+            {
               "name": "Civic Education",
               "ca": 24,
               "exam": 53
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 35
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Civic Education and English Language; more effort will lift the result.",
           "principal_remark": "Dropped sharply from 73% to 65%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },

@@ -82,6 +82,11 @@
               "exam": 42
             },
             {
+              "name": "Business Studies",
+              "ca": 37,
+              "exam": 49
+            },
+            {
               "name": "Basic Technology",
               "ca": 30,
               "exam": 56
@@ -110,16 +115,9 @@
               "name": "Intermediate Science",
               "ca": 26,
               "exam": 52
-            },
-            {
-              "name": "Business Studies",
-              "ca": 37,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Yoruba; keep building on them.",
           "principal_remark": "Excellent; keep it up."
         },

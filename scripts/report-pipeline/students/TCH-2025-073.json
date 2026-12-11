@@ -196,6 +196,11 @@
               "exam": 31
             },
             {
+              "name": "Business Studies",
+              "ca": 29,
+              "exam": 36
+            },
+            {
               "name": "Basic Technology",
               "ca": 40,
               "exam": 37
@@ -229,18 +234,11 @@
               "name": "Intermediate Science",
               "ca": 29,
               "exam": 47
-            },
-            {
-              "name": "Business Studies",
-              "ca": 29,
-              "exam": null
             }
           ],
-          "pending_subjects": [
-            "Business Studies"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Digital Technology and Basic Technology; keep building on them.",
-          "principal_remark": "Fell steeply from 86% to 67%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "principal_remark": "Fell steeply from 86% to 66%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

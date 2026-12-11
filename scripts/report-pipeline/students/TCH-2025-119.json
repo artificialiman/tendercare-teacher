@@ -53,6 +53,11 @@
               "exam": 23
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 26
+            },
+            {
               "name": "Livestock",
               "ca": 17,
               "exam": 38
@@ -61,16 +66,9 @@
               "name": "Civic Education",
               "ca": 21,
               "exam": 44
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 26
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Civic Education and Livestock. Biology needs more work.",
           "principal_remark": "Fair; work harder next term."
         },

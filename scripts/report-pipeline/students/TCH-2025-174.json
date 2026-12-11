@@ -53,6 +53,11 @@
               "exam": 38
             },
             {
+              "name": "Digital Technology",
+              "ca": 25,
+              "exam": 24
+            },
+            {
               "name": "Agricultural Science",
               "ca": 22,
               "exam": 40
@@ -66,16 +71,9 @@
               "name": "Civic Education",
               "ca": 20,
               "exam": 33
-            },
-            {
-              "name": "Digital Technology",
-              "ca": null,
-              "exam": 24
             }
           ],
-          "pending_subjects": [
-            "Digital Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Needs to improve a lot. Strong points: Agricultural Science and Civic Education. English Language needs more work.",
           "principal_remark": "Below average; daily study is needed to lift this result."
         },
