@@ -75,13 +75,12 @@
             {
               "name": "Civic Education",
               "ca": null,
-              "exam": 10
+              "exam": 10,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Civic Education"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. English Language needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Literature in English and Livestock. Civic Education needs more work.",
           "principal_remark": "Poor; this result is not acceptable and must change next term."
         },
         {

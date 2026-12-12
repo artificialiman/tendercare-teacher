@@ -87,56 +87,55 @@
             {
               "name": "English Language",
               "ca": 14,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Livestock",
               "ca": 17,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "History",
               "ca": 15,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 24,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Government",
               "ca": 18,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Yoruba",
               "ca": 17,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "CRS",
               "ca": 21,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Mathematics",
-            "Livestock",
-            "History",
-            "Civic Education",
-            "Government",
-            "Yoruba",
-            "CRS"
-          ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Civic Education and CRS. English Language needs more work.",
+          "principal_remark": "Fell steeply from 59% to 18%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

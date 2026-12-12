@@ -162,20 +162,19 @@
             {
               "name": "Horticulture",
               "ca": 20,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Business Studies",
               "ca": 28,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Horticulture",
-            "Business Studies"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Intermediate Science needs more work.",
-          "principal_remark": "Dropped from 48% to 42%; effort slackened this term. Study daily and win back the lost marks."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. Horticulture needs more work.",
+          "principal_remark": "Dropped sharply from 48% to 39%; this shows carelessness and too little study. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

@@ -87,38 +87,37 @@
             {
               "name": "English Language",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Mathematics",
               "ca": 17,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "History",
               "ca": 30,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 21,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "CRS",
               "ca": 24,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Mathematics",
-            "History",
-            "Civic Education",
-            "CRS"
-          ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: History and CRS. Mathematics needs more work.",
+          "principal_remark": "Fell steeply from 62% to 23%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

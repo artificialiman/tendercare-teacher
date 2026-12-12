@@ -245,14 +245,13 @@
             {
               "name": "Further Mathematics",
               "ca": null,
-              "exam": 30
+              "exam": 30,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Further Mathematics"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Currently an average performer in the class. Strong points: Chemistry and English Language; more effort will lift the result.",
-          "principal_remark": "Improved slightly from 61% to 65%. Good; more effort will bring better grades."
+          "principal_remark": "Steady at 61%. Good; more effort will bring better grades."
         },
         {
           "term_name": "Second",

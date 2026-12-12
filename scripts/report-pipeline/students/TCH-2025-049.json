@@ -167,14 +167,13 @@
             {
               "name": "History",
               "ca": null,
-              "exam": 16
+              "exam": 16,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Yoruba and Basic Technology. Horticulture needs more work.",
-          "principal_remark": "Fell steeply from 68% to 52%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Yoruba and Basic Technology. History needs more work.",
+          "principal_remark": "Fell steeply from 68% to 50%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

@@ -8,9 +8,9 @@ with Class Teacher's and Principal's comments (see comments.py).
 
 What goes on a report sheet:
 - Subjects with both CA and exam: listed, totalled, graded, averaged.
-- Subjects with only a CA or only an exam so far: shown in the table with the
-  missing column as a dash and the grade as "pending", named again in the
-  "Incomplete" note, and not counted in the total or average.
+- Subjects with only a CA or only an exam so far (office, 11 Dec 2026): shown
+  with the missing column as a dash and counted as they stand, the missing
+  part as 0, in the subject total, grade, term total and average.
 - Subjects with no score at all: left off. They are either not taken by the
   student's department or not done yet.
 A student with no score at all keeps the term as "not yet digitized".
@@ -87,7 +87,8 @@ def main():
             if ca is not None and ex is not None:
                 done.append({'name': REPORT_NAME.get(s, s), 'ca': ca, 'exam': ex})
             elif ca is not None or ex is not None:
-                pending.append({'name': REPORT_NAME.get(s, s), 'ca': ca, 'exam': ex})
+                # Office 2026-12-11: counted as it stands, missing part as 0.
+                pending.append({'name': REPORT_NAME.get(s, s), 'ca': ca, 'exam': ex, 'count_partial': True})
         y = next((y for y in d['years'] if y['academic_year'] == year), None)
         if y is None:
             y = {'academic_year': year, 'class_at_time': cls, 'is_current': True,
@@ -95,11 +96,11 @@ def main():
             d['years'].append(y)
         if done or pending:
             t = {'term_name': term_name, 'digitized': True, 'subjects': done + pending,
-                 'pending_subjects': [x['name'] for x in pending],
+                 'pending_subjects': [],
                  'teacher_remark': None, 'principal_remark': None}
             y['terms'][i] = t
-            if done:
-                results[sid] = (d, t, done, sum(x['ca'] + x['exam'] for x in done) / len(done))
+            counted = [dict(x, ca=x['ca'] or 0, exam=x['exam'] or 0) for x in done + pending]
+            results[sid] = (d, t, counted, sum(x['ca'] + x['exam'] for x in counted) / len(counted))
             filled += 1
         else:
             y['terms'][i] = {'term_name': term_name, 'digitized': False}

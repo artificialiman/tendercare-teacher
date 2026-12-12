@@ -82,14 +82,13 @@
             {
               "name": "Basic Technology",
               "ca": 39,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Basic Technology"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: National Values Education and Business Studies; keep building on them.",
-          "principal_remark": "An excellent start at Tendercare. Keep it up."
+          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {
           "term_name": "Second",

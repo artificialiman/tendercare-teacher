@@ -35,56 +35,55 @@
             {
               "name": "English Language",
               "ca": 27,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Mathematics",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Physics",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Chemistry",
               "ca": 20,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Biology",
               "ca": 19,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Agricultural Science",
               "ca": 23,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Livestock",
               "ca": 23,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 24,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Mathematics",
-            "Physics",
-            "Chemistry",
-            "Biology",
-            "Agricultural Science",
-            "Livestock",
-            "Civic Education"
-          ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: English Language and Civic Education. Biology needs more work.",
+          "principal_remark": "Poor; this result is not acceptable and must change next term."
         },
         {
           "term_name": "Second",

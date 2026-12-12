@@ -167,14 +167,13 @@
             {
               "name": "History",
               "ca": null,
-              "exam": 14
+              "exam": 14,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and CRS. Intermediate Science needs more work.",
-          "principal_remark": "Improved slightly from 48% to 50%. Fair; work harder next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Basic Technology and CRS. History needs more work.",
+          "principal_remark": "Steady at 47%. Fair; work harder next term."
         },
         {
           "term_name": "Second",

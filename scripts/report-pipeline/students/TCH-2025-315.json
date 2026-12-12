@@ -102,32 +102,31 @@
             {
               "name": "English Language",
               "ca": 11,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Livestock",
               "ca": 12,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 26,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Accounting",
               "ca": 13,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Livestock",
-            "Civic Education",
-            "Accounting"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Marketing. Commerce needs more work.",
-          "principal_remark": "Fell steeply from 51% to 38%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Mathematics and Marketing. English Language needs more work.",
+          "principal_remark": "Fell steeply from 51% to 27%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

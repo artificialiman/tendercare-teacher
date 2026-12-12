@@ -147,14 +147,13 @@
             {
               "name": "History",
               "ca": 20,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "History"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. CRS needs more work.",
-          "principal_remark": "Fell steeply from 87% to 45%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: French and National Values Education. History needs more work.",
+          "principal_remark": "Fell steeply from 87% to 44%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

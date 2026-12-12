@@ -65,14 +65,13 @@
             {
               "name": "Accounting",
               "ca": 16,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Accounting"
-          ],
-          "teacher_remark": "Currently an average performer in the class. Strong points: Livestock and Marketing; more effort will lift the result.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Livestock and Marketing. Accounting needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",

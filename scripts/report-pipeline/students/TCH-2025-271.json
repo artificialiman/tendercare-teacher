@@ -215,38 +215,37 @@
             {
               "name": "English Language",
               "ca": 25,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Mathematics",
               "ca": 21,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Physics",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Biology",
               "ca": 15,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Mathematics",
-            "Physics",
-            "Biology",
-            "Civic Education"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Livestock and Digital Technology.",
-          "principal_remark": "Improved slightly from 53% to 57%. Good; more effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Livestock and Digital Technology. Biology needs more work.",
+          "principal_remark": "Fell steeply from 53% to 31%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

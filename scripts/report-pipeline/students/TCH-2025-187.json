@@ -82,50 +82,49 @@
             {
               "name": "English Language",
               "ca": 26,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Mathematics",
               "ca": 17,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Physics",
               "ca": 17,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Chemistry",
               "ca": 18,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Biology",
               "ca": 6,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Agricultural Science",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 21,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Mathematics",
-            "Physics",
-            "Chemistry",
-            "Biology",
-            "Agricultural Science",
-            "Civic Education"
-          ],
-          "teacher_remark": "Above the class average this term. Strong points: Livestock; keep building on them.",
-          "principal_remark": "Improved slightly from 66% to 69%. Very good; aim higher."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Livestock and English Language. Biology needs more work.",
+          "principal_remark": "Fell steeply from 66% to 24%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

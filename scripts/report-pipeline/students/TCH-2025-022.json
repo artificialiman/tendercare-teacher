@@ -162,14 +162,13 @@
             {
               "name": "English Language",
               "ca": null,
-              "exam": 24
+              "exam": 24,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and French. Cultural & Creative Arts needs more work.",
-          "principal_remark": "Fair; work harder next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Digital Technology and French. English Language needs more work.",
+          "principal_remark": "Below average; daily study is needed to lift this result."
         },
         {
           "term_name": "Second",

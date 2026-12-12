@@ -59,68 +59,67 @@
             {
               "name": "English Language",
               "ca": 26,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Mathematics",
               "ca": 20,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Cultural & Creative Arts",
               "ca": 23,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Horticulture",
               "ca": 20,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Business Studies",
               "ca": 18,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Basic Technology",
               "ca": 23,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "National Values Education",
               "ca": 31,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Physical & Health Education",
               "ca": 18,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Yoruba",
               "ca": 21,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Digital Technology",
               "ca": 25,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language",
-            "Mathematics",
-            "Cultural & Creative Arts",
-            "Horticulture",
-            "Business Studies",
-            "Basic Technology",
-            "National Values Education",
-            "Physical & Health Education",
-            "Yoruba",
-            "Digital Technology"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: IRS.",
-          "principal_remark": "Fair; work harder next term."
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: IRS and National Values Education. Physical & Health Education needs more work.",
+          "principal_remark": "Poor; this result is not acceptable and must change next term."
         },
         {
           "term_name": "Second",

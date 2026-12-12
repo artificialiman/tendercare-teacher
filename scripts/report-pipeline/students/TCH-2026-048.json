@@ -17,38 +17,37 @@
             {
               "name": "Cultural & Creative Arts",
               "ca": 31,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Digital Technology",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Yoruba",
               "ca": 16,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "French",
               "ca": 25,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "National Values Education",
               "ca": 37,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Cultural & Creative Arts",
-            "Digital Technology",
-            "Yoruba",
-            "French",
-            "National Values Education"
-          ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: National Values Education and Cultural & Creative Arts. Yoruba needs more work.",
+          "principal_remark": "Welcome to Tendercare. A difficult start; serious, regular study will make next term much better."
         },
         {
           "term_name": "Second",

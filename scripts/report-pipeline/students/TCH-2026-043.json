@@ -82,13 +82,12 @@
             {
               "name": "English Language",
               "ca": 39,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "English Language"
-          ],
-          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Business Studies. Horticulture needs more work.",
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: CRS and Business Studies. English Language needs more work.",
           "principal_remark": "A good start at Tendercare. More effort will bring better grades."
         },
         {

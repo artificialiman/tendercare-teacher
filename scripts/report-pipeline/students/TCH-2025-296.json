@@ -205,38 +205,37 @@
             {
               "name": "Mathematics",
               "ca": 16,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Biology",
               "ca": 15,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Agricultural Science",
               "ca": 19,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Livestock",
               "ca": 14,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             },
             {
               "name": "Civic Education",
               "ca": 25,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Mathematics",
-            "Biology",
-            "Agricultural Science",
-            "Livestock",
-            "Civic Education"
-          ],
-          "teacher_remark": null,
-          "principal_remark": null
+          "pending_subjects": [],
+          "teacher_remark": "Needs to improve a lot. Strong points: Civic Education and Agricultural Science. Livestock needs more work.",
+          "principal_remark": "Fell steeply from 58% to 18%; this lack of seriousness is unacceptable. This is not acceptable; a complete change of attitude is required next term."
         },
         {
           "term_name": "Second",

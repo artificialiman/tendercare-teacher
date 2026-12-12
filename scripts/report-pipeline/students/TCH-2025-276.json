@@ -245,14 +245,13 @@
             {
               "name": "Further Mathematics",
               "ca": null,
-              "exam": 27
+              "exam": 27,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Further Mathematics"
-          ],
-          "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Mathematics.",
-          "principal_remark": "Improved from 65% to 77%: a determined, hard-working term. Excellent; keep it up."
+          "pending_subjects": [],
+          "teacher_remark": "Above the class average this term. Strong points: Civic Education and Mathematics; keep building on them.",
+          "principal_remark": "Improved from 65% to 71%: commendable effort. Very good; aim higher."
         },
         {
           "term_name": "Second",

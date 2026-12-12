@@ -151,12 +151,11 @@
             {
               "name": "Livestock",
               "ca": 22,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Livestock"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Mathematics and Chemistry.",
           "principal_remark": "Excellent; keep it up."
         },

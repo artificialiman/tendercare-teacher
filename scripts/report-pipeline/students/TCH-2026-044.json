@@ -82,14 +82,13 @@
             {
               "name": "Mathematics",
               "ca": 40,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Mathematics"
-          ],
+          "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Basic Technology and CRS; keep building on them.",
-          "principal_remark": "An excellent start at Tendercare. Keep it up."
+          "principal_remark": "A very good start at Tendercare. Keep pushing for the top."
         },
         {
           "term_name": "Second",

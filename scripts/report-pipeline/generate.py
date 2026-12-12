@@ -192,8 +192,11 @@ def compute_term(term, gate_key, class_stats, warnings):
     total_score = 0
     graded_count = 0
     for s in term.get("subjects", []):
-        if s.get("ca") is not None and s.get("exam") is not None:
-            s["total"] = s["ca"] + s["exam"]
+        partial = s.get("count_partial") and (s.get("ca") is not None or s.get("exam") is not None)
+        if (s.get("ca") is not None and s.get("exam") is not None) or partial:
+            # Office 2026-12-11: a subject with only a CA or only an exam is
+            # counted as it stands (the missing part as 0), not left pending.
+            s["total"] = (s.get("ca") or 0) + (s.get("exam") or 0)
             s["grade"], s["grade_class"] = grade_for(s["total"])
             total_score += s["total"]
             graded_count += 1

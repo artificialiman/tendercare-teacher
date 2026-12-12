@@ -122,14 +122,13 @@
             {
               "name": "Livestock",
               "ca": 19,
-              "exam": null
+              "exam": null,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Livestock"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Economics. English Language needs more work.",
-          "principal_remark": "Dropped from 56% to 49%; effort slackened this term. Work harder and win back the lost marks."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Economics. Livestock needs more work.",
+          "principal_remark": "Dropped sharply from 56% to 46%; this shows carelessness and too little study. Settle down to serious study; this must be reversed next term."
         },
         {
           "term_name": "Second",

@@ -146,20 +146,19 @@
             {
               "name": "Chemistry",
               "ca": null,
-              "exam": 48
+              "exam": 48,
+              "count_partial": true
             },
             {
               "name": "Further Mathematics",
               "ca": null,
-              "exam": 28
+              "exam": 28,
+              "count_partial": true
             }
           ],
-          "pending_subjects": [
-            "Chemistry",
-            "Further Mathematics"
-          ],
-          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Livestock. Digital Technology needs more work.",
-          "principal_remark": "Good; more effort will bring better grades."
+          "pending_subjects": [],
+          "teacher_remark": "Below the class average this term. Strong points: Civic Education and Livestock. Further Mathematics needs more work.",
+          "principal_remark": "Fair; work harder next term."
         },
         {
           "term_name": "Second",
