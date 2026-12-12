@@ -1,6 +1,6 @@
 {
  "_about": "CANONICAL roster. Edit only via scripts/roster/apply_changes.py; regenerate every hardcoded copy with scripts/roster/publish.py. status: active | graduated | left. Legacy students (before the 2026/27 session) have null admission fields on purpose -- never inferred.",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-12",
  "session": "2026/2027",
  "students": [
   {
@@ -2811,11 +2811,17 @@
   },
   {
    "id": "TCH-2025-331",
-   "full_name": "Shobowale Isaac",
+   "full_name": "Sobowale Isaac",
    "class_id": "SS3 Actuarial",
    "status": "active",
    "admitted_academic_year": null,
-   "admission_type": null
+   "admission_type": null,
+   "former_names": [
+    {
+     "name": "Shobowale Isaac",
+     "until": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "TCH-2025-332",
@@ -3687,11 +3693,17 @@
   },
   {
    "id": "TCH-2026-056",
-   "full_name": "Shobowalw Faith",
+   "full_name": "Sobowale Faith",
    "class_id": "JSS1B",
    "status": "active",
    "admitted_academic_year": "2026/2027",
-   "admission_type": "intake"
+   "admission_type": "intake",
+   "former_names": [
+    {
+     "name": "Shobowalw Faith",
+     "until": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "TCH-2026-057",
