@@ -1,0 +1,95 @@
+name: Release approved scores
+
+# Runs when the office approves a hand-in (the admin app moves the file from
+# inbox/pending/ to inbox/approved/). Replaces the manual "office release":
+#   1. ingest.py checks each approved file against the roster and merges it
+#      into scripts/scores/term_scores/<term>.json (a refused file goes to
+#      inbox/refused/ with its report; the others still release)
+#   2. generate_teacher_data.py bundles the merged scores into the app and
+#      static/office/scores.json (devices pick it up within 3 minutes)
+#   3. fill_term.py + generate.py rewrite every report page into the portal
+#      repo's static/reports/, so results stay hardcoded in a repo
+#
+# Secrets (Settings > Secrets and variables > Actions):
+#   PORTAL_PUSH_TOKEN  fine-grained token, Contents: read and write on
+#                      artificialiman/tendercare-portal only
+
+on:
+  push:
+    branches: [main]
+    paths: ['inbox/approved/**']
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-scores
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: artificialiman/tendercare-portal
+          token: ${{ secrets.PORTAL_PUSH_TOKEN }}
+          path: portal
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python packages
+        run: pip install jinja2 matplotlib openpyxl
+
+      - name: Ingest approved files
+        id: ingest
+        run: |
+          shopt -s nullglob
+          files=(inbox/approved/*.json)
+          if [ ${#files[@]} -eq 0 ]; then echo "Nothing approved."; echo "count=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          mkdir -p inbox/done inbox/refused
+          released=0
+          for f in "${files[@]}"; do
+            name=$(basename "$f")
+            if python3 scripts/scores/ingest.py "$f" > "/tmp/$name.txt"; then
+              git mv "$f" "inbox/done/$name"; released=$((released+1))
+            else
+              git mv "$f" "inbox/refused/$name"
+              cp "/tmp/$name.txt" "inbox/refused/$name.report.txt"
+            fi
+            cat "/tmp/$name.txt"
+          done
+          echo "count=$released" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild app data and report pages
+        if: steps.ingest.outputs.count != '0'
+        run: |
+          term=$(python3 -c "import json;print(json.load(open('scripts/current_term.json'))['term_id'])")
+          python3 scripts/generate_teacher_data.py
+          cd scripts/report-pipeline
+          python3 fill_term.py --term "$term"
+          python3 generate.py --all --no-gate --portal ../../portal
+
+      - name: Commit teacher repo
+        if: steps.ingest.outputs.count != '0' || hashFiles('inbox/refused/*') != ''
+        run: |
+          git config user.name "Tendercare release"
+          git config user.email "release@tendercare.local"
+          git add -A inbox scripts/scores src/lib/teacherData.ts static/office
+          git diff --staged --quiet || git commit -m "Office release: ${{ steps.ingest.outputs.count }} approved hand-in(s)"
+          git push
+
+      - name: Commit portal repo
+        if: steps.ingest.outputs.count != '0'
+        working-directory: portal
+        run: |
+          git config user.name "Tendercare release"
+          git config user.email "release@tendercare.local"
+          git add -A static/reports
+          git diff --staged --quiet || git commit -m "Report pages from office release"
+          git push
