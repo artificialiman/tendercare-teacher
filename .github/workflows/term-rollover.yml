@@ -59,6 +59,11 @@ jobs:
         working-directory: scripts/roster
         run: python3 publish.py --portal ../../portal --web ../../web --admin ../../admin
 
+      - name: Start the new term's comments file
+        if: steps.roll.outputs.due == 'yes'
+        working-directory: scripts/report-pipeline
+        run: python3 export_remarks.py
+
       - name: Commit every repo
         if: steps.roll.outputs.due == 'yes'
         run: |

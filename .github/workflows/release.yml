@@ -9,6 +9,12 @@ name: Release approved scores
 #      static/office/scores.json (devices pick it up within 3 minutes)
 #   3. fill_term.py + generate.py rewrite every report page into the portal
 #      repo's static/reports/, so results stay hardcoded in a repo
+#   4. export_remarks.py writes this term's report comments to
+#      static/office/remarks.json for the teacher app's Comments page
+#
+# A hand-in can also carry class teacher's comments and student bios; ingest.py
+# writes them to scripts/report-pipeline/remark_overrides.json and
+# scripts/roster/students.json, and both are committed here.
 #
 # Secrets (Settings > Secrets and variables > Actions):
 #   SCHOOL_REPOS_TOKEN  fine-grained token, Contents: read and write on
@@ -59,7 +65,7 @@ jobs:
             name=$(basename "$f")
             if python3 scripts/scores/ingest.py "$f" > "/tmp/$name.txt"; then
               git mv "$f" "inbox/done/$name"; released=$((released+1))
-              python3 -c "import json,sys;print('\n'.join({e['term_id'] for e in json.load(open(sys.argv[1]))['edits']}))" "inbox/done/$name" >> /tmp/terms.txt
+              python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('\n'.join({e['term_id'] for e in d['edits'] + d.get('remarks', [])}))" "inbox/done/$name" >> /tmp/terms.txt
             else
               git mv "$f" "inbox/refused/$name"
               cp "/tmp/$name.txt" "inbox/refused/$name.report.txt"
@@ -79,13 +85,14 @@ jobs:
             python3 fill_term.py --term "$term"
           done
           python3 generate.py --all --no-gate --portal ../../portal
+          python3 export_remarks.py
 
       - name: Commit teacher repo
         if: steps.ingest.outputs.count != '0' || hashFiles('inbox/refused/*') != ''
         run: |
           git config user.name "Tendercare release"
           git config user.email "release@tendercare.local"
-          git add -A inbox scripts/scores src/lib/teacherData.ts static/office
+          git add -A inbox scripts/scores src/lib/teacherData.ts static/office scripts/report-pipeline/remark_overrides.json scripts/roster/students.json
           git diff --staged --quiet || git commit -m "Office release: ${{ steps.ingest.outputs.count }} approved hand-in(s)"
           git push
 

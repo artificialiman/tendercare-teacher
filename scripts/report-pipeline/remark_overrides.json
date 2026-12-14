@@ -1,0 +1,4 @@
+{
+ "_about": "Class teacher comments that replace the automatic one on a report sheet, by term then student id. Written by scripts/scores/ingest.py from approved hand-ins; read by report-pipeline/fill_term.py. An entry whose teacher_remark is empty means the automatic comment is used.",
+ "terms": {}
+}

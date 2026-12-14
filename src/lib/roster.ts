@@ -1,5 +1,6 @@
 import { students, classes, classSubjects, remarks, scores, currentTerm, type ClassRecord, type RemarkRecord } from './teacherData';
 import { persist, forgetScoreEditsFor } from './localState';
+import { setBioText, forgetTextEditsFor } from './textEdits';
 
 // ============================================================================
 // Plain operations on the hardcoded arrays in teacherData.ts. Same function
@@ -87,6 +88,7 @@ export async function permanentlyEraseStudent(id: string): Promise<void> {
 	// Same cascade the database had: a student's scores and remarks go with them.
 	for (let i = scores.length - 1; i >= 0; i--) if (scores[i].student_id === id_) scores.splice(i, 1);
 	forgetScoreEditsFor(id_);
+	forgetTextEditsFor(id_);
 	for (let i = remarks.length - 1; i >= 0; i--) if (remarks[i].student_id === id_) remarks.splice(i, 1);
 	persist();
 }
@@ -121,9 +123,11 @@ export async function setPortraitUrl(id: string, url: string | null): Promise<vo
 
 /** Set or clear a student's bio. */
 export async function setBio(id: string, bio: string | null): Promise<void> {
-	const s = findStudent(id);
-	s.bio = bio?.trim() || null;
-	persist();
+	findStudent(id); // throws for an unknown id
+	// Kept apart from the roster record so a new app build does not drop it;
+	// it goes to the office with the next hand-in (textEdits.ts).
+	const problem = setBioText(id, bio ?? '');
+	if (problem) throw new Error(problem);
 }
 
 export type ClassInfo = ClassRecord;

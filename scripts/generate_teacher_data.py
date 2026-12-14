@@ -108,11 +108,14 @@ students.sort(key=lambda x: x[0])
 # Classes any of its students sit in but the 001 seed lacks (the promotion's
 # 'SS1 Unassigned' holding class) are added with the same rule as add_class().
 canon = root / 'scripts/roster/students.json'
+bios = {}
 if canon.exists():
     sys.path.insert(0, str(root / 'scripts/roster'))
     from common import load_roster, seed_classes
     students = sorted(([s['id'], s['full_name'], s['class_id']]
                        for s in load_roster()['students'] if s['status'] == 'active'), key=lambda x: x[0])
+    # Bios approved by the office (written by scripts/scores/ingest.py).
+    bios = {s['id']: s['bio'] for s in load_roster()['students'] if s['status'] == 'active' and s.get('bio')}
     known = {c['id'] for c in classes}
     for c in seed_classes():
         if c['id'] not in known and any(x[2] == c['id'] for x in students):
@@ -258,6 +261,9 @@ export const notTaught: [string, string][] = {j(NOT_TAUGHT)} as [string, string]
 export const isTaught = (classId: string, subjectId: string): boolean =>
 	!notTaught.some(([stage, sid]) => classId.startsWith(stage) && sid === subjectId);
 
+/** Student bios approved by the office, by student id. */
+const studentBios: Record<string, string> = {j(bios)};
+
 export const students: Student[] = ({j(students)} as [string, string, string][]).map(
 	([id, full_name, class_id]) => ({{
 		id,
@@ -269,7 +275,7 @@ export const students: Student[] = ({j(students)} as [string, string, string][])
 		repeat_assigned_at: null,
 		repeat_pardoned_at: null,
 		portrait_url: null,
-		bio: null
+		bio: studentBios[id] ?? null
 	}})
 );
 

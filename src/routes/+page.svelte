@@ -191,7 +191,14 @@
 				<span class="mode-card-icon">👥</span>
 				<span class="mode-card-title">Attendance &amp; Bio Edit</span>
 				<span class="mode-card-desc"
-					>Add or remove students in your own classes, attach a portrait, and edit per-term remarks.</span
+					>Add or remove students in your own classes, attach a portrait, and write a student's bio.</span
+				>
+			</a>
+			<a class="mode-card" href="/comments">
+				<span class="mode-card-icon">💬</span>
+				<span class="mode-card-title">Report Comments</span>
+				<span class="mode-card-desc"
+					>Read each student's report comment and write your own in its place. Goes to the office with your hand-in.</span
 				>
 			</a>
 			<a class="mode-card" href="/score">

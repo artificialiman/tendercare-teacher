@@ -51,10 +51,8 @@
 	let showInactive = $state(false);
 	let confirmingEraseId = $state<string | null>(null);
 
-	// Remarks -- read-only here. Auto-assigned by a DB trigger from each
-	// student's average once CA/Exam/Total are complete for the term
-	// (see 0006_auto_remarks.sql) -- there's no write path for staff to
-	// type one, on purpose.
+	// Remarks -- read-only here. Report comments are read and rewritten on
+	// the Report Comments page (/comments), which carries them to the office.
 	let currentTermId = $state<string | null>(null);
 	let remarksByStudent = $state<Map<string, Remark>>(new Map());
 
@@ -556,9 +554,9 @@
 			<div class="portrait-modal bio-modal" role="dialog" aria-modal="true" tabindex="-1" onclick={(e) => e.stopPropagation()}>
 				<h2>Bio</h2>
 				<p class="portrait-modal-note">
-					Teacher-editable, free text — unlike remarks, this is never auto-generated.
+					Free text, up to 600 characters. Saved on this phone; goes to the office with your next hand-in.
 				</p>
-				<textarea rows="5" placeholder="Add a short bio…" bind:value={editBioText}></textarea>
+				<textarea rows="5" maxlength="600" placeholder="Add a short bio…" bind:value={editBioText}></textarea>
 				<div class="portrait-modal-actions">
 					<button class="btn-secondary" onclick={closeBioEditor}>Cancel</button>
 					<button class="btn-primary" onclick={handleSaveBio} disabled={savingBio}>

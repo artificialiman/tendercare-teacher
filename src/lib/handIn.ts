@@ -17,6 +17,7 @@
 import { students, subjects, currentTerm, DATA_VERSION } from './teacherData';
 import { getScoreEdits, mergeScoreEdits, type MergeResult, type ScoreEdit } from './localState';
 import { getProfile } from './teacherIdentity';
+import { getRemarkEdits, getBioEdits, mergeTextEdits, textChangesSince, type RemarkEdit, type BioEdit } from './textEdits';
 
 export const FORMAT = 'tendercare-scores';
 const FORMAT_VERSION = 1;
@@ -41,7 +42,20 @@ export interface HandIn {
 	edits: HandInEdit[];
 	/** SHA-256 (hex) of the edits list exactly as written. */
 	checksum: string;
+	/** Class teacher's comments written on this phone (absent when none). */
+	remarks?: (RemarkEdit & { student_name?: string; class_id?: string })[];
+	/** Student bios written on this phone (absent when none). */
+	bios?: (BioEdit & { student_name?: string; class_id?: string })[];
+	/** SHA-256 (hex) of JSON.stringify({ remarks, bios }); present whenever either is. */
+	text_checksum?: string;
 }
+
+/** The string the phone hashes for text_checksum; scripts/scores/ingest.py and the inbox check build the same one. */
+export const textChecksumInput = (remarks: unknown[], bios: unknown[]): string => JSON.stringify({ remarks, bios });
+
+/** Scores, comments and bios in a file, for counting what was handed in. */
+export const handInEntries = (h: Pick<HandIn, 'edits' | 'remarks' | 'bios'>): number =>
+	h.edits.length + (h.remarks?.length ?? 0) + (h.bios?.length ?? 0);
 
 function deviceId(): string {
 	try {
@@ -74,6 +88,16 @@ export async function buildHandIn(now: Date = new Date()): Promise<HandIn> {
 			class_id: byId.get(e.student_id)!.class_id,
 			subject_name: subjectName.get(e.subject_id)
 		}));
+	const who = (id: string) => ({ student_name: byId.get(id)!.full_name, class_id: byId.get(id)!.class_id });
+	const remarks = getRemarkEdits()
+		.filter((e) => byId.has(e.student_id))
+		.sort((a, b) => (a.term_id + a.student_id).localeCompare(b.term_id + b.student_id))
+		.map((e) => ({ ...e, ...who(e.student_id) }));
+	const bios = getBioEdits()
+		.filter((e) => byId.has(e.student_id))
+		.sort((a, b) => a.student_id.localeCompare(b.student_id))
+		.map((e) => ({ ...e, ...who(e.student_id) }));
+	const text = remarks.length || bios.length ? { remarks, bios, text_checksum: await sha256Hex(textChecksumInput(remarks, bios)) } : {};
 	const profile = getProfile();
 	return {
 		format: FORMAT,
@@ -84,7 +108,8 @@ export async function buildHandIn(now: Date = new Date()): Promise<HandIn> {
 		device: deviceId(),
 		teacher: { name: profile?.name ?? '', subjectIds: profile?.subjectIds ?? [], classIds: profile?.classIds ?? [] },
 		edits,
-		checksum: await sha256Hex(JSON.stringify(edits))
+		checksum: await sha256Hex(JSON.stringify(edits)),
+		...text
 	};
 }
 
@@ -123,7 +148,7 @@ export function changesSinceBackup(): number {
 		if (e.ca !== undefined && (e.ca_at ?? '') > since) n++;
 		if (e.exam !== undefined && (e.exam_at ?? '') > since) n++;
 	}
-	return n;
+	return n + textChangesSince(since);
 }
 
 // ---------------------------------------------------------------------------
@@ -159,7 +184,7 @@ export async function sendScoresFile(): Promise<SendOutcome> {
 			await nav.share({
 				files: [file],
 				title: 'Tendercare scores',
-				text: `Scores from ${hand.teacher.name || 'a teacher'} (${hand.edits.length} entries)`
+				text: `Scores from ${hand.teacher.name || 'a teacher'} (${handInEntries(hand)} entries)`
 			});
 			markBackedUp(hand.exportedAt);
 			return 'shared';
@@ -272,6 +297,13 @@ export async function readScoresFile(text: string): Promise<ReadResult> {
 	if ((await sha256Hex(JSON.stringify(h.edits))) !== h.checksum) {
 		return { ok: false, problem: 'The scores file is damaged or incomplete (it changed after it was made). Ask for it to be sent again.' };
 	}
+	if (h.remarks !== undefined || h.bios !== undefined || h.text_checksum !== undefined) {
+		const remarks = Array.isArray(h.remarks) ? h.remarks : [];
+		const bios = Array.isArray(h.bios) ? h.bios : [];
+		if ((await sha256Hex(textChecksumInput(remarks, bios))) !== h.text_checksum) {
+			return { ok: false, problem: 'The comments in this file are damaged (they changed after the file was made). Ask for it to be sent again.' };
+		}
+	}
 	return { ok: true, hand: h as HandIn };
 }
 
@@ -285,7 +317,9 @@ export async function restoreScoresFile(file: File): Promise<RestoreOutcome> {
 	const r = await readScoresFile(await file.text());
 	if (!r.ok || !r.hand) return { ok: false, problem: r.problem };
 	const m = mergeScoreEdits(r.hand.edits);
-	return { ok: m.status.ok, problem: m.status.ok ? undefined : (m.status.error ?? undefined), ...m };
+	const t = mergeTextEdits(r.hand.remarks, r.hand.bios);
+	const problem = !m.status.ok ? (m.status.error ?? 'Saving on this phone failed') : (t.error ?? undefined);
+	return { ok: !problem, problem, ...m, applied: m.applied + t.applied };
 }
 
 // ---------------------------------------------------------------------------
@@ -345,7 +379,7 @@ export function setStaffCode(code: string): void {
 
 export async function handInToOffice(): Promise<OfficeOutcome> {
 	const hand = await buildHandIn();
-	if (hand.edits.length === 0) return { state: 'refused', problem: 'There are no scores on this phone to hand in.' };
+	if (handInEntries(hand) === 0) return { state: 'refused', problem: 'There are no scores or comments on this phone to hand in.' };
 	let res: Response;
 	try {
 		res = await fetch('/api/inbox', {
@@ -365,9 +399,9 @@ export async function handInToOffice(): Promise<OfficeOutcome> {
 	}
 	if (res.ok && body.ok) {
 		writeKey(OFFICE_PENDING_KEY, null);
-		writeKey(OFFICE_LAST_KEY, JSON.stringify({ at: hand.exportedAt, entries: hand.edits.length }));
+		writeKey(OFFICE_LAST_KEY, JSON.stringify({ at: hand.exportedAt, entries: handInEntries(hand) }));
 		markBackedUp(hand.exportedAt);
-		return { state: 'sent', at: hand.exportedAt, entries: hand.edits.length };
+		return { state: 'sent', at: hand.exportedAt, entries: handInEntries(hand) };
 	}
 	if (res.status >= 500 && res.status !== 503) {
 		writeKey(OFFICE_PENDING_KEY, readKey(OFFICE_PENDING_KEY) ?? new Date().toISOString());

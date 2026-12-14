@@ -17,6 +17,11 @@ A student with no score at all keeps the term as "not yet digitized".
 
 Scores come from scripts/scores/term_scores/<term>.json, which holds the
 office's record-sheet scores (the same data every teacher's device shows).
+
+A class teacher's own comment, written in the teacher app and approved by the
+office, replaces the automatic one: remark_overrides.json (written by
+scripts/scores/ingest.py). The automatic comment is kept beside it as
+teacher_remark_auto so the app can show both.
 """
 import argparse
 import json
@@ -28,6 +33,7 @@ from generate import compute_class_term_stats, CLASS_PUBLISH_THRESHOLD
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
+OVERRIDES = ROOT / 'remark_overrides.json'
 
 REPORT_NAME = {
     'english': 'English Language', 'mathematics': 'Mathematics', 'cca': 'Cultural & Creative Arts',
@@ -59,6 +65,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--term', default=json.loads((REPO / 'scripts/current_term.json').read_text())['term_id'])
     a = ap.parse_args()
+    overrides = json.loads(OVERRIDES.read_text())["terms"].get(a.term, {}) if OVERRIDES.exists() else {}
     m = re.fullmatch(r'(\d{4})-(\d{4})-T([123])', a.term)
     year, term_name = f'{m[1]}/{m[2]}', TERM_NAMES[int(m[3])]
 
@@ -116,6 +123,10 @@ def main():
             d, t, done, _ = results[sid]
             pos = 1 + sum(1 for a2, _ in lst if a2 > avg)
             t['teacher_remark'] = teacher_comment(sid, done, pos, len(lst), cavg)
+            own = overrides.get(sid, {}).get('teacher_remark')
+            if own:
+                t['teacher_remark_auto'] = t['teacher_remark']
+                t['teacher_remark'] = own
             # Earlier published terms on this student's record (same gate the report pages use).
             earlier = []
             for yy in d['years']:
