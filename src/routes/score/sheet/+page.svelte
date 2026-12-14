@@ -8,6 +8,7 @@
 	import { saveStatus, requestPersistentStorage, isOfficeLocked, officeRev } from '$lib/localState';
 	import { getActiveStaffId, listMyAssignments, type Assignment } from '$lib/teacherIdentity';
 	import Crest from '$lib/components/Crest.svelte';
+	import PasteFromClaude from '$lib/components/PasteFromClaude.svelte';
 
 	const subjectId = page.url.searchParams.get('subject') ?? '';
 	const classId = page.url.searchParams.get('class') ?? '';
@@ -253,6 +254,18 @@
 		}
 	}
 
+	// Lines read from a sheet photo with Claude and checked by the teacher.
+	// Office-locked fields are skipped by recordScoreChanges, as for typing.
+	async function applyPasted(rows: { studentId: string; ca: number | null; exam: number | null }[]) {
+		if (!termId) return;
+		const changes = rows.flatMap((r) => [
+			...(r.ca !== null ? [{ student_id: r.studentId, subject_id: subjectId, term_id: termId!, field: 'ca' as const, value: r.ca }] : []),
+			...(r.exam !== null ? [{ student_id: r.studentId, subject_id: subjectId, term_id: termId!, field: 'exam' as const, value: r.exam }] : [])
+		]);
+		if (changes.length > 0) await saveScores(changes);
+		await load();
+	}
+
 	const totals = $derived(students.map((s) => totalFor(s.id)).filter((t): t is number => t !== null));
 	const average = $derived(totals.length ? totals.reduce((a, b) => a + b, 0) / totals.length : 0);
 	const highest = $derived(totals.length ? Math.max(...totals) : 0);
@@ -322,6 +335,15 @@
 			<div class="sheet-stat"><span class="stat-label">Highest</span><span class="stat-value">{highest}</span></div>
 			<div class="sheet-stat"><span class="stat-label">Lowest</span><span class="stat-value">{lowest}</span></div>
 		</div>
+
+		<PasteFromClaude
+			roster={students.map((s) => ({ id: s.id, full_name: s.full_name }))}
+			{classLabel}
+			{subjectName}
+			{maxCA}
+			{maxExam}
+			onApply={applyPasted}
+		/>
 
 		<div class="sheet-table-wrap">
 		<table class="score-sheet">
