@@ -11,15 +11,19 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+import json as _tj, pathlib as _tp
+TERM_ID = _tj.loads((_tp.Path(__file__).resolve().parents[1] / 'current_term.json').read_text())['term_id']  # scripts/current_term.json
+TERM_TAG = TERM_ID[:9] + '_' + TERM_ID[10:]  # e.g. 2026-2027_T1
+
 
 T = Path(__file__).resolve().parents[2]
-F = T / 'scripts/scores/sources/ca_2026-2027_T1/ca_discrepancies_2026-2027_T1.html'
+F = T / f'scripts/scores/sources/ca_{TERM_TAG}/ca_discrepancies_{TERM_TAG}.html'
 SUBJ = 'data-processing'
 CLASSES = ['SS1 Science', 'SS1 Actuarial', 'SS2 Science', 'SS2 Actuarial', 'SS3 Science', 'SS3 Actuarial']
 UNREAD = {'TCH-2026-116': 'exam written over a crossed-out 36; reads 21 or 28'}
 
 ro = [s for s in json.loads((T / 'scripts/roster/students.json').read_text())['students'] if s['status'] == 'active']
-rows = {r['student_id']: r for r in json.loads((T / 'scripts/scores/term_scores/2026-2027-T1.json').read_text())['rows']
+rows = {r['student_id']: r for r in json.loads((T / f'scripts/scores/term_scores/{TERM_ID}.json').read_text())['rows']
         if r['subject_id'] == SUBJ}
 flat = {e['student_id'] for e in json.loads((T / 'scripts/scores/applied/tendercare-scores-recordsheets-20261211e.json').read_text())['edits']}
 flat |= {'TCH-2025-220'}  # release 50: exam from the office, CA by the same rule

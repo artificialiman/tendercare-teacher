@@ -2,11 +2,15 @@
 JSS3A Business Studies and History exams are a class-wide gap (sheets still to come) and do not hold anyone back."""
 import json,collections,re,html
 import pathlib
+import json as _tj, pathlib as _tp
+TERM_ID = _tj.loads((_tp.Path(__file__).resolve().parents[1] / 'current_term.json').read_text())['term_id']  # scripts/current_term.json
+TERM_TAG = TERM_ID[:9] + '_' + TERM_ID[10:]  # e.g. 2026-2027_T1
+
 T=str(pathlib.Path(__file__).resolve().parents[2])+'/'
-F=T+'scripts/scores/sources/ca_2026-2027_T1/ca_discrepancies_2026-2027_T1.html'
+F=T+f'scripts/scores/sources/ca_{TERM_TAG}/ca_discrepancies_{TERM_TAG}.html'
 CLASS_PENDING=set()
 ro={s['id']:s for s in json.load(open(T+'scripts/roster/students.json'))['students'] if s.get('status','active')=='active' and s['class_id'].startswith('JSS')}
-R=json.load(open(T+'scripts/scores/term_scores/2026-2027-T1.json'))['rows']
+R=json.load(open(T+f'scripts/scores/term_scores/{TERM_ID}.json'))['rows']
 NT={'agriculture','basic-science','social-cit-ed'}
 N={'english':'English','mathematics':'Mathematics','cca':'CCA','crs':'CRS','irs':'IRS','bt':'Basic Tech','dt':'DT','nve':'NVE','phe':'PHE','business-studies':'Business Studies','history':'History','horticulture':'Horticulture','yoruba':'Yoruba','french':'French','intermediate-science':'Intermediate Science','computer':'Computer'}
 sc={(r['student_id'],r['subject_id']):(r.get('ca'),r.get('exam')) for r in R if r['student_id'] in ro}

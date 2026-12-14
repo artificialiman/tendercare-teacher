@@ -15,9 +15,15 @@ import os
 import sys
 from collections import Counter
 from playwright.sync_api import sync_playwright
+import json as _tj, pathlib as _tp
+TERM_ID = _tj.loads((_tp.Path(__file__).resolve().parents[1] / 'current_term.json').read_text())['term_id']  # scripts/current_term.json
+TERM_TAG = TERM_ID[:9] + '_' + TERM_ID[10:]  # e.g. 2026-2027_T1
+TERM_WORD = {'1': 'First', '2': 'Second', '3': 'Third'}[TERM_ID[-1]] + ' Term'  # e.g. First Term
+TERM_YEARS = TERM_ID[:9]  # e.g. 2026-2027
+
 
 T = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../')
-TERM = '2026-2027-T1'
+TERM = f'{TERM_ID}'
 ro = {s['id']: s for s in json.load(open(T + 'scripts/roster/students.json'))['students'] if s.get('status', 'active') == 'active'}
 R = json.load(open(T + f'scripts/scores/term_scores/{TERM}.json'))['rows']
 sc = {(r['student_id'], r['subject_id']): (r.get('ca'), r.get('exam')) for r in R if r['student_id'] in ro}
@@ -86,7 +92,7 @@ def sheet(c, subj, st, note=''):
                if tots else ''))
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div id="s">
 <div class="top"><h1>TENDER CARE COMPREHENSIVE COLLEGE · SUBJECT BROADSHEET</h1><h2>{html.escape(NAME[subj])}</h2>
-<div class="sub"><span><b>{html.escape(c)}</b> · First Term 2026/2027</span><span>CA {cmax} + Exam {emax} = 100</span></div></div>
+<div class="sub"><span><b>{html.escape(c)}</b> · {TERM_WORD} {TERM_YEARS.replace('-', '/')}</span><span>CA {cmax} + Exam {emax} = 100</span></div></div>
 <table><thead><tr><th>#</th><th>Student</th><th>ID</th><th>CA /{cmax}</th><th>Exam /{emax}</th><th>Total</th><th>Grade</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table><div class="sum">{summ}</div>{note}
 <div class="key">Students in alphabetical order. Highlighted rows: NO EXAM (CA in, exam missing), NO CA (exam in, CA missing), NO SCORE (nothing received); these are left out of the average. Grades: A1 75+, B2 70–74, B3 65–69, C4 60–64, C5 55–59, C6 50–54, D7 45–49, E8 40–44, F9 below 40.</div>
@@ -133,4 +139,4 @@ def main(out):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1] if len(sys.argv) > 1 else 'Tendercare Subject Broadsheets 2026-2027 First Term')
+    main(sys.argv[1] if len(sys.argv) > 1 else f'Tendercare Subject Broadsheets {TERM_YEARS} {TERM_WORD}')

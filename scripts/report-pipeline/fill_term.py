@@ -3,7 +3,7 @@
 Fill the current term of every students/*.json from the office's term scores,
 with Class Teacher's and Principal's comments (see comments.py).
 
-    python3 fill_term.py                 # 2026-2027-T1 (default)
+    python3 fill_term.py                 # the term in scripts/current_term.json (default)
     python3 fill_term.py --term 2026-2027-T2
 
 What goes on a report sheet:
@@ -57,7 +57,7 @@ def class_subject_order() -> dict[str, list[str]]:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--term', default='2026-2027-T1')
+    ap.add_argument('--term', default=json.loads((REPO / 'scripts/current_term.json').read_text())['term_id'])
     a = ap.parse_args()
     m = re.fullmatch(r'(\d{4})-(\d{4})-T([123])', a.term)
     year, term_name = f'{m[1]}/{m[2]}', TERM_NAMES[int(m[3])]

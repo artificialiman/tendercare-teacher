@@ -12,9 +12,13 @@ import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import FancyBboxPatch
+import json as _tj, pathlib as _tp
+TERM_ID = _tj.loads((_tp.Path(__file__).resolve().parents[1] / 'current_term.json').read_text())['term_id']  # scripts/current_term.json
+TERM_TAG = TERM_ID[:9] + '_' + TERM_ID[10:]  # e.g. 2026-2027_T1
+
 
 T = Path(__file__).resolve().parents[2]
-OUT = T / 'scripts/scores/sources/ca_2026-2027_T1'
+OUT = T / f'scripts/scores/sources/ca_{TERM_TAG}'
 td = (T / 'src/lib/teacherData.ts').read_text()
 arr = lambda n: json.loads(re.search(rf'export const {n}\b[^=]*= \(?(\[.*?\])(?:\)| as |;)', td, re.S).group(1))
 SUBJ = {s['id']: s['name'] for s in arr('subjects')}
@@ -22,7 +26,7 @@ SUBJ.update({'cit-heritage': 'Civic', 'bt': 'Basic Tech'})
 classes = sorted(arr('classes'), key=lambda c: c['sort_order'])
 ARMS = [c['id'] for c in classes if c['id'] != 'SS1 Unassigned']
 roster = {s['id']: s for s in json.loads((T / 'scripts/roster/students.json').read_text())['students'] if s['status'] == 'active'}
-rows = json.loads((T / 'scripts/scores/term_scores/2026-2027-T1.json').read_text())['rows']
+rows = json.loads((T / f'scripts/scores/term_scores/{TERM_ID}.json').read_text())['rows']
 RES = defaultdict(dict)  # student -> subject -> total
 for r in rows:
     if r['student_id'] in roster and r.get('ca') is not None and r.get('exam') is not None:
@@ -133,7 +137,7 @@ doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
        '<nav>' + ''.join(f'<a href="#p{i}">{E(t)}</a>' for i, (t, _, _) in enumerate(sec)) + '</nav>'
        + ''.join(f'<section id="p{i}"><h2>{E(t)}</h2><p class="lead">{E(l)}</p>{b}</section>' for i, (t, l, b) in enumerate(sec))
        + '</main></body></html>')
-(OUT / 'performance_2026-2027_T1.html').write_text(doc)
+(OUT / f'performance_{TERM_TAG}.html').write_text(doc)
 print('performance:', len(subs_seen), 'subjects with results;', sum(len(v) for v in RES.values()), 'results')
 
 # ---- PNG versions (for the status page and for sharing) ----

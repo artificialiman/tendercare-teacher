@@ -5,8 +5,12 @@ from collections import defaultdict
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch, FancyBboxPatch
+import json as _tj, pathlib as _tp
+TERM_ID = _tj.loads((_tp.Path(__file__).resolve().parents[1] / 'current_term.json').read_text())['term_id']  # scripts/current_term.json
+TERM_TAG = TERM_ID[:9] + '_' + TERM_ID[10:]  # e.g. 2026-2027_T1
+
 plt.rcParams.update({'font.family':'Inter','font.size':10,'axes.edgecolor':'#cfc5b4','axes.labelcolor':'#3b3245','xtick.color':'#3b3245','ytick.color':'#3b3245'})
-T=Path(__file__).resolve().parents[2]; OUT=T/'scripts/scores/sources/ca_2026-2027_T1/analytics'; OUT.mkdir(parents=True,exist_ok=True)
+T=Path(__file__).resolve().parents[2]; OUT=T/f'scripts/scores/sources/ca_{TERM_TAG}/analytics'; OUT.mkdir(parents=True,exist_ok=True)
 td=(T/'src/lib/teacherData.ts').read_text()
 arr=lambda name: json.loads(re.search(rf'export const {name}\b[^=]*= \(?(\[.*?\])(?:\)| as |;)',td,re.S).group(1))
 classes=sorted(arr('classes'),key=lambda c:c['sort_order']); subjects={s['id']:s['name'] for s in arr('subjects')}; subjects['cit-heritage']='Civic'; subjects['bt']='Basic Tech'
@@ -18,7 +22,7 @@ roster=json.loads((T/'scripts/roster/students.json').read_text())['students']
 members=defaultdict(list)
 for s in roster:
     if s['status']=='active': members[s['class_id']].append(s['id'])
-rows=json.loads((T/'scripts/scores/term_scores/2026-2027-T1.json').read_text())['rows']
+rows=json.loads((T/f'scripts/scores/term_scores/{TERM_ID}.json').read_text())['rows']
 sc={(r['student_id'],r['subject_id']):r for r in rows}
 SENIOR=lambda c:c.startswith('SS')
 CAMAX=lambda c:30 if SENIOR(c) else 40

@@ -13,6 +13,10 @@ Office rule (2026-12-11): incomplete results stay in the database and portal;
 only completed students are printed.
 """
 import json, os, subprocess, collections, sys
+import json as _tj, pathlib as _tp
+TERM_ID = _tj.loads((_tp.Path(__file__).resolve().parents[1] / 'current_term.json').read_text())['term_id']  # scripts/current_term.json
+TERM_TAG = TERM_ID[:9] + '_' + TERM_ID[10:]  # e.g. 2026-2027_T1
+
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 T = os.path.join(HERE, '../..') + '/'
@@ -20,7 +24,7 @@ subprocess.run([sys.executable, os.path.join(HERE, 'heldback.py')], check=True, 
 held = set(open('/tmp/held.txt').read().split())
 
 ro = {s['id']: s for s in json.load(open(T + 'scripts/roster/students.json'))['students'] if s.get('status', 'active') == 'active'}
-term = json.load(open(T + 'scripts/scores/term_scores/2026-2027-T1.json'))['rows']
+term = json.load(open(T + f'scripts/scores/term_scores/{TERM_ID}.json'))['rows']
 NT = {'agriculture', 'basic-science', 'social-cit-ed'}
 subs = collections.defaultdict(dict)
 for r in term:

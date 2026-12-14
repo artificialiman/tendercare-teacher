@@ -31,7 +31,7 @@ from pathlib import Path
 
 INCLUDE_SEED_SCORES = False  # the live project holds no scores; 2024/25 rows only add bundle weight
 INCLUDE_TERM_SCORES = True
-CURRENT_TERM_ID = '2026-2027-T1'  # the session now running (promotion + JSS1 intake already done).
+CURRENT_TERM_ID = json.loads((Path(__file__).resolve().parent / 'current_term.json').read_text())['term_id']  # change scripts/current_term.json, not this line
                              # None -> use whatever the live snapshot marks current (stale: 2025/2026 T3).
                              # If the id is not in the snapshot it is created from its own name (YYYY-YYYY-Tn).
 SUBJECT_ALIASES: dict[str, str] = {
