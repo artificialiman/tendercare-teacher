@@ -107,7 +107,7 @@ export function lastBackupAt(): string | null {
 	}
 }
 
-function markBackedUp(at: string): void {
+export function markBackedUp(at: string): void {
 	try {
 		localStorage.setItem(BACKUP_KEY, at);
 	} catch {
@@ -286,4 +286,104 @@ export async function restoreScoresFile(file: File): Promise<RestoreOutcome> {
 	if (!r.ok || !r.hand) return { ok: false, problem: r.problem };
 	const m = mergeScoreEdits(r.hand.edits);
 	return { ok: m.status.ok, problem: m.status.ok ? undefined : (m.status.error ?? undefined), ...m };
+}
+
+// ---------------------------------------------------------------------------
+// Handing in straight to the office (needs a connection once).
+//
+// The same scores file goes to /api/inbox, which files it in the office inbox
+// (inbox/pending/ in the repository) for the office to approve in the admin
+// app. With no connection the hand-in waits on the phone and goes the next
+// time the app is open with a connection -- the teacher does nothing more.
+// Each hand-in carries every score on the phone, so the newest one waiting
+// replaces any older one waiting; nothing is lost by sending twice.
+// ---------------------------------------------------------------------------
+
+const OFFICE_PENDING_KEY = 'tc_handin_pending';
+const OFFICE_LAST_KEY = 'tc_handin_last';
+const OFFICE_CODE_KEY = 'tc_handin_code';
+
+export type OfficeOutcome =
+	| { state: 'sent'; at: string; entries: number }
+	| { state: 'waiting' }
+	| { state: 'refused'; problem: string; needsCode?: boolean };
+
+function readKey(key: string): string | null {
+	try {
+		return localStorage.getItem(key);
+	} catch {
+		return null;
+	}
+}
+function writeKey(key: string, value: string | null): void {
+	try {
+		if (value === null) localStorage.removeItem(key);
+		else localStorage.setItem(key, value);
+	} catch {
+		/* the hand-in itself still goes; only the bookkeeping is lost */
+	}
+}
+
+/** When a hand-in has been waiting for a connection since, or null. */
+export function officeHandInWaiting(): string | null {
+	return readKey(OFFICE_PENDING_KEY);
+}
+
+/** The last hand-in the office inbox received from this phone. */
+export function lastOfficeHandIn(): { at: string; entries: number } | null {
+	try {
+		const v = JSON.parse(readKey(OFFICE_LAST_KEY) ?? 'null');
+		return v && typeof v.at === 'string' ? v : null;
+	} catch {
+		return null;
+	}
+}
+
+export function setStaffCode(code: string): void {
+	writeKey(OFFICE_CODE_KEY, code.trim() || null);
+}
+
+export async function handInToOffice(): Promise<OfficeOutcome> {
+	const hand = await buildHandIn();
+	if (hand.edits.length === 0) return { state: 'refused', problem: 'There are no scores on this phone to hand in.' };
+	let res: Response;
+	try {
+		res = await fetch('/api/inbox', {
+			method: 'POST',
+			headers: { 'content-type': 'application/json', 'x-handin-code': readKey(OFFICE_CODE_KEY) ?? '' },
+			body: JSON.stringify(hand)
+		});
+	} catch {
+		writeKey(OFFICE_PENDING_KEY, readKey(OFFICE_PENDING_KEY) ?? new Date().toISOString());
+		return { state: 'waiting' };
+	}
+	let body: { ok?: boolean; problem?: string; needsCode?: boolean; entries?: number } = {};
+	try {
+		body = await res.json();
+	} catch {
+		/* a page instead of an answer: treat as no connection */
+	}
+	if (res.ok && body.ok) {
+		writeKey(OFFICE_PENDING_KEY, null);
+		writeKey(OFFICE_LAST_KEY, JSON.stringify({ at: hand.exportedAt, entries: hand.edits.length }));
+		markBackedUp(hand.exportedAt);
+		return { state: 'sent', at: hand.exportedAt, entries: hand.edits.length };
+	}
+	if (res.status >= 500 && res.status !== 503) {
+		writeKey(OFFICE_PENDING_KEY, readKey(OFFICE_PENDING_KEY) ?? new Date().toISOString());
+		return { state: 'waiting' };
+	}
+	writeKey(OFFICE_PENDING_KEY, null);
+	return { state: 'refused', problem: body.problem ?? 'The office inbox did not accept the scores.', needsCode: body.needsCode };
+}
+
+/** Sends a waiting hand-in once a connection is back. Call once when the app opens. */
+export function sendWaitingHandInWhenOnline(onDone?: (o: OfficeOutcome) => void): void {
+	const attempt = async () => {
+		if (!officeHandInWaiting() || !navigator.onLine) return;
+		const o = await handInToOffice();
+		if (o.state !== 'waiting') onDone?.(o);
+	};
+	window.addEventListener('online', attempt);
+	void attempt();
 }

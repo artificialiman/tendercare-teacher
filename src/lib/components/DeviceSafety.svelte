@@ -8,7 +8,13 @@
 		lastBackupAt,
 		changesSinceBackup,
 		sendRosterFile,
-		hasRosterOnPhone
+		hasRosterOnPhone,
+		handInToOffice,
+		officeHandInWaiting,
+		lastOfficeHandIn,
+		setStaffCode,
+		sendWaitingHandInWhenOnline,
+		type OfficeOutcome
 	} from '$lib/handIn';
 
 	// Everything on this card is about the one phone in the teacher's hand:
@@ -34,6 +40,14 @@
 		return changesSinceBackup();
 	});
 	const cells = $derived($saveStatus.scoreCells);
+	const waitingSince = $derived.by(() => {
+		void tick;
+		return officeHandInWaiting();
+	});
+	const lastOffice = $derived.by(() => {
+		void tick;
+		return lastOfficeHandIn();
+	});
 
 	const hoursSinceBackup = $derived(lastBackup ? (Date.now() - new Date(lastBackup).getTime()) / 3_600_000 : Infinity);
 	const needsBackup = $derived(unsent > 0 && hoursSinceBackup > 24);
@@ -81,6 +95,37 @@
 			if (how === 'shared') message = 'Scores file sent. Keep this phone’s scores until the school confirms it arrived.';
 			else if (how === 'downloaded') message = 'Scores file saved to this phone (check Downloads). Send it to the school from there.';
 		});
+
+	function explain(o: OfficeOutcome): void {
+		if (o.state === 'sent')
+			message = `Handed in to the office: ${o.entries} entr${o.entries === 1 ? 'y' : 'ies'}. The office checks them before they go on the portal. Keep this phone’s scores until then.`;
+		else if (o.state === 'waiting')
+			message = 'No connection. The scores will go to the office by themselves the next time this app is open with a connection.';
+		else {
+			message = o.problem;
+			messageBad = true;
+		}
+	}
+
+	const handIn = () =>
+		run(async () => {
+			let o = await handInToOffice();
+			if (o.state === 'refused' && o.needsCode) {
+				const code = window.prompt('Staff code for handing in (ask the office):');
+				if (code) {
+					setStaffCode(code);
+					o = await handInToOffice();
+				}
+			}
+			explain(o);
+		});
+
+	onMount(() =>
+		sendWaitingHandInWhenOnline((o) => {
+			explain(o);
+			tick++;
+		})
+	);
 
 	const save = () =>
 		run(async () => {
@@ -148,6 +193,19 @@
 		</div>
 
 		<div class="device-row">
+			<span class="device-key">Office</span>
+			<span class="device-val">
+				{#if waitingSince}
+					<span class="warn">Waiting for a connection</span> — goes to the office by itself.
+				{:else if lastOffice}
+					Last handed in {when(lastOffice.at)} ({lastOffice.entries} entr{lastOffice.entries === 1 ? 'y' : 'ies'}).
+				{:else}
+					Not handed in to the office yet.
+				{/if}
+			</span>
+		</div>
+
+		<div class="device-row">
 			<span class="device-key">Handed in</span>
 			<span class="device-val">
 				{#if cells === 0}
@@ -162,7 +220,8 @@
 		</div>
 
 		<div class="device-actions">
-			<button class="btn-primary" onclick={send} disabled={busy || cells === 0}>Send scores file</button>
+			<button class="btn-primary" onclick={handIn} disabled={busy || cells === 0}>Hand in to the office</button>
+			<button class="btn-quiet" onclick={send} disabled={busy || cells === 0}>Send scores file</button>
 			<button class="btn-quiet" onclick={save} disabled={busy || cells === 0}>Save a copy</button>
 			<button class="btn-quiet" onclick={() => fileInput?.click()} disabled={busy}>Restore from a file</button>
 			{#if rosterOnPhone}
