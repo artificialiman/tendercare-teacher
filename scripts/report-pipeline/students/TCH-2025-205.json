@@ -110,6 +110,11 @@
               "exam": 64
             },
             {
+              "name": "Livestock",
+              "ca": 28,
+              "exam": 58
+            },
+            {
               "name": "Civic Education",
               "ca": 30,
               "exam": 70
@@ -117,7 +122,7 @@
           ],
           "pending_subjects": [],
           "teacher_remark": "A top performer in the class this term. Strong points: Civic Education and Biology.",
-          "principal_remark": "Improved from 86% to 92%: commendable effort. Excellent; keep it up."
+          "principal_remark": "Improved from 86% to 91%: commendable effort. Excellent; keep it up."
         },
         {
           "term_name": "Second",
