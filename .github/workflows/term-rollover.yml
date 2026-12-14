@@ -1,0 +1,76 @@
+name: Term rollover
+
+# Every morning: if today is on or after the next term's start date in
+# scripts/term_calendar.json, switch the current term (scripts/current_term.json).
+# On a new year's first term this also promotes every class and archives SS3 as
+# graduates (scripts/roster/rollover.py), then publish.py rewrites every hardcoded
+# copy of the roster:
+#   tendercare-teacher  src/lib/teacherData.ts + report-pipeline skeletons
+#   tendercare-portal   src/lib/students.ts + static/archive/class-of-YYYY/
+#   tendercare-web      src/lib/data/alumni.json
+#   tendercare-admin    src/lib/classes.ts
+# Nothing is due -> nothing is checked out or committed.
+# A refusal (promotion already run, unknown class) fails the run, and GitHub
+# emails the repo owner; nothing is written in that case.
+#
+# Secrets: SCHOOL_REPOS_TOKEN (see release.yml).
+
+on:
+  schedule:
+    - cron: '0 5 * * *'   # 06:00 in Lagos
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-scores   # never at the same time as an office release
+  cancel-in-progress: false
+
+jobs:
+  rollover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Switch term if due
+        id: roll
+        working-directory: scripts/roster
+        run: |
+          python3 rollover.py
+          if git diff --quiet -- ../current_term.json; then echo "due=no" >> "$GITHUB_OUTPUT"; else echo "due=yes" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.roll.outputs.due == 'yes'
+        with: { repository: artificialiman/tendercare-portal, token: '${{ secrets.SCHOOL_REPOS_TOKEN }}', path: portal }
+      - uses: actions/checkout@v4
+        if: steps.roll.outputs.due == 'yes'
+        with: { repository: artificialiman/tendercare-web, token: '${{ secrets.SCHOOL_REPOS_TOKEN }}', path: web }
+      - uses: actions/checkout@v4
+        if: steps.roll.outputs.due == 'yes'
+        with: { repository: artificialiman/tendercare-admin, token: '${{ secrets.SCHOOL_REPOS_TOKEN }}', path: admin }
+
+      - name: Publish the roster everywhere
+        if: steps.roll.outputs.due == 'yes'
+        working-directory: scripts/roster
+        run: python3 publish.py --portal ../../portal --web ../../web --admin ../../admin
+
+      - name: Commit every repo
+        if: steps.roll.outputs.due == 'yes'
+        run: |
+          term=$(python3 -c "import json;print(json.load(open('scripts/current_term.json'))['term_id'])")
+          commit() {
+            git config user.name "Tendercare rollover"
+            git config user.email "rollover@tendercare.local"
+            git add -A "$@"
+            git diff --staged --quiet || git commit -m "Term rollover to $term"
+            git push
+          }
+          commit scripts src/lib/teacherData.ts static/office   # not the three checkouts beside them
+          (cd portal && commit)
+          (cd web && commit)
+          (cd admin && commit)

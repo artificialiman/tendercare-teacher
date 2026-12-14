@@ -12,11 +12,14 @@ Change file (what the admin app's "Add Students" page downloads):
     {"action": "add",    "full_name": "Adeyemi Tola",   "class_id": "JSS1A",       "admission_type": "intake"},
     {"action": "move",   "id": "TCH-2025-014", "class_id": "JSS3B"},
     {"action": "rename", "id": "TCH-2025-141", "full_name": "Olatunji Al-ameen"},
-    {"action": "remove", "id": "TCH-2025-120", "reason": "withdrawn"}
+    {"action": "remove", "id": "TCH-2025-120", "reason": "withdrawn"},
+    {"action": "repeat", "id": "TCH-2025-031", "repeat": true}
   ]
 }
 IDs for "add" are assigned here, gap-free, continuing the session's sequence
-(every id ever issued counts, graduates and leavers included). All-or-nothing:
+(every id ever issued counts, graduates and leavers included). "repeat" keeps
+a student in their class at the next September promotion (rollover.py), then
+clears itself; "repeat": false takes it back. All-or-nothing:
 any invalid change aborts the whole file and nothing is written.
 
     python3 scripts/roster/apply_changes.py change.json [--dry-run]
@@ -101,6 +104,17 @@ def main():
                 fail(f'change {n}: reason must be one of {EXIT_REASONS}')
             s["status"], s["exit_reason"], s["left_on"] = "left", ch["reason"], date.today().isoformat()
             log.append(f'remove {s["id"]} {s["full_name"]} ({ch["reason"]})')
+        elif act == "repeat":
+            s = by_id.get(ch.get("id"))
+            if not s or s["status"] != "active":
+                fail(f'change {n}: {ch.get("id")} is not an active student')
+            if not isinstance(ch.get("repeat"), bool):
+                fail(f'change {n}: "repeat" must be true or false')
+            if ch["repeat"]:
+                s["repeating"] = True
+            else:
+                s.pop("repeating", None)
+            log.append(f'repeat {s["id"]} {s["full_name"]}: {"stays in " + s["class_id"] if ch["repeat"] else "promoted as usual"}')
         else:
             fail(f"change {n}: unknown action {act!r}")
 

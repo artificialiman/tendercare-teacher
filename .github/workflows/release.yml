@@ -11,8 +11,9 @@ name: Release approved scores
 #      repo's static/reports/, so results stay hardcoded in a repo
 #
 # Secrets (Settings > Secrets and variables > Actions):
-#   PORTAL_PUSH_TOKEN  fine-grained token, Contents: read and write on
-#                      artificialiman/tendercare-portal only
+#   SCHOOL_REPOS_TOKEN  fine-grained token, Contents: read and write on
+#                       artificialiman/tendercare-portal, tendercare-web and
+#                       tendercare-admin only (term-rollover.yml uses the same one)
 
 on:
   push:
@@ -36,7 +37,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: artificialiman/tendercare-portal
-          token: ${{ secrets.PORTAL_PUSH_TOKEN }}
+          token: ${{ secrets.SCHOOL_REPOS_TOKEN }}
           path: portal
 
       - uses: actions/setup-python@v5
