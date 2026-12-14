@@ -34,14 +34,12 @@ old spelling, 1 = correct spelling), so a field matching one of those files
 exactly (student, subject, term, field, time typed) is never merged as a score.
 Retyping the real score gives it a new time, and that is merged normally.
 
-Comments and bios. A file may also carry the class teacher's comments
-("remarks") and student bios written on the phone (src/lib/textEdits.ts),
-with their own checksum (text_checksum, SHA-256 of {"remarks","bios"}); a
-mismatch refuses the whole file. Same roster and name checks as scores; the
-newest written wins per student (and term, for comments). Comments go to
-scripts/report-pipeline/remark_overrides.json, which fill_term.py lays over
-its automatic comment (an empty comment removes the override). Bios go to the
-"bio" field of scripts/roster/students.json.
+Bios. A file may also carry student bios written on the phone
+(src/lib/textEdits.ts), with their own checksum (bio_checksum, SHA-256 of the
+bios list); a mismatch refuses the whole file. Same roster and name checks as
+scores; the newest written wins per student. Bios go to the "bio" field of
+scripts/roster/students.json. Report comments are never taken from a file:
+they are automatic (scripts/report-pipeline/comments.py).
 
 Re-running the same file changes nothing (idempotent). Inputs are archived in
 scripts/scores/applied/; a dated report is written to scripts/scores/reports/.
@@ -61,10 +59,9 @@ REPORTS = BASE / 'reports'
 FORMAT, VERSION = 'tendercare-scores', 1
 ROSTER_SIGNALS = ROOT / 'scripts' / 'roster' / 'sources'
 _TEST = bool(os.environ.get('TENDERCARE_SCORES_DIR'))
-REMARKS_FILE = BASE / 'remark_overrides.json' if _TEST else ROOT / 'scripts' / 'report-pipeline' / 'remark_overrides.json'
 ROSTER_FILE = ROOT / 'scripts' / 'roster' / 'students.json'
 ROSTER_OUT = BASE / 'students.json' if _TEST else ROSTER_FILE
-MAX_REMARK, MAX_BIO = 400, 600
+MAX_BIO = 600
 
 
 def ts_array(text: str, name: str):
@@ -107,23 +104,14 @@ def roster_signal_fields() -> set:
     return out
 
 
-def text_checksum(remarks, bios) -> str:
-    # Matches the app: SHA-256 of JSON.stringify({ remarks, bios }).
-    return hashlib.sha256(json.dumps({'remarks': remarks, 'bios': bios}, ensure_ascii=False, separators=(',', ':')).encode('utf-8')).hexdigest()
+def bio_checksum(bios) -> str:
+    # Matches the app: SHA-256 of JSON.stringify(bios).
+    return hashlib.sha256(json.dumps(bios, ensure_ascii=False, separators=(',', ':')).encode('utf-8')).hexdigest()
 
 
 def clean_text(s: str, limit: int) -> str:
     lines = [re.sub(r'[ \t]+', ' ', l).strip() for l in s.replace('\r\n', '\n').replace('\r', '\n').split('\n')]
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip()[:limit]
-
-
-def load_overrides() -> dict:
-    if REMARKS_FILE.exists():
-        return json.loads(REMARKS_FILE.read_text())
-    return {'_about': 'Class teacher comments that replace the automatic one on a report sheet, by term then student id. '
-                      'Written by scripts/scores/ingest.py from approved hand-ins; read by report-pipeline/fill_term.py. '
-                      'An entry whose teacher_remark is empty means the automatic comment is used.',
-            'terms': {}}
 
 
 def norm(name: str) -> str:
@@ -149,11 +137,9 @@ def main():
     index: dict[tuple, dict] = {}                   # (term, student, subject) -> row
     log: list[str] = []
     refused: list[str] = []
-    overrides = load_overrides()
     roster_doc = json.loads((ROSTER_OUT if ROSTER_OUT.exists() else ROSTER_FILE).read_text())
     roster_by_id = {s['id']: s for s in roster_doc['students']}
-    touched_terms: set = set()
-    tally = {'comments': 0, 'bios': 0, 'files': 0, 'roster_codes': 0, 'applied': 0, 'unchanged': 0, 'older': 0, 'rejected': 0, 'warned': 0, 'conflicts': 0}
+    tally = {'bios': 0, 'files': 0, 'roster_codes': 0, 'applied': 0, 'unchanged': 0, 'older': 0, 'rejected': 0, 'warned': 0, 'conflicts': 0}
 
     def row_for(term_id, stu, subj):
         k = (term_id, stu, subj)
@@ -177,10 +163,10 @@ def main():
             refused.append(f'{label}: not a Tendercare scores file (format/version)'); continue
         if js_checksum(hand['edits']) != hand.get('checksum'):
             refused.append(f'{label}: CHECKSUM MISMATCH -- damaged or altered after it was made; ask for it to be sent again'); continue
-        has_text = any(k in hand for k in ('remarks', 'bios', 'text_checksum'))
-        h_remarks, h_bios = hand.get('remarks', []), hand.get('bios', [])
-        if has_text and (not isinstance(h_remarks, list) or not isinstance(h_bios, list) or text_checksum(h_remarks, h_bios) != hand.get('text_checksum')):
-            refused.append(f'{label}: COMMENTS CHECKSUM MISMATCH -- damaged or altered after it was made; ask for it to be sent again'); continue
+        has_bios = 'bios' in hand or 'bio_checksum' in hand
+        h_bios = hand.get('bios', [])
+        if has_bios and (not isinstance(h_bios, list) or bio_checksum(h_bios) != hand.get('bio_checksum')):
+            refused.append(f'{label}: BIOS CHECKSUM MISMATCH -- damaged or altered after it was made; ask for it to be sent again'); continue
 
         tally['files'] += 1
         who = (hand.get('teacher') or {}).get('name') or 'unnamed teacher'
@@ -242,22 +228,6 @@ def main():
                 log.append(f'  REJECT  {tag}: no time written'); tally['rejected'] += 1; return None, tag
             return st, tag
 
-        for e in h_remarks:
-            st, tag = person(e, f'comment {e.get("term_id") if isinstance(e, dict) else ""}')
-            if st is None:
-                continue
-            term, text = e.get('term_id'), e.get('teacher_remark')
-            if term not in terms or not isinstance(text, str):
-                log.append(f'  REJECT  {tag}: unknown term or no comment text'); tally['rejected'] += 1; continue
-            text = clean_text(text, MAX_REMARK)
-            cur = overrides['terms'].get(term, {}).get(st['id'])
-            if cur and cur.get('at', '') >= e['at']:
-                tally['unchanged' if cur.get('teacher_remark') == text else 'older'] += 1; continue
-            overrides['terms'].setdefault(term, {})[st['id']] = {'teacher_remark': text, 'at': e['at'], 'by': who}
-            touched_terms.add(term)
-            log.append(f'  COMMENT {tag}: ' + (repr(text) if text else 'back to the automatic comment'))
-            tally['comments'] += 1
-
         for e in h_bios:
             st, tag = person(e, 'bio')
             if st is None:
@@ -281,7 +251,7 @@ def main():
                f'fields applied {tally["applied"]}, already present {tally["unchanged"]}, older/ignored {tally["older"]}',
                f'entries rejected {tally["rejected"]}, warnings {tally["warned"]}, conflicts {tally["conflicts"]}',
                f'roster codes skipped (not scores) {tally["roster_codes"]}',
-               f'comments applied {tally["comments"]}, bios applied {tally["bios"]}']
+               f'bios applied {tally["bios"]}']
     if refused:
         summary += ['', 'REFUSED FILES (nothing from these was applied):'] + [f'  {r}' for r in refused]
     report = '\n'.join(summary + [''] + log) + '\n'
@@ -295,11 +265,6 @@ def main():
             doc['rows'].sort(key=lambda r: (r['subject_id'], r['student_id']))
             doc['updated'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
             (OUT_DIR / f'{term_id}.json').write_text(json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
-        if tally['comments']:
-            for term in overrides['terms']:
-                overrides['terms'][term] = dict(sorted(overrides['terms'][term].items()))
-            REMARKS_FILE.parent.mkdir(parents=True, exist_ok=True)
-            REMARKS_FILE.write_text(json.dumps(overrides, indent=1, ensure_ascii=False) + '\n')
         if tally['bios']:
             ROSTER_OUT.parent.mkdir(parents=True, exist_ok=True)
             ROSTER_OUT.write_text(json.dumps(roster_doc, indent=1, ensure_ascii=False) + '\n')

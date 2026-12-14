@@ -198,7 +198,7 @@
 				<span class="mode-card-icon">💬</span>
 				<span class="mode-card-title">Report Comments</span>
 				<span class="mode-card-desc"
-					>Read each student's report comment and write your own in its place. Goes to the office with your hand-in.</span
+					>Read this term's report comments and download them as a spreadsheet, one class or the whole school.</span
 				>
 			</a>
 			<a class="mode-card" href="/score">

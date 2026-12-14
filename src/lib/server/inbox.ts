@@ -57,7 +57,7 @@ export function checkScoresFile(body: unknown, now: Date = new Date()): InboxChe
 	if (!Array.isArray(edits)) return { ok: false, problem: 'The file holds no scores.' };
 	const text = checkText(f);
 	if (typeof text === 'string') return { ok: false, problem: text };
-	if (edits.length === 0 && text === 0) return { ok: false, problem: 'The file holds no scores or comments.' };
+	if (edits.length === 0 && text === 0) return { ok: false, problem: 'The file holds no scores or bios.' };
 	if (edits.length > MAX_EDITS) return { ok: false, problem: 'The file holds more scores than any one phone could type.' };
 	if (typeof f.checksum !== 'string' || sha256Hex(JSON.stringify(edits)) !== f.checksum)
 		return { ok: false, problem: 'The file was damaged on the way. Nothing was handed in; please try again.' };
@@ -73,30 +73,24 @@ export function checkScoresFile(body: unknown, now: Date = new Date()): InboxChe
 }
 
 const MAX_TEXT_ENTRIES = 2000;
-const TERM = /^\d{4}-\d{4}-T[123]$/;
 
 /**
- * Comments and bios ride in the same file (textEdits.ts). Their checksum is
- * SHA-256 of JSON.stringify({ remarks, bios }), as the phone made it.
+ * Student bios ride in the same file (textEdits.ts). Their checksum is
+ * SHA-256 of JSON.stringify(bios), as the phone made it.
  * Returns how many there are, or what is wrong.
  */
 function checkText(f: Record<string, unknown>): number | string {
-	if (f.remarks === undefined && f.bios === undefined && f.text_checksum === undefined) return 0;
-	const remarks = f.remarks ?? [];
-	const bios = f.bios ?? [];
-	if (!Array.isArray(remarks) || !Array.isArray(bios)) return 'The comments in the file cannot be read.';
-	if (remarks.length + bios.length > MAX_TEXT_ENTRIES) return 'The file holds more comments than one phone could write.';
-	if (typeof f.text_checksum !== 'string' || sha256Hex(JSON.stringify({ remarks, bios })) !== f.text_checksum)
-		return 'The comments were damaged on the way. Nothing was handed in; please try again.';
-	for (const r of remarks as Record<string, unknown>[]) {
-		if (!r || !ID.test(String(r.student_id)) || !TERM.test(String(r.term_id)) || typeof r.teacher_remark !== 'string' || r.teacher_remark.length > 400)
-			return 'The file has a comment with no student, or one that is too long.';
-	}
+	if (f.bios === undefined && f.bio_checksum === undefined) return 0;
+	const bios = f.bios;
+	if (!Array.isArray(bios)) return 'The bios in the file cannot be read.';
+	if (bios.length > MAX_TEXT_ENTRIES) return 'The file holds more bios than one phone could write.';
+	if (typeof f.bio_checksum !== 'string' || sha256Hex(JSON.stringify(bios)) !== f.bio_checksum)
+		return 'The bios were damaged on the way. Nothing was handed in; please try again.';
 	for (const b of bios as Record<string, unknown>[]) {
 		if (!b || !ID.test(String(b.student_id)) || typeof b.bio !== 'string' || b.bio.length > 600)
 			return 'The file has a bio with no student, or one that is too long.';
 	}
-	return remarks.length + bios.length;
+	return bios.length;
 }
 
 export interface GitHubTarget {

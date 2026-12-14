@@ -17,7 +17,7 @@
 import { students, subjects, currentTerm, DATA_VERSION } from './teacherData';
 import { getScoreEdits, mergeScoreEdits, type MergeResult, type ScoreEdit } from './localState';
 import { getProfile } from './teacherIdentity';
-import { getRemarkEdits, getBioEdits, mergeTextEdits, textChangesSince, type RemarkEdit, type BioEdit } from './textEdits';
+import { getBioEdits, mergeTextEdits, textChangesSince, type BioEdit } from './textEdits';
 
 export const FORMAT = 'tendercare-scores';
 const FORMAT_VERSION = 1;
@@ -42,20 +42,14 @@ export interface HandIn {
 	edits: HandInEdit[];
 	/** SHA-256 (hex) of the edits list exactly as written. */
 	checksum: string;
-	/** Class teacher's comments written on this phone (absent when none). */
-	remarks?: (RemarkEdit & { student_name?: string; class_id?: string })[];
 	/** Student bios written on this phone (absent when none). */
 	bios?: (BioEdit & { student_name?: string; class_id?: string })[];
-	/** SHA-256 (hex) of JSON.stringify({ remarks, bios }); present whenever either is. */
-	text_checksum?: string;
+	/** SHA-256 (hex) of JSON.stringify(bios); present whenever bios is. */
+	bio_checksum?: string;
 }
 
-/** The string the phone hashes for text_checksum; scripts/scores/ingest.py and the inbox check build the same one. */
-export const textChecksumInput = (remarks: unknown[], bios: unknown[]): string => JSON.stringify({ remarks, bios });
-
-/** Scores, comments and bios in a file, for counting what was handed in. */
-export const handInEntries = (h: Pick<HandIn, 'edits' | 'remarks' | 'bios'>): number =>
-	h.edits.length + (h.remarks?.length ?? 0) + (h.bios?.length ?? 0);
+/** Scores and bios in a file, for counting what was handed in. */
+export const handInEntries = (h: Pick<HandIn, 'edits' | 'bios'>): number => h.edits.length + (h.bios?.length ?? 0);
 
 function deviceId(): string {
 	try {
@@ -89,15 +83,11 @@ export async function buildHandIn(now: Date = new Date()): Promise<HandIn> {
 			subject_name: subjectName.get(e.subject_id)
 		}));
 	const who = (id: string) => ({ student_name: byId.get(id)!.full_name, class_id: byId.get(id)!.class_id });
-	const remarks = getRemarkEdits()
-		.filter((e) => byId.has(e.student_id))
-		.sort((a, b) => (a.term_id + a.student_id).localeCompare(b.term_id + b.student_id))
-		.map((e) => ({ ...e, ...who(e.student_id) }));
 	const bios = getBioEdits()
 		.filter((e) => byId.has(e.student_id))
 		.sort((a, b) => a.student_id.localeCompare(b.student_id))
 		.map((e) => ({ ...e, ...who(e.student_id) }));
-	const text = remarks.length || bios.length ? { remarks, bios, text_checksum: await sha256Hex(textChecksumInput(remarks, bios)) } : {};
+	const text = bios.length ? { bios, bio_checksum: await sha256Hex(JSON.stringify(bios)) } : {};
 	const profile = getProfile();
 	return {
 		format: FORMAT,
@@ -297,11 +287,9 @@ export async function readScoresFile(text: string): Promise<ReadResult> {
 	if ((await sha256Hex(JSON.stringify(h.edits))) !== h.checksum) {
 		return { ok: false, problem: 'The scores file is damaged or incomplete (it changed after it was made). Ask for it to be sent again.' };
 	}
-	if (h.remarks !== undefined || h.bios !== undefined || h.text_checksum !== undefined) {
-		const remarks = Array.isArray(h.remarks) ? h.remarks : [];
-		const bios = Array.isArray(h.bios) ? h.bios : [];
-		if ((await sha256Hex(textChecksumInput(remarks, bios))) !== h.text_checksum) {
-			return { ok: false, problem: 'The comments in this file are damaged (they changed after the file was made). Ask for it to be sent again.' };
+	if (h.bios !== undefined || h.bio_checksum !== undefined) {
+		if (!Array.isArray(h.bios) || (await sha256Hex(JSON.stringify(h.bios))) !== h.bio_checksum) {
+			return { ok: false, problem: 'The bios in this file are damaged (they changed after the file was made). Ask for it to be sent again.' };
 		}
 	}
 	return { ok: true, hand: h as HandIn };
@@ -317,7 +305,7 @@ export async function restoreScoresFile(file: File): Promise<RestoreOutcome> {
 	const r = await readScoresFile(await file.text());
 	if (!r.ok || !r.hand) return { ok: false, problem: r.problem };
 	const m = mergeScoreEdits(r.hand.edits);
-	const t = mergeTextEdits(r.hand.remarks, r.hand.bios);
+	const t = mergeTextEdits(r.hand.bios);
 	const problem = !m.status.ok ? (m.status.error ?? 'Saving on this phone failed') : (t.error ?? undefined);
 	return { ok: !problem, problem, ...m, applied: m.applied + t.applied };
 }
@@ -379,7 +367,7 @@ export function setStaffCode(code: string): void {
 
 export async function handInToOffice(): Promise<OfficeOutcome> {
 	const hand = await buildHandIn();
-	if (handInEntries(hand) === 0) return { state: 'refused', problem: 'There are no scores or comments on this phone to hand in.' };
+	if (handInEntries(hand) === 0) return { state: 'refused', problem: 'There are no scores or bios on this phone to hand in.' };
 	let res: Response;
 	try {
 		res = await fetch('/api/inbox', {

@@ -164,15 +164,10 @@ Comments come from `comments.py`, which holds the comment guide:
 
 Edit the wording in `comments.py` and re-run both commands to apply it.
 
-A class teacher can replace the automatic Class Teacher's comment from the
-teacher app's Report Comments page. The comment goes to the office with the
-next hand-in; once the office approves it in the admin Inbox, the release
-writes it to `remark_overrides.json` (by term, then student id) and
-`fill_term.py` prints it in place of the automatic one, keeping the automatic
-text beside it as `teacher_remark_auto`. An empty comment there means the
-automatic one is used. `export_remarks.py` then writes the term's comments to
-`static/office/remarks.json`, which the Report Comments page reads. The
-Principal's comment stays automatic.
+`export_remarks.py` writes the term's comments to `static/office/remarks.json`
+(the release and the term rollover run it). The teacher app's Report Comments
+page reads that file and downloads it as a CSV, one class or the whole school.
+Nobody edits the comments in the app.
 
 ## Term grade and class teacher's initials
 

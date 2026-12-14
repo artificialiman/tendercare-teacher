@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Write the report-sheet comments of one term to static/office/remarks.json, so
-class teachers can read them in the teacher app's Comments page and write
-their own in place of the automatic one.
+class teachers can read and download them from the teacher app's Report
+Comments page. The comments are automatic (comments.py); nobody edits them.
 
     python3 export_remarks.py                     # the term in scripts/current_term.json
     python3 export_remarks.py --term 2026-2027-T1
@@ -10,9 +10,7 @@ their own in place of the automatic one.
 Run after fill_term.py (the release workflow does). The app fetches this file
 only when the Comments page is opened, so it adds nothing to the app itself.
 
-Each entry: student id -> [class teacher's comment as printed,
-                           principal's comment,
-                           automatic comment if a teacher's own replaced it, else null]
+Each entry: student id -> [class teacher's comment, principal's comment]
 """
 import argparse
 import json
@@ -39,7 +37,7 @@ def main():
         y = next((y for y in d['years'] if y['academic_year'] == year), None)
         t = next((t for t in (y or {}).get('terms', []) if t.get('term_name') == term_name), None)
         if t and t.get('teacher_remark'):
-            remarks[d['student_id']] = [t['teacher_remark'], t.get('principal_remark'), t.get('teacher_remark_auto')]
+            remarks[d['student_id']] = [t['teacher_remark'], t.get('principal_remark')]
 
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps({
