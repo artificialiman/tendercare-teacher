@@ -1,8 +1,17 @@
 {
  "_about": "First day of each term. scripts/roster/rollover.py switches the current term (scripts/current_term.json) on that day, and on a new year's first term it also promotes every class and archives SS3 as graduates. A term with starts_on null is never switched to automatically. Edit dates here only.",
  "terms": [
-  {"term_id": "2026-2027-T2", "starts_on": null},
-  {"term_id": "2026-2027-T3", "starts_on": null},
-  {"term_id": "2027-2028-T1", "starts_on": "2027-09-01"}
+  {
+   "term_id": "2026-2027-T2",
+   "starts_on": "2027-01-02"
+  },
+  {
+   "term_id": "2026-2027-T3",
+   "starts_on": null
+  },
+  {
+   "term_id": "2027-2028-T1",
+   "starts_on": "2027-09-01"
+  }
  ]
 }

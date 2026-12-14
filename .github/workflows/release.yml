@@ -59,6 +59,7 @@ jobs:
             name=$(basename "$f")
             if python3 scripts/scores/ingest.py "$f" > "/tmp/$name.txt"; then
               git mv "$f" "inbox/done/$name"; released=$((released+1))
+              python3 -c "import json,sys;print('\n'.join({e['term_id'] for e in json.load(open(sys.argv[1]))['edits']}))" "inbox/done/$name" >> /tmp/terms.txt
             else
               git mv "$f" "inbox/refused/$name"
               cp "/tmp/$name.txt" "inbox/refused/$name.report.txt"
@@ -70,10 +71,13 @@ jobs:
       - name: Rebuild app data and report pages
         if: steps.ingest.outputs.count != '0'
         run: |
-          term=$(python3 -c "import json;print(json.load(open('scripts/current_term.json'))['term_id'])")
           python3 scripts/generate_teacher_data.py
           cd scripts/report-pipeline
-          python3 fill_term.py --term "$term"
+          # every term the approved files touched: a late hand-in for last
+          # term still rebuilds last term's pages after the term has switched
+          for term in $(sort -u /tmp/terms.txt); do
+            python3 fill_term.py --term "$term"
+          done
           python3 generate.py --all --no-gate --portal ../../portal
 
       - name: Commit teacher repo
