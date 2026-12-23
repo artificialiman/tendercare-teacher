@@ -1,0 +1,24 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-21T16:21:35.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "31b97c6665558fe861f5ad91526ff95236ffbffb11843c58e56ab890ca8778d9",
+ "edits": [
+  {
+   "student_id": "TCH-2025-096",
+   "subject_id": "cca",
+   "term_id": "2026-2027-T1",
+   "exam": 27,
+   "exam_at": "2026-12-21T16:21:35.000Z",
+   "student_name": "Akinola Abdulhamid",
+   "class_id": "JSS3B",
+   "subject_name": "CCA"
+  }
+ ],
+ "note": "Exam score given directly by the founder on 21 Dec 2026, not read from a record sheet"
+}

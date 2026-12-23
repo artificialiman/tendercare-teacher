@@ -6873,9 +6873,11 @@
    "student_id": "TCH-2025-096",
    "subject_id": "cca",
    "ca": 30,
-   "exam": null,
+   "exam": 27,
    "ca_at": "2026-12-03T12:00:00.000Z",
-   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json"
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261203.json",
+   "exam_at": "2026-12-21T16:21:35.000Z",
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261221a.json"
   },
   {
    "student_id": "TCH-2025-097",
@@ -44692,5 +44694,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-14T20:05:38+00:00"
+ "updated": "2026-12-21T16:22:24+00:00"
 }
