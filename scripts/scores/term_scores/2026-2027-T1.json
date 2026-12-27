@@ -22892,10 +22892,12 @@
   {
    "student_id": "TCH-2025-276",
    "subject_id": "further-math",
-   "ca": null,
+   "ca": 25,
    "exam": 27,
    "exam_at": "2026-12-11T11:00:00.000Z",
-   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211c.json"
+   "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261211c.json",
+   "ca_at": "2026-12-27T17:22:40.000Z",
+   "ca_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261227a.json"
   },
   {
    "student_id": "TCH-2025-282",
@@ -44694,5 +44696,5 @@
    "exam_src": "CA record sheets (transcribed) / device record-s / tendercare-scores-recordsheets-20261208c.json"
   }
  ],
- "updated": "2026-12-21T16:22:24+00:00"
+ "updated": "2026-12-27T17:22:40+00:00"
 }

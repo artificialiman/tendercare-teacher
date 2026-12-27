@@ -228,6 +228,11 @@
               "exam": 63
             },
             {
+              "name": "Further Mathematics",
+              "ca": 25,
+              "exam": 27
+            },
+            {
               "name": "Digital Technology",
               "ca": 30,
               "exam": 44
@@ -241,17 +246,11 @@
               "name": "Civic Education",
               "ca": 30,
               "exam": 65
-            },
-            {
-              "name": "Further Mathematics",
-              "ca": null,
-              "exam": 27,
-              "count_partial": true
             }
           ],
           "pending_subjects": [],
           "teacher_remark": "Above the class average this term. Strong points: Civic Education and Mathematics; keep building on them.",
-          "principal_remark": "Improved from 65% to 71%: commendable effort. Very good; aim higher."
+          "principal_remark": "Improved from 65% to 74%: commendable effort. Very good; aim higher."
         },
         {
           "term_name": "Second",

@@ -1,0 +1,24 @@
+{
+ "format": "tendercare-scores",
+ "version": 1,
+ "exportedAt": "2026-12-27T17:22:40.000Z",
+ "termId": "2026-2027-T1",
+ "device": "record-sheets-transcribed",
+ "teacher": {
+  "name": "CA record sheets (transcribed)"
+ },
+ "checksum": "0ea65fcc5484a036cd2914ba33370f8668350e738a6025e1631dbdc2b2b30a54",
+ "edits": [
+  {
+   "student_id": "TCH-2025-276",
+   "subject_id": "further-math",
+   "term_id": "2026-2027-T1",
+   "ca": 25,
+   "ca_at": "2026-12-27T17:22:40.000Z",
+   "student_name": "Alejo Samuel",
+   "class_id": "SS3 Science",
+   "subject_name": "Further Math"
+  }
+ ],
+ "note": "CA score given directly by the founder on 27 Dec 2026, not read from a record sheet"
+}
