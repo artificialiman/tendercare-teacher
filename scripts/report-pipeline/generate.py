@@ -12,6 +12,8 @@ for viewing a result.
 Usage:
     python3 generate.py students/TCH-2025-032.json
     python3 generate.py --all        # every *.json in students/
+    python3 generate.py --no-gate --portal ../../../tendercare-portal students/A.json students/B.json
+                                     # only these pages, into the portal
 
 Grades and totals are computed here, not hand-entered in the JSON, so a
 student file only ever needs raw CA/exam numbers -- the same WAEC-style
@@ -274,7 +276,7 @@ def print_class_summary(class_stats: dict):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("path", nargs="?", help="a single student JSON file")
+    parser.add_argument("path", nargs="*", help="student JSON files to render")
     parser.add_argument("--all", action="store_true", help="render every students/*.json")
     parser.add_argument("--no-gate", action="store_true",
                         help="publish every term with scores, whatever the class completeness")
@@ -283,6 +285,12 @@ def main():
                              "tendercare-portal's static/reports/ at DIR")
     args = parser.parse_args()
     global CLASS_PUBLISH_THRESHOLD, PORTAL_MODE
+    if args.portal and not args.no_gate:
+        # The portal already shows every term that has scores. With the 40%
+        # gate on, a rebuild would hide published terms (31 Dec 2026: 67 pages
+        # would have lost their 2025/2026 third-term results).
+        parser.error("--portal needs --no-gate: the class gate would hide results "
+                     "the portal already shows")
     if args.no_gate:
         CLASS_PUBLISH_THRESHOLD = 0.0
 
@@ -302,7 +310,8 @@ def main():
         for f in sorted(STUDENTS.glob("*.json")):
             generate_one(f, class_stats, warnings)
     elif args.path:
-        generate_one(Path(args.path), class_stats, warnings)
+        for f in args.path:
+            generate_one(Path(f), class_stats, warnings)
     else:
         parser.print_help()
         return
@@ -314,12 +323,13 @@ def main():
 
     print_class_summary(class_stats)
 
-    if args.portal and args.all:
+    if args.portal:
         # Second render without the in-page gate, straight into the portal.
         PORTAL_MODE = True
         dest = Path(args.portal).expanduser() / "static" / "reports"
         n = 0
-        for f in sorted(STUDENTS.glob("TCH-20*.json")):
+        files = sorted(STUDENTS.glob("TCH-20*.json")) if args.all else [Path(f) for f in args.path if Path(f).name.startswith("TCH-20")]
+        for f in files:
             data = json.loads(f.read_text())
             (dest / f"{data['student_id']}.html").write_text(render_student(data, class_stats, []))
             n += 1

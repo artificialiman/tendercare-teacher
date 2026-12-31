@@ -7,8 +7,10 @@ name: Release approved scores
 #      inbox/refused/ with its report; the others still release)
 #   2. generate_teacher_data.py bundles the merged scores into the app and
 #      static/office/scores.json (devices pick it up within 3 minutes)
-#   3. fill_term.py + generate.py rewrite every report page into the portal
-#      repo's static/reports/, so results stay hardcoded in a repo
+#   3. fill_term.py refills the term; keep_published.py puts back every term
+#      whose scores did not change, so only the students in the approved
+#      files get new report pages (generate.py) in the portal repo's
+#      static/reports/; every other published report and comment stays as is
 #   4. export_remarks.py writes this term's report comments to
 #      static/office/remarks.json for the teacher app's Report Comments page
 #
@@ -78,12 +80,19 @@ jobs:
         run: |
           python3 scripts/generate_teacher_data.py
           cd scripts/report-pipeline
+          cp -r students /tmp/students-before
           # every term the approved files touched: a late hand-in for last
           # term still rebuilds last term's pages after the term has switched
           for term in $(sort -u /tmp/terms.txt); do
             python3 fill_term.py --term "$term"
           done
-          python3 generate.py --all --no-gate --portal ../../portal
+          # published reports stay as they are; only the students whose scores
+          # changed get new pages (and comments)
+          python3 keep_published.py --before /tmp/students-before > /tmp/changed.txt
+          echo "Report pages to rebuild:"; cat /tmp/changed.txt
+          if [ -s /tmp/changed.txt ]; then
+            python3 generate.py --no-gate --portal ../../portal $(cat /tmp/changed.txt)
+          fi
           python3 export_remarks.py
 
       - name: Commit teacher repo
@@ -91,7 +100,7 @@ jobs:
         run: |
           git config user.name "Tendercare release"
           git config user.email "release@tendercare.local"
-          git add -A inbox scripts/scores src/lib/teacherData.ts static/office scripts/roster/students.json
+          git add -A inbox scripts/scores src/lib/teacherData.ts static/office scripts/roster/students.json scripts/report-pipeline/students scripts/report-pipeline/output
           git diff --staged --quiet || git commit -m "Office release: ${{ steps.ingest.outputs.count }} approved hand-in(s)"
           git push
 
